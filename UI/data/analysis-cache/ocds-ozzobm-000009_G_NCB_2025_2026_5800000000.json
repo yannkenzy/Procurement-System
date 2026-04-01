@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000009/G/NCB/2025/2026/5800000000",
+  "analyzedAt": "2026-01-14T11:11:50.672Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for medical equipment for health centers, not IT equipment. While medical equipment may include some technological components, the primary purpose is healthcare infrastructure, not information technology.",
+    "keywords": [
+      "health centers",
+      "equipment",
+      "supply",
+      "installation"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "32581062b9542bf067e63c35fd5a5c92"
+}

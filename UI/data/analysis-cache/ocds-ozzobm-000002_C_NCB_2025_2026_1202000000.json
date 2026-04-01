@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000002/C/NCB/2025/2026/1202000000",
+  "analyzedAt": "2026-01-14T11:14:26.805Z",
+  "classification": {
+    "isITRelated": true,
+    "confidence": 70,
+    "category": "IT Services & Consulting",
+    "subcategory": "Survey Research",
+    "reasoning": "The tender involves a consulting service for a user satisfaction survey, which appears to be a data collection and analysis project with potential IT research components",
+    "keywords": [
+      "consultant",
+      "survey",
+      "user satisfaction"
+    ]
+  },
+  "compliance": {
+    "overallScore": 50,
+    "status": "partial",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "IT tender detected. 0 framework(s) may apply. Full compliance check pending."
+  },
+  "tenderHash": "b04ce441d920300c85ca682111bd8ef0"
+}

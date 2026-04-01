@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000007/NC/NCB/2025/2026/2315000000",
+  "analyzedAt": "2026-01-14T11:12:38.851Z",
+  "classification": {
+    "isITRelated": true,
+    "confidence": 85,
+    "category": "IT Services & Consulting",
+    "subcategory": "Service Level Agreement",
+    "reasoning": "AVID products likely refers to audio/video IT equipment, and a Service Level Agreement implies technical support/maintenance for IT systems",
+    "keywords": [
+      "AVID",
+      "Service Level Agreement",
+      "Products",
+      "Equipment"
+    ]
+  },
+  "compliance": {
+    "overallScore": 50,
+    "status": "partial",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "IT tender detected. 0 framework(s) may apply. Full compliance check pending."
+  },
+  "tenderHash": "4149693a1700e37acebce6f88206eac7"
+}

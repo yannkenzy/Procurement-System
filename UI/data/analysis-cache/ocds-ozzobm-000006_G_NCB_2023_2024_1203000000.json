@@ -1,0 +1,27 @@
+{
+  "ocid": "ocds-ozzobm-000006/G/NCB/2023/2024/1203000000",
+  "analyzedAt": "2026-01-14T11:31:57.036Z",
+  "classification": {
+    "isITRelated": true,
+    "confidence": 95,
+    "category": "Network Equipment",
+    "subcategory": "Network Installation Materials",
+    "reasoning": "Tender explicitly mentions IT materials for network installation, directly aligned with IT infrastructure procurement",
+    "keywords": [
+      "network",
+      "IT materials",
+      "installation"
+    ]
+  },
+  "compliance": {
+    "overallScore": 50,
+    "status": "partial",
+    "applicableFrameworks": [
+      "fw-004"
+    ],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "IT tender detected. 1 framework(s) may apply. Full compliance check pending."
+  },
+  "tenderHash": "1987af48b0ade45fb08f794d800c32cf"
+}

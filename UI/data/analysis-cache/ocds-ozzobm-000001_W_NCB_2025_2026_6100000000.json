@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000001/W/NCB/2025/2026/6100000000",
+  "analyzedAt": "2026-01-14T11:18:26.323Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for a physical lift/elevator installation at district headquarters, which is a construction/infrastructure work, not an IT-related procurement",
+    "keywords": [
+      "lift",
+      "installation",
+      "headquarter"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "7e4dd667966301ba0a88824e19420ff0"
+}

@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000004/NC/NCB/2025/2026/2313000000",
+  "analyzedAt": "2026-01-14T11:24:16.852Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 90,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for physical infrastructure (tents and generators) which are not IT equipment. While issued by NIDA (an IT-related agency), the specific procurement is for logistical support items.",
+    "keywords": [
+      "tents",
+      "generators",
+      "framework"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "c07315ca4b28bb272bb04ce3edcad5be"
+}

@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000007/NC/NCB/2024/2025/0701000000",
+  "analyzedAt": "2026-01-14T11:22:53.811Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 90,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Elevator maintenance is a facilities/infrastructure service, not an IT service. This is a maintenance contract for physical building equipment.",
+    "keywords": [
+      "elevator",
+      "maintenance",
+      "service"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "d9f908f6b954b9fc6dbb30a74a8dd0fe"
+}

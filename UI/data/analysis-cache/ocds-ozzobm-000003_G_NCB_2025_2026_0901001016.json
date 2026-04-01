@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000003/G/NCB/2025/2026/0901001016",
+  "analyzedAt": "2026-01-14T11:17:20.560Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for plastic tubings, which appears to be an agricultural or medical supply procurement, not an IT-related item",
+    "keywords": [
+      "plastic",
+      "tubings",
+      "agricultural"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "e27647a12cef0fbf381025ed146bbe3a"
+}

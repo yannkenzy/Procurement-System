@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000005/G/NCB/2025/2026/1203000000",
+  "analyzedAt": "2026-01-14T11:13:12.157Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 90,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for printed materials (notepads, danglers) which are office supplies, not IT equipment or services",
+    "keywords": [
+      "printing",
+      "materials",
+      "notepads",
+      "danglers"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "8960f320873c736c3213eeca1c6bb50b"
+}

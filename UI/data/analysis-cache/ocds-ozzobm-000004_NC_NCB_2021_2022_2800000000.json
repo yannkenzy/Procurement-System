@@ -1,0 +1,24 @@
+{
+  "ocid": "ocds-ozzobm-000004/NC/NCB/2021/2022/2800000000",
+  "analyzedAt": "2026-01-14T11:20:11.062Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for hiring cars, which is a transportation/vehicle service and not an IT-related procurement",
+    "keywords": [
+      "cars",
+      "hiring"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "c26c25a240a17d44919b79de5fc268fc"
+}

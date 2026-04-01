@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000013/G/NCB/2025/2026/5800000000",
+  "analyzedAt": "2026-01-14T11:11:47.772Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Girinka appears to be an agricultural livestock package (likely related to cow distribution), not an IT-related tender",
+    "keywords": [
+      "Girinka",
+      "package",
+      "framework agreement"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "b60a8d135d12b8431ab89f9f400506f6"
+}

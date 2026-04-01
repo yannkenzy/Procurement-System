@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000001/W/NCB/2025/2026/5900000000",
+  "analyzedAt": "2026-01-14T11:14:08.591Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for physical rehabilitation and upgrading of a health center, which is a construction/infrastructure works project",
+    "keywords": [
+      "rehabilitation",
+      "health center",
+      "works"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "f56109fb2822f79724645e17cd4303c2"
+}

@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000007/NC/NCB/2025/2026/5100003001",
+  "analyzedAt": "2026-01-14T11:20:00.279Z",
+  "classification": {
+    "isITRelated": true,
+    "confidence": 85,
+    "category": "IT Equipment",
+    "subcategory": "Hardware",
+    "reasoning": "Tender explicitly mentions ICT equipment and includes both ICT hardware and electrical materials",
+    "keywords": [
+      "ICT",
+      "equipment",
+      "maintenance"
+    ]
+  },
+  "compliance": {
+    "overallScore": 50,
+    "status": "partial",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "IT tender detected. 0 framework(s) may apply. Full compliance check pending."
+  },
+  "tenderHash": "c34ce197654122f7e691df6e2ca48ef6"
+}

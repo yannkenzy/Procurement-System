@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000011/G/NCB/2025/2026/7000000000",
+  "analyzedAt": "2026-01-14T11:24:24.503Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for construction materials and installation of electrical equipment, which is not primarily IT-focused. Electrical equipment installation does not qualify as an IT category.",
+    "keywords": [
+      "construction",
+      "electrical",
+      "water tanks",
+      "schools"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "35ff03dd03c0a15dc6065e0592d8e16a"
+}

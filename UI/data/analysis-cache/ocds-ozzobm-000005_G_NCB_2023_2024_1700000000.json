@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000005/G/NCB/2023/2024/1700000000",
+  "analyzedAt": "2026-01-14T11:27:49.347Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for fuel supply to vehicles and generators, which is a non-IT goods procurement",
+    "keywords": [
+      "fuel",
+      "vehicles",
+      "generators"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "f6d04fbe76df5cfa930e221e87a68838"
+}

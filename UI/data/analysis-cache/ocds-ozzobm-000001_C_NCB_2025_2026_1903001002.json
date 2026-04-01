@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000001/C/NCB/2025/2026/1903001002",
+  "analyzedAt": "2026-01-14T11:30:58.561Z",
+  "classification": {
+    "isITRelated": true,
+    "confidence": 90,
+    "category": "IT Services & Consulting",
+    "subcategory": "Audit & Consulting",
+    "reasoning": "Tender is for an IT facility project audit, directly related to IT services and consulting",
+    "keywords": [
+      "audit",
+      "ICT",
+      "consulting firm",
+      "IT facility"
+    ]
+  },
+  "compliance": {
+    "overallScore": 50,
+    "status": "partial",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "IT tender detected. 0 framework(s) may apply. Full compliance check pending."
+  },
+  "tenderHash": "91ade34c32eb73d884152bf00a483bdc"
+}

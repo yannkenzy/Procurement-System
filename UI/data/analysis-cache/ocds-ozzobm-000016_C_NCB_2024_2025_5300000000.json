@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000016/C/NCB/2024/2025/5300000000",
+  "analyzedAt": "2026-01-14T11:20:55.917Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for bridge construction supervision, which is a civil engineering/construction services contract with no IT components",
+    "keywords": [
+      "construction",
+      "bridges",
+      "supervision"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "f9be76dfed8f6cde8b16d835d63ac262"
+}

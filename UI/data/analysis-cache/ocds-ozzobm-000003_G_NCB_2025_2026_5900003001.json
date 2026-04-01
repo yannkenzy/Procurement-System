@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000003/G/NCB/2025/2026/5900003001",
+  "analyzedAt": "2026-01-14T11:27:23.906Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for supply of staff uniforms, which is clearly not an IT-related procurement",
+    "keywords": [
+      "uniforms",
+      "staff",
+      "clothing"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "8cf1c4c7f09bbb8e5d2ad685fa661df7"
+}

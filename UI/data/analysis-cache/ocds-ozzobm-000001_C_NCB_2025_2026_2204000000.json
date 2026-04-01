@@ -1,0 +1,27 @@
+{
+  "ocid": "ocds-ozzobm-000001/C/NCB/2025/2026/2204000000",
+  "analyzedAt": "2026-01-14T11:20:50.642Z",
+  "classification": {
+    "isITRelated": true,
+    "confidence": 85,
+    "category": "IT Services & Consulting",
+    "subcategory": "Geospatial Mapping",
+    "reasoning": "Consultancy for flood risk mapping involves geospatial data analysis, which requires specialized IT mapping technologies and data processing services",
+    "keywords": [
+      "mapping",
+      "consultancy",
+      "data",
+      "risk analysis",
+      "geospatial"
+    ]
+  },
+  "compliance": {
+    "overallScore": 50,
+    "status": "partial",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "IT tender detected. 0 framework(s) may apply. Full compliance check pending."
+  },
+  "tenderHash": "1e4d32a42975dcfd92457cef2b3424a3"
+}

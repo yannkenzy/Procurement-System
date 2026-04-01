@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000013/NC/NCB/2025/2026/1602000000",
+  "analyzedAt": "2026-01-14T11:11:30.460Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for sports and recreational facilities/services, which is not an IT-related procurement",
+    "keywords": [
+      "sports",
+      "recreational",
+      "facilities",
+      "services"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "4039a3142bc3542471a4d8c02e5c6a6e"
+}

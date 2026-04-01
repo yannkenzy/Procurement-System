@@ -1,0 +1,28 @@
+{
+  "ocid": "ocds-ozzobm-000002/G/NCB/2025/2026/4300000000",
+  "analyzedAt": "2026-01-14T11:12:08.497Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for agricultural inputs and irrigation equipment, which are agricultural/farming supplies, not IT-related equipment or services",
+    "keywords": [
+      "agricultural",
+      "inputs",
+      "irrigation",
+      "equipment",
+      "crop",
+      "farms"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "edf1e186b3a052781c56b6a824f27993"
+}

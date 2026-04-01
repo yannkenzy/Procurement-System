@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000010/NC/NCB/2025/2026/1001000000",
+  "analyzedAt": "2026-01-14T11:17:28.739Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for hotel services, which is a hospitality/service procurement, not related to information technology",
+    "keywords": [
+      "hotel",
+      "services",
+      "Karongi"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "4f287316bc5fe46cb0089165d98cfee3"
+}

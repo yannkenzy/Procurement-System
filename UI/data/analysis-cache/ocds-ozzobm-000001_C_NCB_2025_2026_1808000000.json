@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000001/C/NCB/2025/2026/1808000000",
+  "analyzedAt": "2026-01-14T11:20:24.383Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for construction of latrines in schools and public facilities, which is a civil infrastructure project with no IT components",
+    "keywords": [
+      "construction",
+      "latrines",
+      "schools",
+      "facilities"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "e37cc2a8a1f366e7bb20fb048bc38e69"
+}

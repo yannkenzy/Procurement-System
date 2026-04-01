@@ -1,0 +1,27 @@
+{
+  "ocid": "ocds-ozzobm-000005/NC/NCB/2025/2026/1002000000",
+  "analyzedAt": "2026-01-14T11:20:29.953Z",
+  "classification": {
+    "isITRelated": true,
+    "confidence": 95,
+    "category": "Computers & Laptops",
+    "subcategory": "Office Equipment",
+    "reasoning": "Explicit description of 'Supply of I.T Office equipment' indicates direct IT procurement",
+    "keywords": [
+      "I.T",
+      "Office equipment",
+      "IT"
+    ]
+  },
+  "compliance": {
+    "overallScore": 50,
+    "status": "partial",
+    "applicableFrameworks": [
+      "fw-001"
+    ],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "IT tender detected. 1 framework(s) may apply. Full compliance check pending."
+  },
+  "tenderHash": "26d4879a3609c60e3778fcc85c3cc611"
+}

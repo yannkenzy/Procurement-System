@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000005/W/NCB/2025/2026/1804000000",
+  "analyzedAt": "2026-01-14T11:27:13.375Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for physical building maintenance, specifically for multi-story government buildings in Northern Province. Clearly a construction/facilities maintenance contract with no IT focus.",
+    "keywords": [
+      "maintenance",
+      "buildings",
+      "construction",
+      "government"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "2a9e67452223d416f675449824892594"
+}

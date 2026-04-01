@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000009/C/NCB/2025/2026/1202000000",
+  "analyzedAt": "2026-01-14T11:28:27.105Z",
+  "classification": {
+    "isITRelated": true,
+    "confidence": 85,
+    "category": "IT Services & Consulting",
+    "subcategory": "Training & Skills Development",
+    "reasoning": "Tender involves training staff in data visualization, which is an IT-related skills development service",
+    "keywords": [
+      "data visualization",
+      "training",
+      "consultant",
+      "staff skills"
+    ]
+  },
+  "compliance": {
+    "overallScore": 50,
+    "status": "partial",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "IT tender detected. 0 framework(s) may apply. Full compliance check pending."
+  },
+  "tenderHash": "ab0d151b7b19c12be7641974d676db69"
+}

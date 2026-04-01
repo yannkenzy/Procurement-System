@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000008/NC/NCB/2023/2024/5600003001",
+  "analyzedAt": "2026-01-14T11:16:20.787Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for electricity supply, which is a utility service not related to IT equipment or services",
+    "keywords": [
+      "electricity",
+      "supply",
+      "utility"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "4862198db150c6fe27cc4bd3bdc841ad"
+}

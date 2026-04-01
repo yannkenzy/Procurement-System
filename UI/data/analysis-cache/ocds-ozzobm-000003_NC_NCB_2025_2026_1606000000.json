@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000003/NC/NCB/2025/2026/1606000000",
+  "analyzedAt": "2026-01-14T11:16:05.203Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for radio airtime and advertising space, which is a media/communications service, not an IT equipment or software procurement",
+    "keywords": [
+      "airtime",
+      "radio",
+      "advertising",
+      "markets"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "a005733cafd35bad3caa6adc04321102"
+}

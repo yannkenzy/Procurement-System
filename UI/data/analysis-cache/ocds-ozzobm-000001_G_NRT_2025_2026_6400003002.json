@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000001/G/NRT/2025/2026/6400003002",
+  "analyzedAt": "2026-01-14T11:16:45.558Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Airtime is a telecommunications service, not an IT equipment or software purchase. This is a routine operational expense for mobile communication.",
+    "keywords": [
+      "airtime",
+      "staff",
+      "communication"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "0c03e3ec751dfbf079e1bd5fa58471b9"
+}

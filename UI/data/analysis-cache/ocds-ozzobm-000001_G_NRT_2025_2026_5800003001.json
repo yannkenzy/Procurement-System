@@ -1,0 +1,24 @@
+{
+  "ocid": "ocds-ozzobm-000001/G/NRT/2025/2026/5800003001",
+  "analyzedAt": "2026-01-14T11:20:44.953Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 80,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Airtime/communication purchase is a telecommunications expense, not a primary IT equipment or service",
+    "keywords": [
+      "airtime",
+      "communication"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "ebcebbd9192d720bbce41a56f8a40d76"
+}

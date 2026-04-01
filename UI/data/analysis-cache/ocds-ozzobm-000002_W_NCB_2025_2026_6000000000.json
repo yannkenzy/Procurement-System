@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000002/W/NCB/2025/2026/6000000000",
+  "analyzedAt": "2026-01-14T11:11:33.250Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Road construction project for a physical road infrastructure, not an IT-related tender",
+    "keywords": [
+      "construction",
+      "road",
+      "chip seal"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "b8e3954397031a02059d6a42c75c23ce"
+}

@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000011/G/NCB/2024/2025/2318000000",
+  "analyzedAt": "2026-01-14T11:11:55.714Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender for training materials for rehabilitation service centers, which appears to be non-IT supplies",
+    "keywords": [
+      "training",
+      "materials",
+      "supplies"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "b6b885e61156dbe62221f24a836caa30"
+}

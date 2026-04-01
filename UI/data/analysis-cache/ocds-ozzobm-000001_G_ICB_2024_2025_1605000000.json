@@ -1,0 +1,27 @@
+{
+  "ocid": "ocds-ozzobm-000001/G/ICB/2024/2025/1605000000",
+  "analyzedAt": "2026-01-14T11:19:11.745Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for physical kitchen utensils (melamine cups, plates, spoons) for early childhood development centers, not related to information technology",
+    "keywords": [
+      "utensils",
+      "melamine",
+      "cups",
+      "plates",
+      "spoons"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "a1f2ce9a92e4960c58246cd276a10ca2"
+}

@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000010/G/NCB/2025/2026/4800000000",
+  "analyzedAt": "2026-01-14T11:18:09.640Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for medical equipment in a maternity facility, not IT-related technology",
+    "keywords": [
+      "medical",
+      "equipment",
+      "maternity"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "ad44071c3ce2b407814386ac2eaf5e28"
+}

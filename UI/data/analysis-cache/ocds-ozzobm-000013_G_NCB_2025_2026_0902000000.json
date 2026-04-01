@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000013/G/NCB/2025/2026/0902000000",
+  "analyzedAt": "2026-01-14T11:26:42.810Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 80,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for color sorter machine parts and maintenance, which appears to be agricultural/industrial equipment repair, not IT equipment",
+    "keywords": [
+      "spare parts",
+      "repair",
+      "maintenance",
+      "machine"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "8a8836034dc16786eba2f28a827f5dac"
+}

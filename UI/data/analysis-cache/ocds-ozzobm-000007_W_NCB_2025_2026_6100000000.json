@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000007/W/NCB/2025/2026/6100000000",
+  "analyzedAt": "2026-01-14T11:30:09.266Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for road maintenance, which is a physical infrastructure/construction project, not an IT-related service or equipment",
+    "keywords": [
+      "road",
+      "maintenance",
+      "infrastructure"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "615335c92eb0fe39acbd1c2e70907853"
+}

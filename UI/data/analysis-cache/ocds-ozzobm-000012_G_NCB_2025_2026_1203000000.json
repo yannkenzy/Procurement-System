@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000012/G/NCB/2025/2026/1203000000",
+  "analyzedAt": "2026-01-14T11:19:06.282Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for beverage supply, which is a goods/supply contract unrelated to IT equipment or services",
+    "keywords": [
+      "beverages",
+      "supply",
+      "goods"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "b79609ba7c1570007a99abf385936777"
+}

@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000007/C/NCB/2025/2026/0901001015",
+  "analyzedAt": "2026-01-14T11:25:02.086Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "This is a tender for consulting services related to agricultural irrigation infrastructure supervision, which is clearly a construction/agricultural project, not an IT service",
+    "keywords": [
+      "irrigation",
+      "marshland",
+      "supervision",
+      "works"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "56341f2afba427a6d540b8ea1d4a7bb8"
+}

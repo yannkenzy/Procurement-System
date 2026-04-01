@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000001/W/NCB/2025/2026/6600003002",
+  "analyzedAt": "2026-01-14T11:23:53.508Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for physical construction of pit latrines at a hospital, which is a construction/infrastructure project, not an IT-related procurement",
+    "keywords": [
+      "construction",
+      "pit latrines",
+      "hospital"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "59a87482bcbf36663d680a60f27e53b9"
+}

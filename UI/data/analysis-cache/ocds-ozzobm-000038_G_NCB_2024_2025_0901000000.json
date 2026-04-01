@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000038/G/NCB/2024/2025/0901000000",
+  "analyzedAt": "2026-01-14T11:22:11.977Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for agricultural supplies (veterinary drugs for livestock), which is clearly not an IT-related procurement",
+    "keywords": [
+      "veterinary",
+      "drugs",
+      "livestock",
+      "agricultural"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "04fe190bee07a9d23ff4958a9de1ffd1"
+}

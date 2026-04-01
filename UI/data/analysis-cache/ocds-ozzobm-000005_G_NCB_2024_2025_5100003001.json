@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000005/G/NCB/2024/2025/5100003001",
+  "analyzedAt": "2026-01-14T11:12:27.637Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for office supplies and printing services, which are general administrative materials, not IT equipment or services",
+    "keywords": [
+      "office supplies",
+      "consumables",
+      "printing"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "a9a502f13d807e9aa87956b545aa9198"
+}

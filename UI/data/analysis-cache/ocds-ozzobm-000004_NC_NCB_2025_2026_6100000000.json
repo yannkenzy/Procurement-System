@@ -1,0 +1,27 @@
+{
+  "ocid": "ocds-ozzobm-000004/NC/NCB/2025/2026/6100000000",
+  "analyzedAt": "2026-01-14T11:25:07.488Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for reception services during meetings and events, which is an administrative/support service, not an IT-related procurement",
+    "keywords": [
+      "reception",
+      "services",
+      "meeting",
+      "training",
+      "workshop"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "0cd56d488de1f625459b93489d949fc9"
+}

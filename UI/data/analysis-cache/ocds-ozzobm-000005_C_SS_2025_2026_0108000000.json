@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000005/C/SS/2025/2026/0108000000",
+  "analyzedAt": "2026-01-14T11:18:02.107Z",
+  "classification": {
+    "isITRelated": true,
+    "confidence": 70,
+    "category": "IT Services & Consulting",
+    "subcategory": "Design Services",
+    "reasoning": "Graphic design is a digital/technical service typically involving design software and digital design skills",
+    "keywords": [
+      "graphic",
+      "design",
+      "consultant"
+    ]
+  },
+  "compliance": {
+    "overallScore": 50,
+    "status": "partial",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "IT tender detected. 0 framework(s) may apply. Full compliance check pending."
+  },
+  "tenderHash": "a77044549daac9096f88b42c97c209dd"
+}

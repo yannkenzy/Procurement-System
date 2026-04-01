@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000001/NC/NRT/2025/2026/8100000000",
+  "analyzedAt": "2026-01-14T11:22:01.424Z",
+  "classification": {
+    "isITRelated": true,
+    "confidence": 90,
+    "category": "Internet & Connectivity",
+    "subcategory": "Telecommunication Services",
+    "reasoning": "Tender explicitly mentions 'telecommunication services', which directly relates to IT connectivity and communication infrastructure",
+    "keywords": [
+      "telecommunication",
+      "services",
+      "connectivity"
+    ]
+  },
+  "compliance": {
+    "overallScore": 50,
+    "status": "partial",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "IT tender detected. 0 framework(s) may apply. Full compliance check pending."
+  },
+  "tenderHash": "61de8f3952c516e95a9f90414dea96b2"
+}

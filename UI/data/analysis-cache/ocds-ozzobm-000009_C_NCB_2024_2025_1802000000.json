@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000009/C/NCB/2024/2025/1802000000",
+  "analyzedAt": "2026-01-14T11:25:49.713Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "This is a civil engineering consultancy tender for road maintenance supervision, focused on transportation infrastructure, not IT services or equipment",
+    "keywords": [
+      "road",
+      "maintenance",
+      "supervision",
+      "civil engineering"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "26be648b138e1c0d95520bcc6a4ce90e"
+}

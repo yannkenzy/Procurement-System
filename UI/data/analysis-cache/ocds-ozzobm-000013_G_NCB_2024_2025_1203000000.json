@@ -1,0 +1,24 @@
+{
+  "ocid": "ocds-ozzobm-000013/G/NCB/2024/2025/1203000000",
+  "analyzedAt": "2026-01-14T11:31:59.807Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 90,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Air conditioners are facilities/infrastructure equipment, not IT equipment. They support office environments but are not primarily IT-related.",
+    "keywords": [
+      "air conditioners",
+      "office equipment"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "c2791c06a0339adef6e29e6c1e2b34d3"
+}

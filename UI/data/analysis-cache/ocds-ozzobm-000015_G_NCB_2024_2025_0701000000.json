@@ -1,0 +1,29 @@
+{
+  "ocid": "ocds-ozzobm-000015/G/NCB/2024/2025/0701000000",
+  "analyzedAt": "2026-01-14T11:23:00.035Z",
+  "classification": {
+    "isITRelated": true,
+    "confidence": 85,
+    "category": "UPS & Power Systems",
+    "subcategory": "Solar Power Systems",
+    "reasoning": "Solar home systems have significant IT infrastructure and power management components, particularly for powering network and communication equipment",
+    "keywords": [
+      "solar",
+      "home systems",
+      "power",
+      "accessories",
+      "installation"
+    ]
+  },
+  "compliance": {
+    "overallScore": 50,
+    "status": "partial",
+    "applicableFrameworks": [
+      "fw-003"
+    ],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "IT tender detected. 1 framework(s) may apply. Full compliance check pending."
+  },
+  "tenderHash": "a2b059a07bbb832b5788835fbc894675"
+}

@@ -1,0 +1,27 @@
+{
+  "ocid": "ocds-ozzobm-000001/G/ICB/2025/2026/1903000000",
+  "analyzedAt": "2026-01-14T11:29:55.833Z",
+  "classification": {
+    "isITRelated": true,
+    "confidence": 95,
+    "category": "Computers & Laptops",
+    "subcategory": "Desktop Computers",
+    "reasoning": "Tender is for all-in-one desktop computers issued by RISA (Information Society Authority), directly related to IT hardware procurement",
+    "keywords": [
+      "desktops",
+      "computers",
+      "RISA"
+    ]
+  },
+  "compliance": {
+    "overallScore": 50,
+    "status": "partial",
+    "applicableFrameworks": [
+      "fw-001"
+    ],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "IT tender detected. 1 framework(s) may apply. Full compliance check pending."
+  },
+  "tenderHash": "2038ef0fe60a1f8ec62a15f67f730eaf"
+}

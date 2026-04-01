@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000003/C/NCB/2025/2026/5600000000",
+  "analyzedAt": "2026-01-14T11:18:12.387Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for a city planning and mobility study, which is an urban planning service, not an IT-related procurement",
+    "keywords": [
+      "street naming",
+      "city mobility",
+      "study",
+      "plan"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "c67a0d441c47e264f0520e7a476d106c"
+}

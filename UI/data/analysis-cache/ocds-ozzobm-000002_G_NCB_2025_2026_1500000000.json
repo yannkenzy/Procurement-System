@@ -1,0 +1,24 @@
+{
+  "ocid": "ocds-ozzobm-000002/G/NCB/2025/2026/1500000000",
+  "analyzedAt": "2026-01-14T11:20:16.281Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for refreshments (food/beverages), which is not an IT-related procurement",
+    "keywords": [
+      "refreshment",
+      "supplies"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "15fd1c6463011f66acf1435c83229be4"
+}

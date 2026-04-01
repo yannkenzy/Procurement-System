@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000004/G/NCB/2025/2026/4100003001",
+  "analyzedAt": "2026-01-14T11:31:19.543Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for physical goods like uniforms, curtains, and sports equipment, which are not IT-related",
+    "keywords": [
+      "uniform",
+      "curtain",
+      "sport equipment"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "f18ec14c19c655f0e35f36e638f029ae"
+}

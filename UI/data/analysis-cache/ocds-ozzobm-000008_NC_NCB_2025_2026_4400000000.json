@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000008/NC/NCB/2025/2026/4400000000",
+  "analyzedAt": "2026-01-14T11:28:19.334Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for privatizing management of a slaughterhouse, which is a services contract unrelated to information technology",
+    "keywords": [
+      "slaughter",
+      "management",
+      "privatization"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "c91f1a3d0c31a0c7646c89b72f3428f4"
+}

@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000001/G/RFQ/2025/2026/0404000000",
+  "analyzedAt": "2026-01-14T11:16:23.416Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for supply of curtains, which is a general goods procurement not related to IT equipment or services",
+    "keywords": [
+      "curtains",
+      "supply",
+      "goods"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "ecc3b88e6f48df88858c79c3f424947e"
+}

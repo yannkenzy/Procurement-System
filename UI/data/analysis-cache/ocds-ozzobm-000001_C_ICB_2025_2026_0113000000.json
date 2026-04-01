@@ -1,0 +1,27 @@
+{
+  "ocid": "ocds-ozzobm-000001/C/ICB/2025/2026/0113000000",
+  "analyzedAt": "2026-01-14T11:21:04.002Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "This is an electrical grid study for nuclear power integration, which is an engineering and energy infrastructure consulting service, not an IT-related tender",
+    "keywords": [
+      "electrical",
+      "grid",
+      "nuclear",
+      "energy",
+      "consultancy"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "7777fde0e2e664b0070734bb17d6cde5"
+}

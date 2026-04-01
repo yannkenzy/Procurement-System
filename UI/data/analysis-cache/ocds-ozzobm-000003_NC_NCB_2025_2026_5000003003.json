@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000003/NC/NCB/2025/2026/5000003003",
+  "analyzedAt": "2026-01-14T11:14:23.993Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for cleaning services and gardening at a hospital, which is a non-IT service",
+    "keywords": [
+      "cleaning",
+      "gardening",
+      "services"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "eddc1debab19e81a55a911db11671df1"
+}

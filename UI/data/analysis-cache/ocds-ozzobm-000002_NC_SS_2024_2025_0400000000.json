@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000002/NC/SS/2024/2025/0400000000",
+  "analyzedAt": "2026-01-14T11:15:15.041Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Gym/aerobic classes are a physical service, not an IT-related procurement",
+    "keywords": [
+      "gym",
+      "aerobic",
+      "classes",
+      "services"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "d213e8cecac5e1cceb7ad58111e51188"
+}

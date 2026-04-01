@@ -1,0 +1,24 @@
+{
+  "ocid": "ocds-ozzobm-000002/NC/NCB/2024/2025/0800000000",
+  "analyzedAt": "2026-01-14T11:17:13.050Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Decoration services are not an IT-related service. This appears to be a non-technical service tender for decorative purposes.",
+    "keywords": [
+      "decoration",
+      "services"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "9b2507ec3e561f9205f2fda1df324e4a"
+}

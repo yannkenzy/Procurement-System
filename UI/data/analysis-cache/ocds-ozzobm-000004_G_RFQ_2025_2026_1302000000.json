@@ -1,0 +1,24 @@
+{
+  "ocid": "ocds-ozzobm-000004/G/RFQ/2025/2026/1302000000",
+  "analyzedAt": "2026-01-14T11:24:38.092Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is specifically for furniture acquisition, which is not an IT-related procurement",
+    "keywords": [
+      "furniture",
+      "acquisition"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "31fba563d0ef259a0f525a7539d3a44f"
+}

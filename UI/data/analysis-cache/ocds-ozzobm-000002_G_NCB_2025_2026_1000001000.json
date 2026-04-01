@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000002/G/NCB/2025/2026/1000001000",
+  "analyzedAt": "2026-01-14T11:28:08.639Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 90,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for laboratory equipment, not IT infrastructure or technology",
+    "keywords": [
+      "laboratory",
+      "equipment",
+      "commissioning",
+      "testing"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "8e56822afd64db6139e70ee5759bf5f1"
+}

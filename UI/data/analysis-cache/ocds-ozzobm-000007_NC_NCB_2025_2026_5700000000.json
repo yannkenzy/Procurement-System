@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000007/NC/NCB/2025/2026/5700000000",
+  "analyzedAt": "2026-01-14T11:15:20.751Z",
+  "classification": {
+    "isITRelated": true,
+    "confidence": 90,
+    "category": "IT Services & Consulting",
+    "subcategory": "Communication Services",
+    "reasoning": "Bulk SMS services involve telecommunications technology and digital communication infrastructure, which falls under IT services",
+    "keywords": [
+      "SMS",
+      "services",
+      "bulk",
+      "communication"
+    ]
+  },
+  "compliance": {
+    "overallScore": 50,
+    "status": "partial",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "IT tender detected. 0 framework(s) may apply. Full compliance check pending."
+  },
+  "tenderHash": "509af61d97855464e8f9d16ce4d1f96e"
+}

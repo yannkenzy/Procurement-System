@@ -1,0 +1,27 @@
+{
+  "ocid": "ocds-ozzobm-000001/G/NCB/2025/2026/0200000000",
+  "analyzedAt": "2026-01-14T11:28:58.207Z",
+  "classification": {
+    "isITRelated": true,
+    "confidence": 85,
+    "category": "Computers & Laptops",
+    "subcategory": "Display Equipment",
+    "reasoning": "Conference screen monitor involves IT display technology for presentations and meetings",
+    "keywords": [
+      "screen",
+      "monitor",
+      "conference"
+    ]
+  },
+  "compliance": {
+    "overallScore": 50,
+    "status": "partial",
+    "applicableFrameworks": [
+      "fw-001"
+    ],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "IT tender detected. 1 framework(s) may apply. Full compliance check pending."
+  },
+  "tenderHash": "203bd5beb5e5ca38e120151f8c2a60f4"
+}

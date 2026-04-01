@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000001/NC/NCB/2025/2026/5400000000",
+  "analyzedAt": "2026-01-14T11:15:57.335Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is specifically for maintenance and repairing of office furniture, which is not an IT-related service",
+    "keywords": [
+      "furniture",
+      "maintenance",
+      "repair"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "d47fb07da22f7e3027e961f97723e92c"
+}

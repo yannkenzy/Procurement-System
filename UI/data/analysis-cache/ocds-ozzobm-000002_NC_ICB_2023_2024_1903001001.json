@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000002/NC/ICB/2023/2024/1903001001",
+  "analyzedAt": "2026-01-14T11:13:23.470Z",
+  "classification": {
+    "isITRelated": true,
+    "confidence": 90,
+    "category": "IT Services & Consulting",
+    "subcategory": "Digitization Services",
+    "reasoning": "Tender specifically involves digital archiving and document digitization, which is a core IT service involving digital transformation of physical records",
+    "keywords": [
+      "digitization",
+      "archives",
+      "digital",
+      "service outsourcing"
+    ]
+  },
+  "compliance": {
+    "overallScore": 50,
+    "status": "partial",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "IT tender detected. 0 framework(s) may apply. Full compliance check pending."
+  },
+  "tenderHash": "a4a458ae52c48f3428892d32d6b2bec5"
+}

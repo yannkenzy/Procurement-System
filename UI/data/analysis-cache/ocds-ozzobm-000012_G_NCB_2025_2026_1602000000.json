@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000012/G/NCB/2025/2026/1602000000",
+  "analyzedAt": "2026-01-14T11:22:30.447Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Medical consumables for hemodialysis machines are medical equipment, not IT equipment",
+    "keywords": [
+      "medical",
+      "consumables",
+      "hemodialysis"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "d9c7225a9dc9c6b88ca554c138478968"
+}

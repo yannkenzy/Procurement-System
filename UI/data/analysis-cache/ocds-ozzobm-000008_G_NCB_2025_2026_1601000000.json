@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000008/G/NCB/2025/2026/1601000000",
+  "analyzedAt": "2026-01-14T11:24:04.647Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Electrical cable supply is an infrastructure/electrical procurement, not an IT equipment or service",
+    "keywords": [
+      "electrical",
+      "cable",
+      "installation"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "e4f5c7939cb6c92c11df7b16e1824c43"
+}

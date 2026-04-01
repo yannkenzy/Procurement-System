@@ -1,0 +1,27 @@
+{
+  "ocid": "ocds-ozzobm-000015/G/NCB/2025/2026/2315000000",
+  "analyzedAt": "2026-01-14T11:18:29.076Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 80,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for radio and TV satellite spares for transmission infrastructure, which is primarily telecommunications/broadcast equipment, not core IT infrastructure",
+    "keywords": [
+      "satellite",
+      "transmission",
+      "spares",
+      "radio",
+      "TV"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "3b7cce9c4247eab4f73f7a1ef8248fd2"
+}

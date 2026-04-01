@@ -1,0 +1,2486 @@
+{
+  "lastUpdated": "2026-01-14T11:34:07.699Z",
+  "totalAnalyzed": 496,
+  "entries": {
+    "ocds-ozzobm-000003/W/NCB/2025/2026/7000000000": {
+      "analyzedAt": "2026-01-14T11:11:22.651Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000023/NC/NCB/2025/2026/7000000000": {
+      "analyzedAt": "2026-01-14T11:11:25.521Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000006/G/NCB/2025/2026/1602000000": {
+      "analyzedAt": "2026-01-14T11:11:28.006Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000013/NC/NCB/2025/2026/1602000000": {
+      "analyzedAt": "2026-01-14T11:11:30.460Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000002/W/NCB/2025/2026/6000000000": {
+      "analyzedAt": "2026-01-14T11:11:33.250Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000004/C/NCB/2024/2025/4200000000": {
+      "analyzedAt": "2026-01-14T11:11:35.989Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/NC/SS/2025/2026/2301000000": {
+      "analyzedAt": "2026-01-14T11:11:38.579Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000006/NC/NCB/2025/2026/5100003001": {
+      "analyzedAt": "2026-01-14T11:11:41.975Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000002/NC/NCB/2024/2025/2301000000": {
+      "analyzedAt": "2026-01-14T11:11:44.597Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000013/G/NCB/2025/2026/5800000000": {
+      "analyzedAt": "2026-01-14T11:11:47.772Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000009/G/NCB/2025/2026/5800000000": {
+      "analyzedAt": "2026-01-14T11:11:50.672Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000007/G/NCB/2024/2025/1001000000": {
+      "analyzedAt": "2026-01-14T11:11:53.044Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000011/G/NCB/2024/2025/2318000000": {
+      "analyzedAt": "2026-01-14T11:11:55.714Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000005/NC/NCB/2025/2026/2318000000": {
+      "analyzedAt": "2026-01-14T11:11:58.318Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000008/NC/NCB/2025/2026/1001000000": {
+      "analyzedAt": "2026-01-14T11:12:01.004Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000019/G/NCB/2025/2026/2318000000": {
+      "analyzedAt": "2026-01-14T11:12:03.490Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000018/G/NCB/2025/2026/2318000000": {
+      "analyzedAt": "2026-01-14T11:12:05.845Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000002/G/NCB/2025/2026/4300000000": {
+      "analyzedAt": "2026-01-14T11:12:08.497Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000002/NC/NRT/2025/2026/4300000000": {
+      "analyzedAt": "2026-01-14T11:12:10.970Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000003/NC/NCB/2025/2026/4300000000": {
+      "analyzedAt": "2026-01-14T11:12:13.587Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000003/C/NRT/2024/2025/1802000000": {
+      "analyzedAt": "2026-01-14T11:12:16.630Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000002/C/NRT/2024/2025/1802000000": {
+      "analyzedAt": "2026-01-14T11:12:19.523Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/C/NCB/2025/2026/2903001008": {
+      "analyzedAt": "2026-01-14T11:12:22.427Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000003/NC/SS/2025/2026/1001000000": {
+      "analyzedAt": "2026-01-14T11:12:25.151Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000005/G/NCB/2024/2025/5100003001": {
+      "analyzedAt": "2026-01-14T11:12:27.637Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000004/G/NCB/2024/2025/5100003001": {
+      "analyzedAt": "2026-01-14T11:12:29.996Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/NC/NCB/2025/2026/2300000000": {
+      "analyzedAt": "2026-01-14T11:12:32.727Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000002/NC/NCB/2024/2025/1605000000": {
+      "analyzedAt": "2026-01-14T11:12:35.576Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000007/NC/NCB/2025/2026/2315000000": {
+      "analyzedAt": "2026-01-14T11:12:38.851Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000007/NC/NCB/2023/2024/0901000000": {
+      "analyzedAt": "2026-01-14T11:12:41.944Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000009/W/NCB/2025/2026/0901000000": {
+      "analyzedAt": "2026-01-14T11:12:44.526Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/C/NCB/2025/2026/1200000000": {
+      "analyzedAt": "2026-01-14T11:12:47.505Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000002/C/IRT/2023/2024/1804000000": {
+      "analyzedAt": "2026-01-14T11:12:50.100Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000006/C/SS/2022/2023/1804000000": {
+      "analyzedAt": "2026-01-14T11:12:52.854Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000009/G/NCB/2025/2026/0701000000": {
+      "analyzedAt": "2026-01-14T11:12:55.734Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000004/C/NCB/2025/2026/6500000000": {
+      "analyzedAt": "2026-01-14T11:12:58.259Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000006/W/NCB/2025/2026/6400000000": {
+      "analyzedAt": "2026-01-14T11:13:00.994Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/G/SS/2024/2025/1804000000": {
+      "analyzedAt": "2026-01-14T11:13:03.896Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000037/G/NCB/2025/2026/0901000000": {
+      "analyzedAt": "2026-01-14T11:13:06.787Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000036/G/NCB/2025/2026/0901000000": {
+      "analyzedAt": "2026-01-14T11:13:09.547Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000005/G/NCB/2025/2026/1203000000": {
+      "analyzedAt": "2026-01-14T11:13:12.157Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/NC/NCB/2024/2025/0110000000": {
+      "analyzedAt": "2026-01-14T11:13:14.738Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/NC/NCB/2024/2025/1200000000": {
+      "analyzedAt": "2026-01-14T11:13:18.210Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/NC/NCB/2023/2024/5900000000": {
+      "analyzedAt": "2026-01-14T11:13:20.679Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000002/NC/ICB/2023/2024/1903001001": {
+      "analyzedAt": "2026-01-14T11:13:23.470Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000006/NC/NCB/2025/2026/1903000000": {
+      "analyzedAt": "2026-01-14T11:13:25.985Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000002/C/NCB/2025/2026/5900000000": {
+      "analyzedAt": "2026-01-14T11:13:28.833Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000022/G/NCB/2024/2025/2318000000": {
+      "analyzedAt": "2026-01-14T11:13:31.039Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/NC/NCB/2024/2025/2306570000": {
+      "analyzedAt": "2026-01-14T11:13:33.309Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000005/NC/NCB/2021/2022/5600000000": {
+      "analyzedAt": "2026-01-14T11:13:35.922Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000004/NC/NCB/2022/2023/6200000000": {
+      "analyzedAt": "2026-01-14T11:13:38.233Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000052/G/NCB/2025/2026/0702000000": {
+      "analyzedAt": "2026-01-14T11:13:40.779Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/NC/NCB/2025/2026/0106000000": {
+      "analyzedAt": "2026-01-14T11:13:42.926Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000005/G/ICB/2022/2023/1903001001": {
+      "analyzedAt": "2026-01-14T11:13:45.490Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000009/NC/NCB/2025/2026/0500000000": {
+      "analyzedAt": "2026-01-14T11:13:47.934Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/NC/NCB/2025/2026/4900000000": {
+      "analyzedAt": "2026-01-14T11:13:50.562Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000012/NC/NCB/2025/2026/0702000000": {
+      "analyzedAt": "2026-01-14T11:13:52.966Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000012/C/NCB/2023/2024/1804000000": {
+      "analyzedAt": "2026-01-14T11:13:55.806Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000005/NC/NCB/2025/2026/5400003002": {
+      "analyzedAt": "2026-01-14T11:13:57.966Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000013/G/NCB/2025/2026/5700000000": {
+      "analyzedAt": "2026-01-14T11:14:00.618Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000040/NC/SS/2023/2024/1804000000": {
+      "analyzedAt": "2026-01-14T11:14:03.345Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000008/NC/NCB/2024/2025/1200000000": {
+      "analyzedAt": "2026-01-14T11:14:05.991Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/W/NCB/2025/2026/5900000000": {
+      "analyzedAt": "2026-01-14T11:14:08.591Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/NC/NCB/2025/2026/2901000000": {
+      "analyzedAt": "2026-01-14T11:14:10.999Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000007/G/NCB/2024/2025/5200003001": {
+      "analyzedAt": "2026-01-14T11:14:13.515Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000003/NC/NCB/2023/2024/1700000000": {
+      "analyzedAt": "2026-01-14T11:14:16.128Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000005/G/NCB/2024/2025/5600000000": {
+      "analyzedAt": "2026-01-14T11:14:18.917Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/NC/NCB/2024/2025/5000000000": {
+      "analyzedAt": "2026-01-14T11:14:21.482Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000003/NC/NCB/2025/2026/5000003003": {
+      "analyzedAt": "2026-01-14T11:14:23.993Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000002/C/NCB/2025/2026/1202000000": {
+      "analyzedAt": "2026-01-14T11:14:26.805Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000003/NC/NCB/2024/2025/2903001000": {
+      "analyzedAt": "2026-01-14T11:14:29.238Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000007/NC/NCB/2024/2025/2318000000": {
+      "analyzedAt": "2026-01-14T11:14:32.105Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000004/W/SS/2023/2024/2500001000": {
+      "analyzedAt": "2026-01-14T11:14:35.034Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000034/G/NCB/2022/2023/4200000000": {
+      "analyzedAt": "2026-01-14T11:14:38.005Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000004/W/NCB/2025/2026/4700000000": {
+      "analyzedAt": "2026-01-14T11:14:40.418Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000004/G/NCB/2025/2026/0902000000": {
+      "analyzedAt": "2026-01-14T11:14:43.030Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000004/G/NCB/2025/2026/6100003001": {
+      "analyzedAt": "2026-01-14T11:14:45.657Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000002/NC/NCB/2024/2025/8300000000": {
+      "analyzedAt": "2026-01-14T11:14:48.299Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000008/G/NCB/2025/2026/0701000000": {
+      "analyzedAt": "2026-01-14T11:14:51.014Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/W/SS/2025/2026/6300000000": {
+      "analyzedAt": "2026-01-14T11:14:53.633Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000008/NC/NCB/2025/2026/5100003001": {
+      "analyzedAt": "2026-01-14T11:14:55.976Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000005/C/NCB/2025/2026/0902000001": {
+      "analyzedAt": "2026-01-14T11:14:59.253Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/NC/NRT/2024/2025/5700000000": {
+      "analyzedAt": "2026-01-14T11:15:02.011Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000005/G/NCB/2025/2026/6100003001": {
+      "analyzedAt": "2026-01-14T11:15:04.920Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/NC/NCB/2025/2026/1606000000": {
+      "analyzedAt": "2026-01-14T11:15:12.493Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000002/NC/SS/2024/2025/0400000000": {
+      "analyzedAt": "2026-01-14T11:15:15.041Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/G/NCB/2025/2026/2314000000": {
+      "analyzedAt": "2026-01-14T11:15:17.730Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000007/NC/NCB/2025/2026/5700000000": {
+      "analyzedAt": "2026-01-14T11:15:20.751Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000009/G/NCB/2025/2026/6400000000": {
+      "analyzedAt": "2026-01-14T11:15:23.432Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000004/G/ICB/2025/2026/1903000000": {
+      "analyzedAt": "2026-01-14T11:15:26.393Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000007/NC/NCB/2025/2026/1002000000": {
+      "analyzedAt": "2026-01-14T11:15:28.833Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000008/G/NCB/2023/2024/1305000000": {
+      "analyzedAt": "2026-01-14T11:15:31.192Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000002/NC/NCB/2025/2026/1606000000": {
+      "analyzedAt": "2026-01-14T11:15:33.725Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/G/ICB/2025/2026/0901000000": {
+      "analyzedAt": "2026-01-14T11:15:36.393Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000004/C/ICB/2024/2025/1903001001": {
+      "analyzedAt": "2026-01-14T11:15:39.564Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000007/C/ICB/2024/2025/1903001001": {
+      "analyzedAt": "2026-01-14T11:15:42.638Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000005/C/ICB/2024/2025/1903001001": {
+      "analyzedAt": "2026-01-14T11:15:46.158Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000006/C/ICB/2024/2025/1903001001": {
+      "analyzedAt": "2026-01-14T11:15:49.478Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000006/C/NCB/2025/2026/5200000000": {
+      "analyzedAt": "2026-01-14T11:15:52.117Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000008/G/NCB/2025/2026/1203000000": {
+      "analyzedAt": "2026-01-14T11:15:54.989Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000001/NC/NCB/2025/2026/5400000000": {
+      "analyzedAt": "2026-01-14T11:15:57.335Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/G/RFQ/2025/2026/1402000000": {
+      "analyzedAt": "2026-01-14T11:15:59.939Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000002/NC/NCB/2025/2026/1402000000": {
+      "analyzedAt": "2026-01-14T11:16:02.348Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000003/NC/NCB/2025/2026/1606000000": {
+      "analyzedAt": "2026-01-14T11:16:05.203Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000003/NC/NCB/2025/2026/4300003002": {
+      "analyzedAt": "2026-01-14T11:16:07.535Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000002/G/NCB/2025/2026/1606000000": {
+      "analyzedAt": "2026-01-14T11:16:10.271Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000008/NC/NCB/2025/2026/5600003001": {
+      "analyzedAt": "2026-01-14T11:16:12.957Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000001/W/NCB/2025/2026/6400000000": {
+      "analyzedAt": "2026-01-14T11:16:15.387Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000018/C/ICB/2022/2023/1804000000": {
+      "analyzedAt": "2026-01-14T11:16:18.295Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000008/NC/NCB/2023/2024/5600003001": {
+      "analyzedAt": "2026-01-14T11:16:20.787Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/G/RFQ/2025/2026/0404000000": {
+      "analyzedAt": "2026-01-14T11:16:23.416Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000004/G/NCB/2025/2026/5800003002": {
+      "analyzedAt": "2026-01-14T11:16:25.821Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000004/G/NCB/2025/2026/6700003001": {
+      "analyzedAt": "2026-01-14T11:16:28.444Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000004/G/NCB/2025/2026/5000003003": {
+      "analyzedAt": "2026-01-14T11:16:31.399Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000004/NC/SS/2025/2026/1420000000": {
+      "analyzedAt": "2026-01-14T11:16:34.371Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000005/NC/NCB/2025/2026/1202000000": {
+      "analyzedAt": "2026-01-14T11:16:37.270Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000001/G/NCB/2025/2026/1806000000": {
+      "analyzedAt": "2026-01-14T11:16:39.979Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000006/G/NCB/2025/2026/1601000000": {
+      "analyzedAt": "2026-01-14T11:16:42.661Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/G/NRT/2025/2026/6400003002": {
+      "analyzedAt": "2026-01-14T11:16:45.558Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000002/NC/NCB/2024/2025/2314000000": {
+      "analyzedAt": "2026-01-14T11:16:48.179Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/G/RFQ/2023/2024/2314000000": {
+      "analyzedAt": "2026-01-14T11:16:50.612Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000005/NC/NCB/2023/2024/2314000000": {
+      "analyzedAt": "2026-01-14T11:16:53.157Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000022/NC/NCB/2024/2025/1602000000": {
+      "analyzedAt": "2026-01-14T11:16:55.895Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000005/NC/NCB/2025/2026/1603000000": {
+      "analyzedAt": "2026-01-14T11:16:58.663Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000006/NC/NCB/2025/2026/1603000000": {
+      "analyzedAt": "2026-01-14T11:17:01.479Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000012/G/NCB/2025/2026/0902000000": {
+      "analyzedAt": "2026-01-14T11:17:04.462Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000011/G/NCB/2025/2026/1417000000": {
+      "analyzedAt": "2026-01-14T11:17:07.408Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000008/G/NCB/2025/2026/4900000000": {
+      "analyzedAt": "2026-01-14T11:17:10.398Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000002/NC/NCB/2024/2025/0800000000": {
+      "analyzedAt": "2026-01-14T11:17:13.050Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/G/NCB/2024/2025/7000003001": {
+      "analyzedAt": "2026-01-14T11:17:15.500Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000006/W/NCB/2024/2025/1419000000": {
+      "analyzedAt": "2026-01-14T11:17:17.965Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000003/G/NCB/2025/2026/0901001016": {
+      "analyzedAt": "2026-01-14T11:17:20.560Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000005/G/NCB/2025/2026/5400000000": {
+      "analyzedAt": "2026-01-14T11:17:23.193Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/G/NCB/2025/2026/1202000000": {
+      "analyzedAt": "2026-01-14T11:17:25.699Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000010/NC/NCB/2025/2026/1001000000": {
+      "analyzedAt": "2026-01-14T11:17:28.739Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/G/NCB/2025/2026/1209000000": {
+      "analyzedAt": "2026-01-14T11:17:31.343Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000035/NC/NCB/2021/2022/1203000000": {
+      "analyzedAt": "2026-01-14T11:17:33.986Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000034/NC/NCB/2021/2022/1203000000": {
+      "analyzedAt": "2026-01-14T11:17:36.465Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000003/C/NCB/2024/2025/1000000000": {
+      "analyzedAt": "2026-01-14T11:17:39.561Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000004/NC/NCB/2022/2023/2308000000": {
+      "analyzedAt": "2026-01-14T11:17:41.960Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/C/NCB/2025/2026/4100000000": {
+      "analyzedAt": "2026-01-14T11:17:44.472Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000010/G/NCB/2025/2026/1417000000": {
+      "analyzedAt": "2026-01-14T11:17:46.906Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/C/ICB/2025/2026/1602000000": {
+      "analyzedAt": "2026-01-14T11:17:49.397Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000035/G/NCB/2023/2024/1203000000": {
+      "analyzedAt": "2026-01-14T11:17:51.888Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000017/NC/NCB/2025/2026/1602000000": {
+      "analyzedAt": "2026-01-14T11:17:59.379Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000005/C/SS/2025/2026/0108000000": {
+      "analyzedAt": "2026-01-14T11:18:02.107Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000004/G/NCB/2025/2026/7000001001": {
+      "analyzedAt": "2026-01-14T11:18:04.767Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000005/G/RFQ/2025/2026/0702000000": {
+      "analyzedAt": "2026-01-14T11:18:07.387Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000010/G/NCB/2025/2026/4800000000": {
+      "analyzedAt": "2026-01-14T11:18:09.640Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000003/C/NCB/2025/2026/5600000000": {
+      "analyzedAt": "2026-01-14T11:18:12.387Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000002/W/SS/2025/2026/1806000000": {
+      "analyzedAt": "2026-01-14T11:18:15.244Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000002/NC/NCB/2023/2024/1806000000": {
+      "analyzedAt": "2026-01-14T11:18:17.841Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/NC/NCB/2023/2024/0400000000": {
+      "analyzedAt": "2026-01-14T11:18:20.650Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000003/NC/SS/2024/2025/1203000000": {
+      "analyzedAt": "2026-01-14T11:18:23.403Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000001/W/NCB/2025/2026/6100000000": {
+      "analyzedAt": "2026-01-14T11:18:26.323Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000015/G/NCB/2025/2026/2315000000": {
+      "analyzedAt": "2026-01-14T11:18:29.076Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000022/NC/NCB/2025/2026/7000000000": {
+      "analyzedAt": "2026-01-14T11:18:31.828Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000018/C/NCB/2023/2024/1200001000": {
+      "analyzedAt": "2026-01-14T11:18:34.468Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000003/C/RFQ/2025/2026/0702000000": {
+      "analyzedAt": "2026-01-14T11:18:37.131Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000002/W/NCB/2025/2026/6100000000": {
+      "analyzedAt": "2026-01-14T11:18:39.863Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000004/C/NCB/2024/2025/8100000000": {
+      "analyzedAt": "2026-01-14T11:18:42.339Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/G/NCB/2025/2026/8100000000": {
+      "analyzedAt": "2026-01-14T11:18:45.017Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000040/C/NCB/2022/2023/1200001000": {
+      "analyzedAt": "2026-01-14T11:18:47.863Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000005/NC/NCB/2025/2026/4700003001": {
+      "analyzedAt": "2026-01-14T11:18:50.537Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000006/NC/NCB/2024/2025/1421000000": {
+      "analyzedAt": "2026-01-14T11:18:53.243Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000012/G/NCB/2025/2026/5100000000": {
+      "analyzedAt": "2026-01-14T11:18:55.626Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000026/C/NCB/2023/2024/1200001000": {
+      "analyzedAt": "2026-01-14T11:18:58.569Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000005/G/SS/2025/2026/0901000000": {
+      "analyzedAt": "2026-01-14T11:19:01.389Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000013/G/NCB/2025/2026/1203000000": {
+      "analyzedAt": "2026-01-14T11:19:03.717Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000012/G/NCB/2025/2026/1203000000": {
+      "analyzedAt": "2026-01-14T11:19:06.282Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/C/NCB/2025/2026/1203000000": {
+      "analyzedAt": "2026-01-14T11:19:09.010Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000001/G/ICB/2024/2025/1605000000": {
+      "analyzedAt": "2026-01-14T11:19:11.745Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000004/G/SS/2025/2026/0901000000": {
+      "analyzedAt": "2026-01-14T11:19:14.612Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000015/C/ICB/2022/2023/1200001000": {
+      "analyzedAt": "2026-01-14T11:19:17.182Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000029/C/NCB/2023/2024/1200001000": {
+      "analyzedAt": "2026-01-14T11:19:19.842Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000005/C/ICB/2023/2024/1200001000": {
+      "analyzedAt": "2026-01-14T11:19:23.493Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000011/NC/NCB/2025/2026/4500003002": {
+      "analyzedAt": "2026-01-14T11:19:25.929Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000009/G/NCB/2025/2026/1417000000": {
+      "analyzedAt": "2026-01-14T11:19:28.441Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000006/C/NCB/2025/2026/2201000000": {
+      "analyzedAt": "2026-01-14T11:19:31.097Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000002/NC/NCB/2024/2025/1200000000": {
+      "analyzedAt": "2026-01-14T11:19:33.785Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000022/NC/NCB/2025/2026/1203000000": {
+      "analyzedAt": "2026-01-14T11:19:36.101Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000006/G/NCB/2025/2026/0300000000": {
+      "analyzedAt": "2026-01-14T11:19:38.858Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000003/NC/NCB/2024/2025/1700000000": {
+      "analyzedAt": "2026-01-14T11:19:41.220Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000003/NC/NCB/2024/2025/0800000000": {
+      "analyzedAt": "2026-01-14T11:19:44.005Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000008/C/NCB/2024/2025/2201000000": {
+      "analyzedAt": "2026-01-14T11:19:46.647Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000012/C/NCB/2024/2025/2201000000": {
+      "analyzedAt": "2026-01-14T11:19:49.404Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/G/NRT/2025/2026/4800000000": {
+      "analyzedAt": "2026-01-14T11:19:52.615Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000005/C/ICB/2025/2026/2204000000": {
+      "analyzedAt": "2026-01-14T11:19:55.346Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000005/C/NCB/2025/2026/2201000000": {
+      "analyzedAt": "2026-01-14T11:19:57.988Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000007/NC/NCB/2025/2026/5100003001": {
+      "analyzedAt": "2026-01-14T11:20:00.279Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000003/NC/NCB/2024/2025/2305000000": {
+      "analyzedAt": "2026-01-14T11:20:03.015Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000002/NC/NCB/2025/2026/1500000000": {
+      "analyzedAt": "2026-01-14T11:20:05.763Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/NC/NCB/2023/2024/2800000000": {
+      "analyzedAt": "2026-01-14T11:20:08.216Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000004/NC/NCB/2021/2022/2800000000": {
+      "analyzedAt": "2026-01-14T11:20:11.062Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000003/C/IRT/2023/2024/2305000000": {
+      "analyzedAt": "2026-01-14T11:20:13.752Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000002/G/NCB/2025/2026/1500000000": {
+      "analyzedAt": "2026-01-14T11:20:16.281Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000002/NC/NCB/2025/2026/6200000000": {
+      "analyzedAt": "2026-01-14T11:20:18.620Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000004/W/NCB/2025/2026/1808000000": {
+      "analyzedAt": "2026-01-14T11:20:21.426Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/C/NCB/2025/2026/1808000000": {
+      "analyzedAt": "2026-01-14T11:20:24.383Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000002/C/NCB/2025/2026/1808000000": {
+      "analyzedAt": "2026-01-14T11:20:27.414Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000005/NC/NCB/2025/2026/1002000000": {
+      "analyzedAt": "2026-01-14T11:20:29.953Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000003/NC/NCB/2025/2026/1500000000": {
+      "analyzedAt": "2026-01-14T11:20:32.437Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000002/NC/NCB/2025/2026/1419000000": {
+      "analyzedAt": "2026-01-14T11:20:35.022Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/G/NCB/2024/2025/0800000000": {
+      "analyzedAt": "2026-01-14T11:20:37.491Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/G/NRT/2025/2026/5800003001": {
+      "analyzedAt": "2026-01-14T11:20:44.953Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000011/NC/NCB/2025/2026/0702000000": {
+      "analyzedAt": "2026-01-14T11:20:47.729Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/C/NCB/2025/2026/2204000000": {
+      "analyzedAt": "2026-01-14T11:20:50.642Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000007/NC/NCB/2025/2026/1200000000": {
+      "analyzedAt": "2026-01-14T11:20:53.376Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000016/C/NCB/2024/2025/5300000000": {
+      "analyzedAt": "2026-01-14T11:20:55.917Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000005/NC/NCB/2022/2023/1800000000": {
+      "analyzedAt": "2026-01-14T11:20:58.601Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000002/NC/SS/2025/2026/0113000000": {
+      "analyzedAt": "2026-01-14T11:21:01.085Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000001/C/ICB/2025/2026/0113000000": {
+      "analyzedAt": "2026-01-14T11:21:04.002Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000011/G/NCB/2025/2026/4900000000": {
+      "analyzedAt": "2026-01-14T11:21:06.865Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000005/NC/NCB/2025/2026/5300000000": {
+      "analyzedAt": "2026-01-14T11:21:09.661Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000033/G/NCB/2022/2023/1417000000": {
+      "analyzedAt": "2026-01-14T11:21:12.904Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000002/NC/NCB/2025/2026/4200003001": {
+      "analyzedAt": "2026-01-14T11:21:15.378Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/NC/NCB/2024/2025/1804000000": {
+      "analyzedAt": "2026-01-14T11:21:18.060Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000004/G/NCB/2023/2024/1605000000": {
+      "analyzedAt": "2026-01-14T11:21:20.334Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000006/C/NCB/2024/2025/1605000000": {
+      "analyzedAt": "2026-01-14T11:21:23.310Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000007/C/NCB/2025/2026/5300000000": {
+      "analyzedAt": "2026-01-14T11:21:26.329Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000003/NC/NCB/2024/2025/2201000000": {
+      "analyzedAt": "2026-01-14T11:21:28.908Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/NC/NCB/2024/2025/1902512000": {
+      "analyzedAt": "2026-01-14T11:21:31.495Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000002/NC/NCB/2024/2025/1902512000": {
+      "analyzedAt": "2026-01-14T11:21:33.970Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/NC/NCB/2024/2025/8000000000": {
+      "analyzedAt": "2026-01-14T11:21:36.405Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000014/C/NCB/2022/2023/0108000000": {
+      "analyzedAt": "2026-01-14T11:21:39.064Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000003/NC/NCB/2022/2023/1203000000": {
+      "analyzedAt": "2026-01-14T11:21:41.817Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/C/NRT/2025/2026/1605000000": {
+      "analyzedAt": "2026-01-14T11:21:45.119Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000057/NC/NCB/2021/2022/1203000000": {
+      "analyzedAt": "2026-01-14T11:21:47.856Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/NC/NCB/2023/2024/1203000000": {
+      "analyzedAt": "2026-01-14T11:21:50.751Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000011/NC/NCB/2025/2026/1203000000": {
+      "analyzedAt": "2026-01-14T11:21:53.422Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000007/G/NCB/2025/2026/1203000000": {
+      "analyzedAt": "2026-01-14T11:21:56.027Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000015/G/NCB/2025/2026/0901000000": {
+      "analyzedAt": "2026-01-14T11:21:58.852Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/NC/NRT/2025/2026/8100000000": {
+      "analyzedAt": "2026-01-14T11:22:01.424Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000001/W/ICB/2023/2024/6300000000": {
+      "analyzedAt": "2026-01-14T11:22:04.264Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000006/NC/NCB/2024/2025/1806000000": {
+      "analyzedAt": "2026-01-14T11:22:06.725Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000003/W/SS/2023/2024/2500001000": {
+      "analyzedAt": "2026-01-14T11:22:09.348Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000038/G/NCB/2024/2025/0901000000": {
+      "analyzedAt": "2026-01-14T11:22:11.977Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000005/NC/NCB/2024/2025/6700003001": {
+      "analyzedAt": "2026-01-14T11:22:14.787Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000003/G/NCB/2025/2026/6700003001": {
+      "analyzedAt": "2026-01-14T11:22:17.507Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000010/G/NCB/2025/2026/0902000000": {
+      "analyzedAt": "2026-01-14T11:22:19.817Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000005/NC/NCB/2025/2026/5900000000": {
+      "analyzedAt": "2026-01-14T11:22:22.318Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000007/NC/NCB/2025/2026/1305000000": {
+      "analyzedAt": "2026-01-14T11:22:25.208Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000012/NC/NCB/2025/2026/1305000000": {
+      "analyzedAt": "2026-01-14T11:22:28.107Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000012/G/NCB/2025/2026/1602000000": {
+      "analyzedAt": "2026-01-14T11:22:30.447Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000002/C/ICB/2024/2025/1804000000": {
+      "analyzedAt": "2026-01-14T11:22:32.986Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000007/NC/NCB/2025/2026/4100000000": {
+      "analyzedAt": "2026-01-14T11:22:35.499Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000020/NC/NCB/2025/2026/7000000000": {
+      "analyzedAt": "2026-01-14T11:22:38.118Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/W/NCB/2025/2026/4100000000": {
+      "analyzedAt": "2026-01-14T11:22:40.565Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000004/C/NCB/2025/2026/2201000000": {
+      "analyzedAt": "2026-01-14T11:22:43.059Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000003/G/NCB/2025/2026/5800003001": {
+      "analyzedAt": "2026-01-14T11:22:45.885Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000008/G/NCB/2024/2025/5700000000": {
+      "analyzedAt": "2026-01-14T11:22:48.441Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000007/G/NCB/2025/2026/5700000000": {
+      "analyzedAt": "2026-01-14T11:22:51.183Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000007/NC/NCB/2024/2025/0701000000": {
+      "analyzedAt": "2026-01-14T11:22:53.811Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000006/NC/NCB/2024/2025/0701000000": {
+      "analyzedAt": "2026-01-14T11:22:56.562Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000015/G/NCB/2024/2025/0701000000": {
+      "analyzedAt": "2026-01-14T11:23:00.035Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000004/G/NCB/2025/2026/3100000000": {
+      "analyzedAt": "2026-01-14T11:23:02.635Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000006/NC/NCB/2024/2025/2701000000": {
+      "analyzedAt": "2026-01-14T11:23:05.321Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000011/C/NCB/2023/2024/1804000000": {
+      "analyzedAt": "2026-01-14T11:23:07.856Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000011/G/NCB/2025/2026/1602000000": {
+      "analyzedAt": "2026-01-14T11:23:14.884Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/C/NCB/2025/2026/8300000000": {
+      "analyzedAt": "2026-01-14T11:23:18.134Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000004/NC/NCB/2025/2026/1300000000": {
+      "analyzedAt": "2026-01-14T11:23:21.277Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000002/C/SS/2025/2026/1300000000": {
+      "analyzedAt": "2026-01-14T11:23:23.756Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/G/NCB/2025/2026/1421000000": {
+      "analyzedAt": "2026-01-14T11:23:26.748Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000002/G/NCB/2025/2026/5400001000": {
+      "analyzedAt": "2026-01-14T11:23:29.369Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000005/W/NCB/2025/2026/6400000000": {
+      "analyzedAt": "2026-01-14T11:23:32.002Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000006/NC/NCB/2025/2026/7000000000": {
+      "analyzedAt": "2026-01-14T11:23:34.977Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000004/NC/NCB/2023/2024/4100000000": {
+      "analyzedAt": "2026-01-14T11:23:37.837Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000008/G/NCB/2024/2025/2701000000": {
+      "analyzedAt": "2026-01-14T11:23:40.610Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000010/NC/NCB/2025/2026/5700000000": {
+      "analyzedAt": "2026-01-14T11:23:42.855Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/NC/NCB/2025/2026/2601000000": {
+      "analyzedAt": "2026-01-14T11:23:45.605Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000006/NC/NCB/2025/2026/6600000000": {
+      "analyzedAt": "2026-01-14T11:23:47.975Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000002/C/NRT/2025/2026/6500000000": {
+      "analyzedAt": "2026-01-14T11:23:50.705Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/W/NCB/2025/2026/6600003002": {
+      "analyzedAt": "2026-01-14T11:23:53.508Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000003/C/NCB/2025/2026/1800000000": {
+      "analyzedAt": "2026-01-14T11:23:56.351Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000002/G/NCB/2025/2026/6600003002": {
+      "analyzedAt": "2026-01-14T11:23:58.938Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/C/NCB/2022/2023/8300000000": {
+      "analyzedAt": "2026-01-14T11:24:01.959Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000008/G/NCB/2025/2026/1601000000": {
+      "analyzedAt": "2026-01-14T11:24:04.647Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000008/NC/NCB/2025/2026/1601000000": {
+      "analyzedAt": "2026-01-14T11:24:07.367Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000042/G/NCB/2025/2026/0702000000": {
+      "analyzedAt": "2026-01-14T11:24:10.504Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/G/SS/2024/2025/1417000000": {
+      "analyzedAt": "2026-01-14T11:24:13.593Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000004/NC/NCB/2025/2026/2313000000": {
+      "analyzedAt": "2026-01-14T11:24:16.852Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000005/G/NCB/2025/2026/1412001000": {
+      "analyzedAt": "2026-01-14T11:24:19.395Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000003/NC/NCB/2025/2026/2313000000": {
+      "analyzedAt": "2026-01-14T11:24:21.789Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000011/G/NCB/2025/2026/7000000000": {
+      "analyzedAt": "2026-01-14T11:24:24.503Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000002/C/NCB/2025/2026/1802000000": {
+      "analyzedAt": "2026-01-14T11:24:27.243Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000058/G/NCB/2025/2026/0702000000": {
+      "analyzedAt": "2026-01-14T11:24:29.932Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000002/C/ICB/2025/2026/0901001014": {
+      "analyzedAt": "2026-01-14T11:24:32.517Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000048/G/NCB/2025/2026/0702000000": {
+      "analyzedAt": "2026-01-14T11:24:35.753Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000004/G/RFQ/2025/2026/1302000000": {
+      "analyzedAt": "2026-01-14T11:24:38.092Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000049/G/NCB/2025/2026/0702000000": {
+      "analyzedAt": "2026-01-14T11:24:40.720Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000051/G/NCB/2025/2026/0702000000": {
+      "analyzedAt": "2026-01-14T11:24:43.509Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000055/G/NCB/2025/2026/0702000000": {
+      "analyzedAt": "2026-01-14T11:24:46.132Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000053/G/NCB/2025/2026/0702000000": {
+      "analyzedAt": "2026-01-14T11:24:48.772Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/NC/RFQ/2023/2024/0109000000": {
+      "analyzedAt": "2026-01-14T11:24:51.127Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000008/G/NCB/2023/2024/6900003001": {
+      "analyzedAt": "2026-01-14T11:24:53.771Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000003/NC/NCB/2025/2026/0901001015": {
+      "analyzedAt": "2026-01-14T11:24:56.345Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/C/NCB/2025/2026/0901001016": {
+      "analyzedAt": "2026-01-14T11:24:59.217Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000007/C/NCB/2025/2026/0901001015": {
+      "analyzedAt": "2026-01-14T11:25:02.086Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000006/G/NCB/2025/2026/4900000000": {
+      "analyzedAt": "2026-01-14T11:25:04.487Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000004/NC/NCB/2025/2026/6100000000": {
+      "analyzedAt": "2026-01-14T11:25:07.488Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/G/NCB/2025/2026/4000000000": {
+      "analyzedAt": "2026-01-14T11:25:10.005Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000005/NC/NCB/2025/2026/1420000000": {
+      "analyzedAt": "2026-01-14T11:25:12.961Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000005/NC/NCB/2025/2026/1302000000": {
+      "analyzedAt": "2026-01-14T11:25:15.430Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000015/C/NCB/2022/2023/1400000000": {
+      "analyzedAt": "2026-01-14T11:25:18.043Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/NC/NRT/2025/2026/4000000000": {
+      "analyzedAt": "2026-01-14T11:25:20.875Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/C/NRT/2024/2025/1802000000": {
+      "analyzedAt": "2026-01-14T11:25:23.943Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000006/G/NCB/2025/2026/1412006000": {
+      "analyzedAt": "2026-01-14T11:25:26.543Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000014/NC/NCB/2023/2024/1001000000": {
+      "analyzedAt": "2026-01-14T11:25:29.303Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000015/G/NCB/2025/2026/7000000000": {
+      "analyzedAt": "2026-01-14T11:25:31.735Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000002/NC/NCB/2025/2026/2304000000": {
+      "analyzedAt": "2026-01-14T11:25:34.051Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000003/NC/RFQ/2025/2026/1402000000": {
+      "analyzedAt": "2026-01-14T11:25:36.607Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000008/G/NCB/2025/2026/5500000000": {
+      "analyzedAt": "2026-01-14T11:25:39.270Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/W/NCB/2025/2026/1808000000": {
+      "analyzedAt": "2026-01-14T11:25:42.156Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000009/C/NCB/2024/2025/1802000000": {
+      "analyzedAt": "2026-01-14T11:25:49.713Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000002/NC/NCB/2025/2026/1400000000": {
+      "analyzedAt": "2026-01-14T11:25:52.565Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000015/G/NCB/2025/2026/2318000000": {
+      "analyzedAt": "2026-01-14T11:25:54.974Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000012/G/NCB/2025/2026/4100000000": {
+      "analyzedAt": "2026-01-14T11:25:57.685Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/G/NCB/2025/2026/6200003001": {
+      "analyzedAt": "2026-01-14T11:26:00.389Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000006/G/NCB/2023/2024/4700000000": {
+      "analyzedAt": "2026-01-14T11:26:02.896Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/W/NCB/2025/2026/4500000000": {
+      "analyzedAt": "2026-01-14T11:26:05.636Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000003/G/NCB/2024/2025/2300000000": {
+      "analyzedAt": "2026-01-14T11:26:08.232Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000002/NC/NCB/2023/2024/1700000000": {
+      "analyzedAt": "2026-01-14T11:26:10.881Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000009/NC/NCB/2025/2026/4700000000": {
+      "analyzedAt": "2026-01-14T11:26:13.601Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000004/G/NCB/2025/2026/6200003001": {
+      "analyzedAt": "2026-01-14T11:26:16.144Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/NC/NCB/2024/2025/0200000000": {
+      "analyzedAt": "2026-01-14T11:26:18.642Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000004/G/NCB/2025/2026/5300003001": {
+      "analyzedAt": "2026-01-14T11:26:21.061Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000005/G/NCB/2025/2026/5300003001": {
+      "analyzedAt": "2026-01-14T11:26:23.342Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000002/W/NCB/2025/2026/0702000000": {
+      "analyzedAt": "2026-01-14T11:26:26.208Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000025/G/NCB/2025/2026/0901000000": {
+      "analyzedAt": "2026-01-14T11:26:29.114Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000001/G/RFQ/2025/2026/8000000000": {
+      "analyzedAt": "2026-01-14T11:26:31.363Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000050/G/NCB/2025/2026/0702000000": {
+      "analyzedAt": "2026-01-14T11:26:34.006Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000002/NC/NCB/2025/2026/0900001005": {
+      "analyzedAt": "2026-01-14T11:26:36.727Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/NC/SS/2024/2025/8000000000": {
+      "analyzedAt": "2026-01-14T11:26:39.626Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000013/G/NCB/2025/2026/0902000000": {
+      "analyzedAt": "2026-01-14T11:26:42.810Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/G/NCB/2024/2025/2500001000": {
+      "analyzedAt": "2026-01-14T11:26:45.426Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000011/NC/NCB/2025/2026/4700000000": {
+      "analyzedAt": "2026-01-14T11:26:48.165Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000005/C/NCB/2023/2024/1804000000": {
+      "analyzedAt": "2026-01-14T11:26:51.075Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000006/NC/SS/2024/2025/0829000000": {
+      "analyzedAt": "2026-01-14T11:26:53.562Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/NC/NCB/2025/2026/2900000000": {
+      "analyzedAt": "2026-01-14T11:26:56.155Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/NC/NCB/2025/2026/1903000000": {
+      "analyzedAt": "2026-01-14T11:26:59.006Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000006/G/NCB/2023/2024/1903000000": {
+      "analyzedAt": "2026-01-14T11:27:02.071Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000002/G/ICB/2025/2026/1903000000": {
+      "analyzedAt": "2026-01-14T11:27:07.959Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000002/NC/NCB/2023/2024/8400000000": {
+      "analyzedAt": "2026-01-14T11:27:10.434Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000005/W/NCB/2025/2026/1804000000": {
+      "analyzedAt": "2026-01-14T11:27:13.375Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000004/W/SS/2025/2026/1804000000": {
+      "analyzedAt": "2026-01-14T11:27:15.897Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000002/W/NCB/2025/2026/2701000000": {
+      "analyzedAt": "2026-01-14T11:27:18.575Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/NC/SS/2025/2026/2204000000": {
+      "analyzedAt": "2026-01-14T11:27:21.363Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000003/G/NCB/2025/2026/5900003001": {
+      "analyzedAt": "2026-01-14T11:27:23.906Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/W/ICB/2024/2025/5000000000": {
+      "analyzedAt": "2026-01-14T11:27:26.632Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000006/NC/NCB/2025/2026/5200003001": {
+      "analyzedAt": "2026-01-14T11:27:28.948Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000002/NC/SS/2024/2025/1204000000": {
+      "analyzedAt": "2026-01-14T11:27:31.600Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000004/NC/NCB/2025/2026/5000003003": {
+      "analyzedAt": "2026-01-14T11:27:33.918Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000003/NC/SS/2024/2025/2300000000": {
+      "analyzedAt": "2026-01-14T11:27:36.431Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000005/NC/NCB/2024/2025/2304000000": {
+      "analyzedAt": "2026-01-14T11:27:38.784Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000002/W/NCB/2025/2026/1000000000": {
+      "analyzedAt": "2026-01-14T11:27:41.337Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000006/NC/NCB/2025/2026/1305000000": {
+      "analyzedAt": "2026-01-14T11:27:43.774Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000014/C/ICB/2023/2024/0901001015": {
+      "analyzedAt": "2026-01-14T11:27:46.854Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000005/G/NCB/2023/2024/1700000000": {
+      "analyzedAt": "2026-01-14T11:27:49.347Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000005/C/SS/2025/2026/0901001017": {
+      "analyzedAt": "2026-01-14T11:27:52.349Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000010/G/NCB/2025/2026/6400000000": {
+      "analyzedAt": "2026-01-14T11:27:55.243Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000004/W/NCB/2025/2026/6400000000": {
+      "analyzedAt": "2026-01-14T11:27:58.063Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000004/G/NCB/2025/2026/4800003002": {
+      "analyzedAt": "2026-01-14T11:28:00.549Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000005/NC/NCB/2025/2026/1305000000": {
+      "analyzedAt": "2026-01-14T11:28:03.434Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/C/ICB/2023/2024/1420000000": {
+      "analyzedAt": "2026-01-14T11:28:06.314Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000002/G/NCB/2025/2026/1000001000": {
+      "analyzedAt": "2026-01-14T11:28:08.639Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000002/W/NCB/2025/2026/1808000000": {
+      "analyzedAt": "2026-01-14T11:28:11.461Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000004/G/NCB/2025/2026/5700003002": {
+      "analyzedAt": "2026-01-14T11:28:14.076Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000005/G/NCB/2025/2026/6100000000": {
+      "analyzedAt": "2026-01-14T11:28:16.603Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000008/NC/NCB/2025/2026/4400000000": {
+      "analyzedAt": "2026-01-14T11:28:19.334Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000034/G/NCB/2023/2024/4400000000": {
+      "analyzedAt": "2026-01-14T11:28:21.941Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/G/NCB/2025/2026/2307000000": {
+      "analyzedAt": "2026-01-14T11:28:24.481Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000009/C/NCB/2025/2026/1202000000": {
+      "analyzedAt": "2026-01-14T11:28:27.105Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000003/NC/NCB/2025/2026/4700003001": {
+      "analyzedAt": "2026-01-14T11:28:29.698Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000002/W/IRT/2020/2021/0901000000": {
+      "analyzedAt": "2026-01-14T11:28:32.435Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000007/NC/NCB/2024/2025/1200000000": {
+      "analyzedAt": "2026-01-14T11:28:34.610Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000004/NC/NCB/2022/2023/8300000000": {
+      "analyzedAt": "2026-01-14T11:28:38.044Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000002/NC/NCB/2023/2024/4500000000": {
+      "analyzedAt": "2026-01-14T11:28:40.630Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000026/G/NCB/2022/2023/4500000000": {
+      "analyzedAt": "2026-01-14T11:28:43.197Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000005/NC/RFQ/2025/2026/4200003002": {
+      "analyzedAt": "2026-01-14T11:28:45.737Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/NC/NCB/2025/2026/1412008000": {
+      "analyzedAt": "2026-01-14T11:28:48.067Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000008/G/NCB/2025/2026/1412008000": {
+      "analyzedAt": "2026-01-14T11:28:50.569Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000007/G/NCB/2025/2026/1412008000": {
+      "analyzedAt": "2026-01-14T11:28:53.039Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000004/NC/NCB/2025/2026/1412008000": {
+      "analyzedAt": "2026-01-14T11:28:55.699Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/G/NCB/2025/2026/0200000000": {
+      "analyzedAt": "2026-01-14T11:28:58.207Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000005/G/NCB/2025/2026/1412008000": {
+      "analyzedAt": "2026-01-14T11:29:00.988Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000004/G/NCB/2025/2026/5400000000": {
+      "analyzedAt": "2026-01-14T11:29:03.493Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000010/W/NCB/2024/2025/4200000000": {
+      "analyzedAt": "2026-01-14T11:29:06.163Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000002/NC/NCB/2024/2025/4200003002": {
+      "analyzedAt": "2026-01-14T11:29:08.968Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000004/NC/RFQ/2025/2026/0200000000": {
+      "analyzedAt": "2026-01-14T11:29:11.301Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000007/NC/NCB/2023/2024/1204000000": {
+      "analyzedAt": "2026-01-14T11:29:18.350Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/G/SS/2025/2026/1204000000": {
+      "analyzedAt": "2026-01-14T11:29:21.122Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000002/NC/NCB/2025/2026/0701000000": {
+      "analyzedAt": "2026-01-14T11:29:23.837Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000002/C/ICB/2024/2025/1808000000": {
+      "analyzedAt": "2026-01-14T11:29:26.728Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/C/ICB/2024/2025/1808000000": {
+      "analyzedAt": "2026-01-14T11:29:29.765Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000002/C/NCB/2025/2026/1200000000": {
+      "analyzedAt": "2026-01-14T11:29:32.581Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000003/G/NCB/2025/2026/0108000000": {
+      "analyzedAt": "2026-01-14T11:29:34.972Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/C/NRT/2025/2026/6100000000": {
+      "analyzedAt": "2026-01-14T11:29:37.619Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/NC/NCB/2025/2026/0400000000": {
+      "analyzedAt": "2026-01-14T11:29:40.351Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000004/NC/NCB/2025/2026/1420000000": {
+      "analyzedAt": "2026-01-14T11:29:42.983Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000002/NC/RFQ/2025/2026/1400000000": {
+      "analyzedAt": "2026-01-14T11:29:45.388Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000011/G/NCB/2024/2025/1808000000": {
+      "analyzedAt": "2026-01-14T11:29:47.732Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000006/NC/NCB/2025/2026/5500000000": {
+      "analyzedAt": "2026-01-14T11:29:50.344Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000003/G/ICB/2025/2026/1903000000": {
+      "analyzedAt": "2026-01-14T11:29:53.296Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000001/G/ICB/2025/2026/1903000000": {
+      "analyzedAt": "2026-01-14T11:29:55.833Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000022/NC/NCB/2023/2024/1605000000": {
+      "analyzedAt": "2026-01-14T11:29:58.672Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000003/C/NCB/2025/2026/6100000000": {
+      "analyzedAt": "2026-01-14T11:30:01.124Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000007/W/NRT/2024/2025/1802000000": {
+      "analyzedAt": "2026-01-14T11:30:03.793Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000002/NC/RFQ/2024/2025/2314000000": {
+      "analyzedAt": "2026-01-14T11:30:06.410Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000007/W/NCB/2025/2026/6100000000": {
+      "analyzedAt": "2026-01-14T11:30:09.266Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000004/W/NCB/2025/2026/6100000000": {
+      "analyzedAt": "2026-01-14T11:30:12.191Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000003/NC/NCB/2025/2026/1806000000": {
+      "analyzedAt": "2026-01-14T11:30:14.660Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000003/G/NCB/2025/2026/8500000000": {
+      "analyzedAt": "2026-01-14T11:30:17.003Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000006/NC/NCB/2025/2026/1417000000": {
+      "analyzedAt": "2026-01-14T11:30:19.379Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000005/NC/NCB/2025/2026/1417000000": {
+      "analyzedAt": "2026-01-14T11:30:22.074Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/G/NCB/2025/2026/2001000000": {
+      "analyzedAt": "2026-01-14T11:30:24.405Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000028/G/NCB/2024/2025/1400000000": {
+      "analyzedAt": "2026-01-14T11:30:26.906Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/NC/RFQ/2024/2025/2314000000": {
+      "analyzedAt": "2026-01-14T11:30:29.179Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000004/C/NCB/2025/2026/6100000000": {
+      "analyzedAt": "2026-01-14T11:30:31.971Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000007/C/NCB/2023/2024/6500000000": {
+      "analyzedAt": "2026-01-14T11:30:35.127Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/G/SS/2023/2024/2300000000": {
+      "analyzedAt": "2026-01-14T11:30:37.715Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000009/NC/NCB/2024/2025/1421000000": {
+      "analyzedAt": "2026-01-14T11:30:40.410Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/G/NCB/2024/2025/2300000000": {
+      "analyzedAt": "2026-01-14T11:30:42.533Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000002/G/NCB/2023/2024/2300000000": {
+      "analyzedAt": "2026-01-14T11:30:44.917Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000002/W/NCB/2023/2024/4500003001": {
+      "analyzedAt": "2026-01-14T11:30:47.568Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000002/NC/NCB/2023/2024/4500003001": {
+      "analyzedAt": "2026-01-14T11:30:49.984Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000004/NC/NCB/2022/2023/4500003001": {
+      "analyzedAt": "2026-01-14T11:30:52.078Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/C/NCB/2025/2026/1903001002": {
+      "analyzedAt": "2026-01-14T11:30:58.561Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000004/NC/NCB/2023/2024/4000000000": {
+      "analyzedAt": "2026-01-14T11:31:01.174Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/W/NCB/2024/2025/1804000000": {
+      "analyzedAt": "2026-01-14T11:31:03.617Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000006/G/NCB/2025/2026/6500003002": {
+      "analyzedAt": "2026-01-14T11:31:06.145Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000003/NC/NCB/2025/2026/6500003002": {
+      "analyzedAt": "2026-01-14T11:31:08.690Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000002/NC/NCB/2025/2026/6500003002": {
+      "analyzedAt": "2026-01-14T11:31:11.052Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/C/NCB/2025/2026/4800000000": {
+      "analyzedAt": "2026-01-14T11:31:14.218Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000004/G/NCB/2025/2026/1417000000": {
+      "analyzedAt": "2026-01-14T11:31:17.166Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000004/G/NCB/2025/2026/4100003001": {
+      "analyzedAt": "2026-01-14T11:31:19.543Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000018/NC/NCB/2025/2026/1203000000": {
+      "analyzedAt": "2026-01-14T11:31:22.311Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000003/C/NCB/2025/2026/0902000000": {
+      "analyzedAt": "2026-01-14T11:31:25.094Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000004/G/NCB/2025/2026/0108000000": {
+      "analyzedAt": "2026-01-14T11:31:27.753Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000032/G/NCB/2025/2026/0901000000": {
+      "analyzedAt": "2026-01-14T11:31:30.254Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000007/C/NCB/2025/2026/1000000000": {
+      "analyzedAt": "2026-01-14T11:31:33.055Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/G/NCB/2023/2024/0902000000": {
+      "analyzedAt": "2026-01-14T11:31:35.694Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000003/NC/NCB/2025/2026/1903000000": {
+      "analyzedAt": "2026-01-14T11:31:37.912Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000003/G/NCB/2025/2026/7000001001": {
+      "analyzedAt": "2026-01-14T11:31:40.572Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/C/SS/2025/2026/7000000000": {
+      "analyzedAt": "2026-01-14T11:31:43.834Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/G/NCB/2025/2026/1606000000": {
+      "analyzedAt": "2026-01-14T11:31:46.605Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000024/G/NCB/2024/2025/1605000000": {
+      "analyzedAt": "2026-01-14T11:31:49.106Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000002/G/NCB/2024/2025/0800000000": {
+      "analyzedAt": "2026-01-14T11:31:51.637Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/G/RFQ/2024/2025/5000003003": {
+      "analyzedAt": "2026-01-14T11:31:54.306Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000006/G/NCB/2023/2024/1203000000": {
+      "analyzedAt": "2026-01-14T11:31:57.036Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000013/G/NCB/2024/2025/1203000000": {
+      "analyzedAt": "2026-01-14T11:31:59.807Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000005/NC/RFQ/2025/2026/5700003001": {
+      "analyzedAt": "2026-01-14T11:32:02.704Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000093/NC/NCB/2020/2021/1203000000": {
+      "analyzedAt": "2026-01-14T11:32:05.586Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000002/NC/SS/2025/2026/0702000000": {
+      "analyzedAt": "2026-01-14T11:32:08.813Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000003/C/NCB/2025/2026/6500000000": {
+      "analyzedAt": "2026-01-14T11:32:11.555Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/NC/SS/2024/2025/0901001014": {
+      "analyzedAt": "2026-01-14T11:32:14.520Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000003/G/NCB/2025/2026/1412002000": {
+      "analyzedAt": "2026-01-14T11:32:17.271Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000001/NC/RFQ/2025/2026/2304000000": {
+      "analyzedAt": "2026-01-14T11:32:19.916Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000014/G/NCB/2025/2026/7000000000": {
+      "analyzedAt": "2026-01-14T11:32:22.911Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000012/G/NCB/2025/2026/7000000000": {
+      "analyzedAt": "2026-01-14T11:32:29.945Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000003/G/SS/2024/2025/1421000000": {
+      "analyzedAt": "2026-01-14T11:32:32.887Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000035/G/NCB/2025/2026/0901000000": {
+      "analyzedAt": "2026-01-14T11:32:35.563Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000005/G/NCB/2025/2026/1605000000": {
+      "analyzedAt": "2026-01-14T11:32:37.986Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000004/G/NCB/2025/2026/1605000000": {
+      "analyzedAt": "2026-01-14T11:32:40.354Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/NC/SS/2024/2025/2500001000": {
+      "analyzedAt": "2026-01-14T11:32:43.032Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000002/NC/NCB/2024/2025/2201000000": {
+      "analyzedAt": "2026-01-14T11:32:45.549Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000002/W/NCB/2025/2026/7000000000": {
+      "analyzedAt": "2026-01-14T11:32:48.257Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/C/NCB/2025/2026/0302000000": {
+      "analyzedAt": "2026-01-14T11:32:51.192Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000018/NC/NCB/2025/2026/7000000000": {
+      "analyzedAt": "2026-01-14T11:32:53.762Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000003/G/NCB/2025/2026/0301000000": {
+      "analyzedAt": "2026-01-14T11:32:56.332Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000008/NC/NCB/2025/2026/6300000000": {
+      "analyzedAt": "2026-01-14T11:32:58.733Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/NC/NCB/2025/2026/2310000000": {
+      "analyzedAt": "2026-01-14T11:33:01.259Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000002/NC/NCB/2025/2026/1503000000": {
+      "analyzedAt": "2026-01-14T11:33:03.820Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000003/NC/NCB/2025/2026/1503000000": {
+      "analyzedAt": "2026-01-14T11:33:06.540Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000020/NC/NCB/2025/2026/1203000000": {
+      "analyzedAt": "2026-01-14T11:33:09.121Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000020/NC/NCB/2022/2023/7000000000": {
+      "analyzedAt": "2026-01-14T11:33:11.787Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000004/W/NCB/2025/2026/4200000000": {
+      "analyzedAt": "2026-01-14T11:33:14.303Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000039/G/NCB/2025/2026/0702000000": {
+      "analyzedAt": "2026-01-14T11:33:16.911Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000003/C/NRT/2022/2023/1804000000": {
+      "analyzedAt": "2026-01-14T11:33:19.422Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000003/NC/NCB/2025/2026/5500000000": {
+      "analyzedAt": "2026-01-14T11:33:22.103Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000003/G/NRT/2024/2025/0702000000": {
+      "analyzedAt": "2026-01-14T11:33:24.522Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000023/NC/NCB/2023/2024/0702000000": {
+      "analyzedAt": "2026-01-14T11:33:27.201Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000002/G/NCB/2025/2026/0829000000": {
+      "analyzedAt": "2026-01-14T11:33:30.123Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000002/NC/NCB/2024/2025/0829000000": {
+      "analyzedAt": "2026-01-14T11:33:32.684Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000005/G/NCB/2025/2026/5800003002": {
+      "analyzedAt": "2026-01-14T11:33:35.575Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/W/NCB/2025/2026/1420000000": {
+      "analyzedAt": "2026-01-14T11:33:38.755Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000014/G/NCB/2025/2026/4100000000": {
+      "analyzedAt": "2026-01-14T11:33:41.417Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000006/W/NCB/2024/2025/1808000000": {
+      "analyzedAt": "2026-01-14T11:33:43.921Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000015/G/NCB/2025/2026/1203000000": {
+      "analyzedAt": "2026-01-14T11:33:46.364Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000021/NC/NCB/2025/2026/1203000000": {
+      "analyzedAt": "2026-01-14T11:33:48.922Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000003/NC/NCB/2025/2026/1004000000": {
+      "analyzedAt": "2026-01-14T11:33:51.643Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000003/NC/NCB/2025/2026/2001000000": {
+      "analyzedAt": "2026-01-14T11:33:54.085Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000004/NC/NCB/2025/2026/0800000000": {
+      "analyzedAt": "2026-01-14T11:33:56.738Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000002/NC/SS/2025/2026/0800000000": {
+      "analyzedAt": "2026-01-14T11:33:59.349Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    },
+    "ocds-ozzobm-000001/C/ICB/2025/2026/8000000000": {
+      "analyzedAt": "2026-01-14T11:34:02.092Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000009/G/NCB/2025/2026/5100000000": {
+      "analyzedAt": "2026-01-14T11:34:04.905Z",
+      "isITRelated": false,
+      "complianceStatus": "not-applicable"
+    },
+    "ocds-ozzobm-000001/NC/SS/2023/2024/0109000000": {
+      "analyzedAt": "2026-01-14T11:34:07.197Z",
+      "isITRelated": true,
+      "complianceStatus": "partial"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000011/C/NCB/2023/2024/1804000000",
+  "analyzedAt": "2026-01-14T11:23:07.856Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "This is a construction supervision tender for physical workshops and classrooms at a vocational training center, with no IT-related components",
+    "keywords": [
+      "construction",
+      "workshops",
+      "classrooms",
+      "supervision"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "eb8e679301f50d39ea508954da1082a2"
+}

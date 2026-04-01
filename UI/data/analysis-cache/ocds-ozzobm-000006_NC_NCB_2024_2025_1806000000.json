@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000006/NC/NCB/2024/2025/1806000000",
+  "analyzedAt": "2026-01-14T11:22:06.725Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for car wash services, which is a non-IT service for maintaining vehicles",
+    "keywords": [
+      "car wash",
+      "vehicles",
+      "services"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "04c36cf6bde7c6b48427483352def44c"
+}

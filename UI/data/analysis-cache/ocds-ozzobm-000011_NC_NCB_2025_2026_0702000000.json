@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000011/NC/NCB/2025/2026/0702000000",
+  "analyzedAt": "2026-01-14T11:20:47.729Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for decoration services for correctional service events, which is clearly a non-IT service related to event decoration and logistics",
+    "keywords": [
+      "decoration",
+      "services",
+      "events"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "6700bcf691ba4424446ea4fd32e1970d"
+}

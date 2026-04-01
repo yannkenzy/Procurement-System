@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000002/C/ICB/2024/2025/1808000000",
+  "analyzedAt": "2026-01-14T11:29:26.728Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "This is a water infrastructure project for rehabilitation of water treatment plants, which is a civil engineering/infrastructure services tender, not an IT-related procurement",
+    "keywords": [
+      "feasibility study",
+      "rehabilitation",
+      "water treatment plants"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "487c872f22df8cef4d9b43dc61c3da83"
+}

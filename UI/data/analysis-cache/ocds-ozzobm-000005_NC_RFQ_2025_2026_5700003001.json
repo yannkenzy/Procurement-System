@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000005/NC/RFQ/2025/2026/5700003001",
+  "analyzedAt": "2026-01-14T11:32:02.704Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for maintenance of physical equipment (air conditioners and refrigerators), which are not IT equipment. No IT components or services are mentioned.",
+    "keywords": [
+      "maintenance",
+      "repair",
+      "air conditioners",
+      "refrigerators"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "20cbe4b402f5018788fe00957f9c0e6a"
+}

@@ -1,0 +1,24 @@
+{
+  "ocid": "ocds-ozzobm-000003/NC/NCB/2025/2026/4300000000",
+  "analyzedAt": "2026-01-14T11:12:13.587Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for coffee shop services, which is a non-IT service related to food and beverage provision",
+    "keywords": [
+      "coffee",
+      "services"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "a9f14596364ec658c22203c5cebf3a26"
+}

@@ -1,0 +1,27 @@
+{
+  "ocid": "ocds-ozzobm-000001/NC/RFQ/2025/2026/2304000000",
+  "analyzedAt": "2026-01-14T11:32:19.916Z",
+  "classification": {
+    "isITRelated": true,
+    "confidence": 70,
+    "category": "Software & Licenses",
+    "subcategory": "Survey Software",
+    "reasoning": "Survey to Go appears to be a digital questionnaire/survey platform, which falls under software services",
+    "keywords": [
+      "Survey",
+      "questionnaires",
+      "software"
+    ]
+  },
+  "compliance": {
+    "overallScore": 50,
+    "status": "partial",
+    "applicableFrameworks": [
+      "fw-009"
+    ],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "IT tender detected. 1 framework(s) may apply. Full compliance check pending."
+  },
+  "tenderHash": "cb92119712c15ad1e7be3ca540f76d03"
+}

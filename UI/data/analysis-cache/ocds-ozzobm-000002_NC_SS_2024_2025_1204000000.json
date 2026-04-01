@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000002/NC/SS/2024/2025/1204000000",
+  "analyzedAt": "2026-01-14T11:27:31.600Z",
+  "classification": {
+    "isITRelated": true,
+    "confidence": 90,
+    "category": "Internet & Connectivity",
+    "subcategory": "Call Center Services",
+    "reasoning": "Call center connectivity services directly relate to telecommunications and network infrastructure, which falls under IT connectivity services",
+    "keywords": [
+      "connectivity",
+      "call center",
+      "services",
+      "network"
+    ]
+  },
+  "compliance": {
+    "overallScore": 50,
+    "status": "partial",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "IT tender detected. 0 framework(s) may apply. Full compliance check pending."
+  },
+  "tenderHash": "04ca98030b42fddbde728b9f49d21b70"
+}

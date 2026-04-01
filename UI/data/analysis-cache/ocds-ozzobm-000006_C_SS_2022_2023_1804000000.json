@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000006/C/SS/2022/2023/1804000000",
+  "analyzedAt": "2026-01-14T11:12:52.854Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for construction supervision of housing units, which is a civil engineering/construction services project with no primary IT focus",
+    "keywords": [
+      "construction",
+      "housing",
+      "infrastructure",
+      "supervision"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "44e71c63d9464aa815b0c27ee7c13ac3"
+}

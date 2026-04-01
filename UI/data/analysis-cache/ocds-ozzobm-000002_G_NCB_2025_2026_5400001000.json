@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000002/G/NCB/2025/2026/5400001000",
+  "analyzedAt": "2026-01-14T11:23:29.369Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for purchasing mineral water for hospital staff, which is not an IT-related procurement",
+    "keywords": [
+      "mineral water",
+      "goods",
+      "staff"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "f281444f5125f9cb77b5676dfb4b7fab"
+}

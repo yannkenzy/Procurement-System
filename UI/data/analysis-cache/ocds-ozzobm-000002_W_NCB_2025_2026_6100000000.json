@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000002/W/NCB/2025/2026/6100000000",
+  "analyzedAt": "2026-01-14T11:18:39.863Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for physical health center rehabilitation and construction, which is a construction/works project with no IT focus",
+    "keywords": [
+      "rehabilitation",
+      "construction",
+      "health center"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "6f88813aedff1a5ac705f193bbef567d"
+}

@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000009/NC/NCB/2025/2026/0500000000",
+  "analyzedAt": "2026-01-14T11:13:47.934Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for hotel services for the Supreme Court, which is a non-IT service procurement",
+    "keywords": [
+      "hotel",
+      "services",
+      "accommodation"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "20ad176c3b41a8efce401b7e17eb7b98"
+}

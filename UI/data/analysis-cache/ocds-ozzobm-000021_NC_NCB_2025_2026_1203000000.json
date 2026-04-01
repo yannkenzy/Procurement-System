@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000021/NC/NCB/2025/2026/1203000000",
+  "analyzedAt": "2026-01-14T11:33:48.922Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for vehicle maintenance and repair, which is a vehicle/fleet service, not an IT service or equipment",
+    "keywords": [
+      "vehicle",
+      "maintenance",
+      "repair"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "5a8790a218de983bc7a15b65eeee63c8"
+}

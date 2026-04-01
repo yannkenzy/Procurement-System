@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000002/NC/NCB/2025/2026/0701000000",
+  "analyzedAt": "2026-01-14T11:29:23.837Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 75,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "This appears to be a tender for advertising services in an electronic magazine, which is a marketing/communication service rather than a primary IT service or equipment procurement",
+    "keywords": [
+      "advertisement",
+      "electronic magazine",
+      "services"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "5564f15560c3495de4d52e407dac58bf"
+}

@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000005/NC/NCB/2022/2023/1800000000",
+  "analyzedAt": "2026-01-14T11:20:58.601Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Transport services for civil servants are a logistical service, not an IT-related procurement. This tender is clearly about transportation/mobility services.",
+    "keywords": [
+      "transport",
+      "services",
+      "civil servants"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "d50d8b61152f001b112d0d2b88672e49"
+}

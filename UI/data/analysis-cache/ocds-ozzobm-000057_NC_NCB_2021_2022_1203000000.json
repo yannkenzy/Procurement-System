@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000057/NC/NCB/2021/2022/1203000000",
+  "analyzedAt": "2026-01-14T11:21:47.856Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for rental accommodation services for staff at a border location, which is not an IT-related service",
+    "keywords": [
+      "rental",
+      "accommodation",
+      "staff",
+      "border"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "a4d5e05398eee571985103d271b4461f"
+}

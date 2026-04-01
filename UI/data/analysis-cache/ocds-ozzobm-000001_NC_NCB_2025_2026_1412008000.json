@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000001/NC/NCB/2025/2026/1412008000",
+  "analyzedAt": "2026-01-14T11:28:48.067Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for cleaning services and gardening, which are non-IT services",
+    "keywords": [
+      "cleaning",
+      "gardening",
+      "services"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "2a56b3b27e30f82aadbb7acc27211d60"
+}

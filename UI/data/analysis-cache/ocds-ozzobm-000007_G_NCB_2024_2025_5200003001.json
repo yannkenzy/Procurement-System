@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000007/G/NCB/2024/2025/5200003001",
+  "analyzedAt": "2026-01-14T11:14:13.515Z",
+  "classification": {
+    "isITRelated": true,
+    "confidence": 80,
+    "category": "Internet & Connectivity",
+    "subcategory": "Communication Services",
+    "reasoning": "Tender involves communication services and airtime cards, which are directly related to telecommunications and connectivity services",
+    "keywords": [
+      "communication",
+      "services",
+      "airtime",
+      "closed user group"
+    ]
+  },
+  "compliance": {
+    "overallScore": 50,
+    "status": "partial",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "IT tender detected. 0 framework(s) may apply. Full compliance check pending."
+  },
+  "tenderHash": "c5e63053b69d437e62d446533f9eab56"
+}

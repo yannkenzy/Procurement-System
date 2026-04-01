@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000005/C/ICB/2025/2026/2204000000",
+  "analyzedAt": "2026-01-14T11:19:55.346Z",
+  "classification": {
+    "isITRelated": true,
+    "confidence": 85,
+    "category": "IT Services & Consulting",
+    "subcategory": "System Advisory Services",
+    "reasoning": "Technical advisor for an early warning system involves technology consulting, system design, and likely includes technology implementation recommendations",
+    "keywords": [
+      "technical advisor",
+      "early warning system",
+      "flood",
+      "system consulting"
+    ]
+  },
+  "compliance": {
+    "overallScore": 50,
+    "status": "partial",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "IT tender detected. 0 framework(s) may apply. Full compliance check pending."
+  },
+  "tenderHash": "4aa39fd0b65821fa62359eb250f599e8"
+}

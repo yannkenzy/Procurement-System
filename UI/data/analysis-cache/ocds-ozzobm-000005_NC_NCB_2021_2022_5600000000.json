@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000005/NC/NCB/2021/2022/5600000000",
+  "analyzedAt": "2026-01-14T11:13:35.922Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for vehicle maintenance, which is a non-IT service related to physical vehicle repair and upkeep",
+    "keywords": [
+      "vehicles",
+      "maintenance",
+      "moto"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "93773336451e3c49b15d5a7e5330e20f"
+}

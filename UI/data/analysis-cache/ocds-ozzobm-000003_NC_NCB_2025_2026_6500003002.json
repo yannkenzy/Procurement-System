@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000003/NC/NCB/2025/2026/6500003002",
+  "analyzedAt": "2026-01-14T11:31:08.690Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for vehicle and motorcycle maintenance/repair, which is a mechanical service unrelated to information technology",
+    "keywords": [
+      "vehicles",
+      "motorcycles",
+      "maintenance",
+      "repair"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "f2af582de8c8085b19797ff6129a38f6"
+}

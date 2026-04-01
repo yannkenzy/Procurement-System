@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000001/G/NCB/2025/2026/4000000000",
+  "analyzedAt": "2026-01-14T11:25:10.005Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for fuel purchase, which is not an IT-related service or equipment",
+    "keywords": [
+      "fuel",
+      "purchase",
+      "service"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "4158620909d08bdfcbfa6f6ba78c6a1d"
+}

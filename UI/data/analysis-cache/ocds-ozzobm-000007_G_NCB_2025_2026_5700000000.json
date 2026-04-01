@@ -1,0 +1,24 @@
+{
+  "ocid": "ocds-ozzobm-000007/G/NCB/2025/2026/5700000000",
+  "analyzedAt": "2026-01-14T11:22:51.183Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 90,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for 'Productive assets', which suggests general goods like equipment or supplies, not specifically IT equipment or services",
+    "keywords": [
+      "supply",
+      "productive assets"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "4eebc06378fb0d7c2e391fe50e05db08"
+}

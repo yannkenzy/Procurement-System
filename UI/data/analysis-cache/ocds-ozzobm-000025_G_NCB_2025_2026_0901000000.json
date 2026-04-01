@@ -1,0 +1,29 @@
+{
+  "ocid": "ocds-ozzobm-000025/G/NCB/2025/2026/0901000000",
+  "analyzedAt": "2026-01-14T11:26:29.114Z",
+  "classification": {
+    "isITRelated": true,
+    "confidence": 90,
+    "category": "CCTV & Surveillance",
+    "subcategory": "Security Camera Systems",
+    "reasoning": "Tender specifically involves supply and installation of CCTV cameras and control room equipment, which are clearly IT/technology infrastructure components",
+    "keywords": [
+      "CCTV",
+      "cameras",
+      "control room",
+      "installation",
+      "equipment"
+    ]
+  },
+  "compliance": {
+    "overallScore": 50,
+    "status": "partial",
+    "applicableFrameworks": [
+      "fw-010"
+    ],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "IT tender detected. 1 framework(s) may apply. Full compliance check pending."
+  },
+  "tenderHash": "df2b13cb5dc1d0956124bd7977892178"
+}

@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000019/G/NCB/2025/2026/2318000000",
+  "analyzedAt": "2026-01-14T11:12:03.490Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for physical goods like shoes, clothes, and bedding materials for a rehabilitation center, with no IT-related components",
+    "keywords": [
+      "shoes",
+      "clothes",
+      "bedding"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "7e3015c0ddd34fff9b28f4044b32a051"
+}

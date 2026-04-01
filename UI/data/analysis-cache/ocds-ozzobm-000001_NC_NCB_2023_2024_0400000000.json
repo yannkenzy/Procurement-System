@@ -1,0 +1,28 @@
+{
+  "ocid": "ocds-ozzobm-000001/NC/NCB/2023/2024/0400000000",
+  "analyzedAt": "2026-01-14T11:18:20.650Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for sports and fitness facilities services, which are not related to information technology equipment or services",
+    "keywords": [
+      "gym",
+      "swimming",
+      "sauna",
+      "massage",
+      "playground",
+      "sports"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "1d5bd63279c75820488922040475517e"
+}

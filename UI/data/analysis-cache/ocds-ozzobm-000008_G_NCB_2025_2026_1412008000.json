@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000008/G/NCB/2025/2026/1412008000",
+  "analyzedAt": "2026-01-14T11:28:50.569Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for agricultural mechanical tools and consumables, not IT equipment or services",
+    "keywords": [
+      "small tools",
+      "consumables",
+      "agri mechanization"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "604d3a5cecae16c6098494b909f577de"
+}

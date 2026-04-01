@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000001/NC/SS/2024/2025/8000000000",
+  "analyzedAt": "2026-01-14T11:26:39.626Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender for a securities custodian service, which appears to be a financial/administrative role, not an IT-related service or equipment procurement",
+    "keywords": [
+      "custodian",
+      "securities",
+      "services"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "a030e5987be37a91df33acf084ebd2c0"
+}

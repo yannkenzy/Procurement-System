@@ -1,0 +1,24 @@
+{
+  "ocid": "ocds-ozzobm-000004/G/NCB/2025/2026/5300003001",
+  "analyzedAt": "2026-01-14T11:26:21.061Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender for hospital medical supplies (drapes) which are medical equipment, not IT equipment",
+    "keywords": [
+      "hospital",
+      "drapes"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "fe9c87a6919519f927a171dc1ce9eb51"
+}

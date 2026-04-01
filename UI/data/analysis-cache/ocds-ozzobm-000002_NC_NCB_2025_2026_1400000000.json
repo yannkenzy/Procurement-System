@@ -1,0 +1,24 @@
+{
+  "ocid": "ocds-ozzobm-000002/NC/NCB/2025/2026/1400000000",
+  "analyzedAt": "2026-01-14T11:25:52.565Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 70,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "The term 'codification service' does not explicitly indicate an IT-related service. Without more context, this appears to be a general service tender that might involve classification or cataloging, but not necessarily technology-specific.",
+    "keywords": [
+      "codification",
+      "service"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "e38dc7e54392570594532dcba8ee8128"
+}

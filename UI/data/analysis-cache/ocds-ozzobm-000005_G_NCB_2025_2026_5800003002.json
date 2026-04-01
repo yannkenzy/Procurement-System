@@ -1,0 +1,24 @@
+{
+  "ocid": "ocds-ozzobm-000005/G/NCB/2025/2026/5800003002",
+  "analyzedAt": "2026-01-14T11:33:35.575Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 90,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for 'Office Equipments', which likely refers to general office supplies or furniture, not specifically IT equipment",
+    "keywords": [
+      "office",
+      "equipments"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "8228ecd64af4642d6207f0be029d4db4"
+}

@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000001/NC/NRT/2025/2026/4000000000",
+  "analyzedAt": "2026-01-14T11:25:20.875Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for animal vaccination and insemination services, which is an agricultural/veterinary service with no direct IT focus",
+    "keywords": [
+      "vaccination",
+      "animals",
+      "insemination",
+      "veterinary"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "1b5d34c61fede15ee5ca93733860f143"
+}

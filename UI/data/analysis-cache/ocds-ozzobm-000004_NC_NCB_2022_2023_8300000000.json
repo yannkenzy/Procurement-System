@@ -1,0 +1,27 @@
+{
+  "ocid": "ocds-ozzobm-000004/NC/NCB/2022/2023/8300000000",
+  "analyzedAt": "2026-01-14T11:28:38.044Z",
+  "classification": {
+    "isITRelated": true,
+    "confidence": 80,
+    "category": "UPS & Power Systems",
+    "subcategory": "Power Stabilization",
+    "reasoning": "Voltage regulators are critical infrastructure for protecting IT equipment from power fluctuations",
+    "keywords": [
+      "voltage regulators",
+      "stabilizers",
+      "power systems"
+    ]
+  },
+  "compliance": {
+    "overallScore": 50,
+    "status": "partial",
+    "applicableFrameworks": [
+      "fw-003"
+    ],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "IT tender detected. 1 framework(s) may apply. Full compliance check pending."
+  },
+  "tenderHash": "627c52164bff00d294b52709b6dcdd7b"
+}

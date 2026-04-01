@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000004/W/SS/2023/2024/2500001000",
+  "analyzedAt": "2026-01-14T11:14:35.034Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for physical infrastructure rehabilitation (ravines) around refugee camps, which is a construction/civil works project, not an IT-related procurement",
+    "keywords": [
+      "rehabilitation",
+      "ravines",
+      "works"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "26f550aff54a473a5e7a724db83f448a"
+}

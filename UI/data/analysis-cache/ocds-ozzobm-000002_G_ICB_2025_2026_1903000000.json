@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000002/G/ICB/2025/2026/1903000000",
+  "analyzedAt": "2026-01-14T11:27:07.959Z",
+  "classification": {
+    "isITRelated": true,
+    "confidence": 85,
+    "category": "Display Equipment",
+    "subcategory": "Display Technology",
+    "reasoning": "Tender from RWANDA INFORMATION SOCIETY AUTHORITY for display equipment, which is typically associated with IT infrastructure and presentation technology",
+    "keywords": [
+      "display",
+      "equipment",
+      "installation",
+      "RISA"
+    ]
+  },
+  "compliance": {
+    "overallScore": 50,
+    "status": "partial",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "IT tender detected. 0 framework(s) may apply. Full compliance check pending."
+  },
+  "tenderHash": "e84aa65e85df0f6a640c5e2149e8c0e3"
+}

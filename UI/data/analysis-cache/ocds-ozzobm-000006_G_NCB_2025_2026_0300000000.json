@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000006/G/NCB/2025/2026/0300000000",
+  "analyzedAt": "2026-01-14T11:19:38.858Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "This is a tender for a service trolley for a cafeteria/canteen, which is a basic furniture/equipment procurement unrelated to information technology",
+    "keywords": [
+      "service trolley",
+      "cafeteria",
+      "canteen"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "c8299d282dde8a4339af0c19617e738d"
+}

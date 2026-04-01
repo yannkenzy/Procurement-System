@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000006/C/NCB/2025/2026/2201000000",
+  "analyzedAt": "2026-01-14T11:19:31.097Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 90,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "This is a consulting services tender for preparing a national environmental report to the Convention on Biological Diversity (CBD), which is not an IT-related service",
+    "keywords": [
+      "consultancy",
+      "national report",
+      "environmental"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "58de6eec6f83d7b70d3dccb78f0016a4"
+}

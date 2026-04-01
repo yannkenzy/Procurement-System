@@ -1,0 +1,24 @@
+{
+  "ocid": "ocds-ozzobm-000002/NC/NCB/2025/2026/6200000000",
+  "analyzedAt": "2026-01-14T11:20:18.620Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for transportation services for district staff, which is not an IT-related service",
+    "keywords": [
+      "transport",
+      "staff"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "32f67eebf0d7afb502491fd828051d49"
+}

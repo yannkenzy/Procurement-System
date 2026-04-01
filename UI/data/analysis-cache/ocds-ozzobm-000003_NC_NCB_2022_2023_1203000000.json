@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000003/NC/NCB/2022/2023/1203000000",
+  "analyzedAt": "2026-01-14T11:21:41.817Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "This is an insurance services tender for physical assets, not an IT equipment or technology services procurement",
+    "keywords": [
+      "insurance",
+      "assets",
+      "fire",
+      "liability"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "c2f40fd44fe077b8408671b7a9d4d3ee"
+}

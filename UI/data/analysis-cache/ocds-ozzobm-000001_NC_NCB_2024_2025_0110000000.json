@@ -1,0 +1,24 @@
+{
+  "ocid": "ocds-ozzobm-000001/NC/NCB/2024/2025/0110000000",
+  "analyzedAt": "2026-01-14T11:13:14.738Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for asset insurance services, which is an administrative/financial service, not an IT procurement",
+    "keywords": [
+      "insurance",
+      "asset"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "22963b48e9bb0b0740a56560c08e8f61"
+}

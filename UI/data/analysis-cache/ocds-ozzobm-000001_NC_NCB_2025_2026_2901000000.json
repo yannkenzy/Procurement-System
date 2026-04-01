@@ -1,0 +1,24 @@
+{
+  "ocid": "ocds-ozzobm-000001/NC/NCB/2025/2026/2901000000",
+  "analyzedAt": "2026-01-14T11:14:10.999Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for parking services, which is a non-IT service related to vehicle parking management",
+    "keywords": [
+      "parking",
+      "services"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "76b8dfe8752e43ea44bc35b01716c87a"
+}

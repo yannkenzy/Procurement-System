@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000008/G/NCB/2024/2025/2701000000",
+  "analyzedAt": "2026-01-14T11:23:40.610Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for 'supply of ibiribwa by'Inyambo', which appears to be related to food or agricultural goods, not IT equipment or services",
+    "keywords": [
+      "ibiribwa",
+      "supply",
+      "goods"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "6a316b4640db7d24fc556fef0455f25a"
+}

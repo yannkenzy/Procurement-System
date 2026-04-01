@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000003/NC/NCB/2023/2024/1700000000",
+  "analyzedAt": "2026-01-14T11:14:16.128Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for hotel services and catering, which are non-IT service procurement",
+    "keywords": [
+      "hotel",
+      "accommodation",
+      "meeting rooms",
+      "catering"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "f8b387d80924d7c675275e4b238d3752"
+}

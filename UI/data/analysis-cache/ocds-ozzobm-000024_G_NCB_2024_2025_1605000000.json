@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000024/G/NCB/2024/2025/1605000000",
+  "analyzedAt": "2026-01-14T11:31:49.106Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Fire safety equipment is a physical safety system, not an IT infrastructure or technology solution",
+    "keywords": [
+      "fire",
+      "safety",
+      "equipment"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "f8d00c171c5fb5bc7cfc7f9d2279a5da"
+}

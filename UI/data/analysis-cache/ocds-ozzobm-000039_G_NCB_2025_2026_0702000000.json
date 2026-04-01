@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000039/G/NCB/2025/2026/0702000000",
+  "analyzedAt": "2026-01-14T11:33:16.911Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for training consumables and materials for correctional facilities, which appears to be non-IT supplies",
+    "keywords": [
+      "training",
+      "consumables",
+      "materials",
+      "correctional"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "ea33422d176dbb75d955609b94b8eb01"
+}

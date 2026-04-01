@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000002/NC/NCB/2025/2026/1606000000",
+  "analyzedAt": "2026-01-14T11:15:33.725Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for local transport services, which is not an IT-related procurement",
+    "keywords": [
+      "transport",
+      "local",
+      "services"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "cb43343ba336307a93061da690b27d70"
+}

@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000008/NC/NCB/2025/2026/6300000000",
+  "analyzedAt": "2026-01-14T11:32:58.733Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for vehicle and motorcycle insurance, which is a service unrelated to IT infrastructure or technology",
+    "keywords": [
+      "vehicle",
+      "insurance",
+      "motos"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "06a1a31ec215d1bce03e0c8167f73585"
+}

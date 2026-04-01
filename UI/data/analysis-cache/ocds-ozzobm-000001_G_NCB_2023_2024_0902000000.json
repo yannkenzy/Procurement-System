@@ -1,0 +1,27 @@
+{
+  "ocid": "ocds-ozzobm-000001/G/NCB/2023/2024/0902000000",
+  "analyzedAt": "2026-01-14T11:31:35.694Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for agricultural protection materials and tools, which are agricultural supplies, not IT equipment or services",
+    "keywords": [
+      "horticultural",
+      "crop protection",
+      "materials",
+      "tools",
+      "inputs"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "a719b90103831f3249e0664b92b93ef2"
+}

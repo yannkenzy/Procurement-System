@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000015/G/NCB/2025/2026/7000000000",
+  "analyzedAt": "2026-01-14T11:25:31.735Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for office furniture (desks, chairs) which is not an IT-related procurement",
+    "keywords": [
+      "furniture",
+      "desks",
+      "chairs"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "d8316b9cace8e6293e7debdd3ce9a906"
+}

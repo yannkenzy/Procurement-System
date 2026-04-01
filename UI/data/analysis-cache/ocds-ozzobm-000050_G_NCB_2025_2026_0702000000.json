@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000050/G/NCB/2025/2026/0702000000",
+  "analyzedAt": "2026-01-14T11:26:34.006Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for acquisition of operational vehicles (pick-up and minibus) for Rwanda Correctional Services, which is clearly a non-IT procurement of transportation vehicles",
+    "keywords": [
+      "vehicles",
+      "pick-up",
+      "minibus"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "543662c8412858633075551a70964055"
+}

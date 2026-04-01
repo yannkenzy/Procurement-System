@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000007/C/NCB/2025/2026/5300000000",
+  "analyzedAt": "2026-01-14T11:21:26.329Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for a water infrastructure feasibility study, which is an infrastructure/engineering service, not an IT service or equipment procurement",
+    "keywords": [
+      "water",
+      "pipelines",
+      "feasibility",
+      "infrastructure"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "6b02a543dbd5190fd923cd3b88b4ee3f"
+}

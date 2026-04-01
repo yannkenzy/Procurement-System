@@ -1,0 +1,24 @@
+{
+  "ocid": "ocds-ozzobm-000003/NC/NCB/2025/2026/5500000000",
+  "analyzedAt": "2026-01-14T11:33:22.103Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 90,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for media services, which appears to be communication/media consulting rather than IT equipment or services",
+    "keywords": [
+      "media",
+      "services"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "6d73ec3a8a4ecf8e2d1fa455d61923dd"
+}

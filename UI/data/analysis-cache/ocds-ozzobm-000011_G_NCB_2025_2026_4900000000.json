@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000011/G/NCB/2025/2026/4900000000",
+  "analyzedAt": "2026-01-14T11:21:06.865Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for veterinary medicine (Girinka package), which is an agricultural/medical supply procurement, not an IT-related service or equipment",
+    "keywords": [
+      "Girinka",
+      "veterinary",
+      "medicine"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "e9704eea1a0c4bd1ecd574d94295fc6f"
+}

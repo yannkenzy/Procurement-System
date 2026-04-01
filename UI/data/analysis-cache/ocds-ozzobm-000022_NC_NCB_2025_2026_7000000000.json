@@ -1,0 +1,27 @@
+{
+  "ocid": "ocds-ozzobm-000022/NC/NCB/2025/2026/7000000000",
+  "analyzedAt": "2026-01-14T11:18:31.828Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for maintenance of wastewater treatment plant infrastructure, which is a civil/engineering service, not an IT-related service or equipment",
+    "keywords": [
+      "maintenance",
+      "wastewater",
+      "treatment",
+      "plant",
+      "infrastructure"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "11e24cb08a9ffd5345e7dbe4f2d9347f"
+}

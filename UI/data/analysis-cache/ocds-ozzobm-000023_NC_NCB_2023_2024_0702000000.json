@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000023/NC/NCB/2023/2024/0702000000",
+  "analyzedAt": "2026-01-14T11:33:27.201Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for vehicle speed governor maintenance, which is a mechanical/vehicle service, not an IT service or equipment",
+    "keywords": [
+      "vehicles",
+      "maintenance",
+      "speed governors"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "5f4101aa22f985aa5d2bd0e7622b2cc7"
+}

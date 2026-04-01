@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000005/NC/NCB/2025/2026/2318000000",
+  "analyzedAt": "2026-01-14T11:11:58.318Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for physical sanitation services (toilet emptying), which is a non-IT service related to facility maintenance",
+    "keywords": [
+      "toilets",
+      "emptying",
+      "rehabilitation center"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "aa0ac62efec74e8ac82635fa0f3c6bcd"
+}

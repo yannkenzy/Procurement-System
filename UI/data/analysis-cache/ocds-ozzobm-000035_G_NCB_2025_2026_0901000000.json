@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000035/G/NCB/2025/2026/0901000000",
+  "analyzedAt": "2026-01-14T11:32:35.563Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender refers to MCS equipment for lakes, which suggests scientific or measurement equipment, not IT hardware or services",
+    "keywords": [
+      "MCS",
+      "equipment",
+      "lakes"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "f1a8431b4c2165937deab58fab793594"
+}

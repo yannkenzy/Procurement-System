@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000002/C/SS/2025/2026/1300000000",
+  "analyzedAt": "2026-01-14T11:23:23.756Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 90,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "This is a legal services tender for international legal representation, not an IT-related procurement",
+    "keywords": [
+      "legal",
+      "consultant",
+      "representation",
+      "services"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "43e1bab2311d08a5145e02d1f84f0a3d"
+}

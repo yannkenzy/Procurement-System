@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000005/NC/NCB/2025/2026/1603000000",
+  "analyzedAt": "2026-01-14T11:16:58.663Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for vehicle maintenance services for a hospital, which is a non-IT service related to physical vehicle repair and maintenance",
+    "keywords": [
+      "vehicle",
+      "maintenance",
+      "service"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "5f97d2596fe70839da36d639156fc089"
+}

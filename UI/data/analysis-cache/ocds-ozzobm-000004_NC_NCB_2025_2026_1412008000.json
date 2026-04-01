@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000004/NC/NCB/2025/2026/1412008000",
+  "analyzedAt": "2026-01-14T11:28:55.699Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for hotel services in two locations, which is a non-IT service related to hospitality and accommodation",
+    "keywords": [
+      "hotel",
+      "services",
+      "district",
+      "beach"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "e086ce5beac51e7c1d3353f97c69bfaf"
+}

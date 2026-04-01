@@ -1,0 +1,27 @@
+{
+  "ocid": "ocds-ozzobm-000002/NC/NCB/2025/2026/0900001005",
+  "analyzedAt": "2026-01-14T11:26:36.727Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for loading and offloading services for a grain reserve project, which is a logistics/operations service with no IT equipment or software focus",
+    "keywords": [
+      "loading",
+      "offloading",
+      "services",
+      "grain",
+      "logistics"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "a60fe173c96d32e586eaf50643840887"
+}

@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000005/C/NCB/2025/2026/2201000000",
+  "analyzedAt": "2026-01-14T11:19:57.988Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "This is a consultancy service for an environmental audit related to a biodiversity framework project. The tender is for professional services, not IT equipment or services.",
+    "keywords": [
+      "consultancy",
+      "audit",
+      "biodiversity",
+      "environmental"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "40151d4808699985bfd49d7495c7ec18"
+}

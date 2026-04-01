@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000003/NC/NCB/2024/2025/2305000000",
+  "analyzedAt": "2026-01-14T11:20:03.015Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 80,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for media content production and broadcasting services, which are primarily media/communication services, not IT infrastructure or technology",
+    "keywords": [
+      "content production",
+      "television",
+      "radio",
+      "broadcasting"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "c504a0ab703e343500b599a5c458e261"
+}

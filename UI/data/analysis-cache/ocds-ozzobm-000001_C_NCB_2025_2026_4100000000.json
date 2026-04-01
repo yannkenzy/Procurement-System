@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000001/C/NCB/2025/2026/4100000000",
+  "analyzedAt": "2026-01-14T11:17:44.472Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for construction supervision of a health center, which is a physical infrastructure project unrelated to IT services or equipment",
+    "keywords": [
+      "construction",
+      "health center",
+      "supervision"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "a8f22653265f1876eb4842534f4b9f70"
+}

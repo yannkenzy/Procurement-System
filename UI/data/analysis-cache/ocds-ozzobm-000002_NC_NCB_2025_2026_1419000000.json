@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000002/NC/NCB/2025/2026/1419000000",
+  "analyzedAt": "2026-01-14T11:20:35.022Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for restaurant and catering services, which is a non-IT service for food provision",
+    "keywords": [
+      "restaurant",
+      "catering",
+      "services"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "970a48c15d31b78a58790b5eaae4c00c"
+}

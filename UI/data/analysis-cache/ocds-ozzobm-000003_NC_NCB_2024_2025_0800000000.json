@@ -1,0 +1,29 @@
+{
+  "ocid": "ocds-ozzobm-000003/NC/NCB/2024/2025/0800000000",
+  "analyzedAt": "2026-01-14T11:19:44.005Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 90,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for printing promotional materials, which is a printing/design service, not an IT service or equipment",
+    "keywords": [
+      "printing",
+      "promotional",
+      "materials",
+      "banners",
+      "flyers",
+      "badges",
+      "business cards"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "e1ed1946625fbdf2eb96e7c82cf48b4e"
+}

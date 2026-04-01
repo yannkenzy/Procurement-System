@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000001/NC/NCB/2024/2025/0200000000",
+  "analyzedAt": "2026-01-14T11:26:18.642Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for insurance services for Senate properties, which is not an IT-related service or procurement",
+    "keywords": [
+      "insurance",
+      "properties",
+      "services"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "657bb44803e4ff59ccb2d43c85fd97e0"
+}

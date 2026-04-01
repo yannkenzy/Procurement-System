@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000002/NC/NRT/2025/2026/4300000000",
+  "analyzedAt": "2026-01-14T11:12:10.970Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for agricultural services related to animal vaccination, livestock recording, and insurance - not an IT-related procurement",
+    "keywords": [
+      "animal",
+      "vaccination",
+      "livestock",
+      "insurance"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "431ec3257f728877f5f3de6768aad520"
+}

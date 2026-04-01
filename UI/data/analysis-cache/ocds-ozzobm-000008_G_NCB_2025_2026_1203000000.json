@@ -1,0 +1,30 @@
+{
+  "ocid": "ocds-ozzobm-000008/G/NCB/2025/2026/1203000000",
+  "analyzedAt": "2026-01-14T11:15:54.989Z",
+  "classification": {
+    "isITRelated": true,
+    "confidence": 95,
+    "category": "Cybersecurity",
+    "subcategory": "Security Software & Licenses",
+    "reasoning": "Tender explicitly mentions IT security licenses for firepower, radware, identity PAM, vulnerability assessment, and monitoring tools",
+    "keywords": [
+      "licenses",
+      "firepower",
+      "radware",
+      "PAM",
+      "vulnerability assessment",
+      "cybersecurity"
+    ]
+  },
+  "compliance": {
+    "overallScore": 50,
+    "status": "partial",
+    "applicableFrameworks": [
+      "fw-008"
+    ],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "IT tender detected. 1 framework(s) may apply. Full compliance check pending."
+  },
+  "tenderHash": "92e6e7b3b9ed2c98c0c78c3d24f40406"
+}

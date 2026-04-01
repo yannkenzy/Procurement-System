@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000004/C/NCB/2025/2026/6500000000",
+  "analyzedAt": "2026-01-14T11:12:58.259Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for construction of physical latrines and toilets, which is a construction services project unrelated to IT",
+    "keywords": [
+      "construction",
+      "latrines",
+      "toilet"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "9c35f0f7d02f6435f5669422890624ae"
+}

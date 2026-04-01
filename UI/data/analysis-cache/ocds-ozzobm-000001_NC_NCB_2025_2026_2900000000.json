@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000001/NC/NCB/2025/2026/2900000000",
+  "analyzedAt": "2026-01-14T11:26:56.155Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 70,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Asset codification seems administrative/inventory management, not primarily an IT service",
+    "keywords": [
+      "assets",
+      "codification",
+      "service provider"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "129a0bb4b92f6cd9e88454f01d4cf913"
+}

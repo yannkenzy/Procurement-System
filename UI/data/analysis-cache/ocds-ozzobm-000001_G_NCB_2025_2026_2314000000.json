@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000001/G/NCB/2025/2026/2314000000",
+  "analyzedAt": "2026-01-14T11:15:17.730Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for assistive devices, which appear to be medical/mobility equipment for persons with disabilities, not IT equipment",
+    "keywords": [
+      "assistive",
+      "devices",
+      "disabilities"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "4102a447e7283fcb0ba93bda23b2b300"
+}

@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000001/C/NCB/2022/2023/8300000000",
+  "analyzedAt": "2026-01-14T11:24:01.959Z",
+  "classification": {
+    "isITRelated": true,
+    "confidence": 90,
+    "category": "IT Services & Consulting",
+    "subcategory": "Communication Infrastructure",
+    "reasoning": "SMS Gateway is a technology service for message routing and communication infrastructure, clearly an IT-related consulting service",
+    "keywords": [
+      "SMS",
+      "Gateway",
+      "Consulting",
+      "Communication"
+    ]
+  },
+  "compliance": {
+    "overallScore": 50,
+    "status": "partial",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "IT tender detected. 0 framework(s) may apply. Full compliance check pending."
+  },
+  "tenderHash": "ba72c17e85d9f9f8b991e1ab19514857"
+}

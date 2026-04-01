@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000004/C/NCB/2024/2025/8100000000",
+  "analyzedAt": "2026-01-14T11:18:42.339Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Architectural and engineering services are construction/design-related professional services, not IT services",
+    "keywords": [
+      "architectural",
+      "engineering",
+      "services"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "a5f930d57ffb1fecafdd30e8898e1751"
+}

@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000001/C/ICB/2025/2026/8000000000",
+  "analyzedAt": "2026-01-14T11:34:02.092Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 90,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "This is a professional consulting services tender for actuarial valuation of insurance schemes, which is a financial/statistical service, not an IT-specific procurement",
+    "keywords": [
+      "consultant",
+      "actuarial",
+      "valuation",
+      "insurance"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "136bb935ef779191cef1a38cc613c667"
+}

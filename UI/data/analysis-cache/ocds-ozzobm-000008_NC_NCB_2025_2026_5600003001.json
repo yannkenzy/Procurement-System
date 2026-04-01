@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000008/NC/NCB/2025/2026/5600003001",
+  "analyzedAt": "2026-01-14T11:16:12.957Z",
+  "classification": {
+    "isITRelated": true,
+    "confidence": 95,
+    "category": "IT Services & Consulting",
+    "subcategory": "IT Maintenance",
+    "reasoning": "Explicit mention of ICT (Information and Communication Technology) maintenance and supply of accessories indicates a clear IT-related procurement",
+    "keywords": [
+      "ICT",
+      "maintenance",
+      "accessories",
+      "IT"
+    ]
+  },
+  "compliance": {
+    "overallScore": 50,
+    "status": "partial",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "IT tender detected. 0 framework(s) may apply. Full compliance check pending."
+  },
+  "tenderHash": "ea526598a1ce5d2e631a4cf443e4eb83"
+}

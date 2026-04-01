@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000001/NC/NCB/2025/2026/1606000000",
+  "analyzedAt": "2026-01-14T11:15:12.493Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 70,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for audio-visual content production, which appears to be a media/creative services contract rather than a direct IT equipment or software procurement",
+    "keywords": [
+      "audio-visual",
+      "content",
+      "production"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "f1303c4ef483c8915374a58c33a7db0b"
+}

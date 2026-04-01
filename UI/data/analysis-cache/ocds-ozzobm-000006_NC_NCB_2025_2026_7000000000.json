@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000006/NC/NCB/2025/2026/7000000000",
+  "analyzedAt": "2026-01-14T11:23:34.977Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for gardening and tree planting services, which is a landscaping/environmental service, not an IT-related activity",
+    "keywords": [
+      "greening",
+      "gardening",
+      "planting",
+      "trees"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "8dc3156f1bfc3e9f0f85e88578410edd"
+}

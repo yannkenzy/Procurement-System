@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000001/G/NCB/2025/2026/8100000000",
+  "analyzedAt": "2026-01-14T11:18:45.017Z",
+  "classification": {
+    "isITRelated": true,
+    "confidence": 95,
+    "category": "IT Equipment",
+    "subcategory": "Hardware & Services",
+    "reasoning": "Tender explicitly mentions IT equipment, maintenance services, and spare parts from a technology-focused organization (Civil Aviation Authority)",
+    "keywords": [
+      "IT Equipment",
+      "Maintenance Services",
+      "Spare Parts"
+    ]
+  },
+  "compliance": {
+    "overallScore": 50,
+    "status": "partial",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "IT tender detected. 0 framework(s) may apply. Full compliance check pending."
+  },
+  "tenderHash": "54f748445c3493cf0df3873e176ff326"
+}

@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000008/G/NCB/2025/2026/0701000000",
+  "analyzedAt": "2026-01-14T11:14:51.014Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for generator spare parts, which are electrical/mechanical equipment, not IT hardware or services",
+    "keywords": [
+      "spare parts",
+      "generators",
+      "electrical equipment"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "88810e844503efefdc8f0a45d7a76880"
+}

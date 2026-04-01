@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000007/NC/NCB/2025/2026/1002000000",
+  "analyzedAt": "2026-01-14T11:15:28.833Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 70,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "The term 'codification' suggests asset management or classification services, not primarily IT services or equipment",
+    "keywords": [
+      "codification",
+      "asset",
+      "services"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "5a4d17935a462c87ff03b0b0b2501f75"
+}

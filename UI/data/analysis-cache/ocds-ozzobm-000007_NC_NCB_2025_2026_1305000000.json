@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000007/NC/NCB/2025/2026/1305000000",
+  "analyzedAt": "2026-01-14T11:22:25.208Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Catering services are a non-IT service focused on food provision for staff, which does not involve any information technology equipment, software, or services",
+    "keywords": [
+      "catering",
+      "services",
+      "staff",
+      "food"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "7440ca7107df3c9819d93c55aa0905fd"
+}

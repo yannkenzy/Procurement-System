@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000001/G/RFQ/2024/2025/5000003003",
+  "analyzedAt": "2026-01-14T11:31:54.306Z",
+  "classification": {
+    "isITRelated": true,
+    "confidence": 95,
+    "category": "IT Services & Consulting",
+    "subcategory": "Equipment Maintenance",
+    "reasoning": "Explicitly mentions maintenance of IT equipment for a hospital, clearly indicating IT-related services",
+    "keywords": [
+      "maintenance",
+      "IT equipment",
+      "hospital"
+    ]
+  },
+  "compliance": {
+    "overallScore": 50,
+    "status": "partial",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "IT tender detected. 0 framework(s) may apply. Full compliance check pending."
+  },
+  "tenderHash": "d6ffb8ba2ca69e79795f013a4fb5d7e2"
+}

@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000001/W/NCB/2025/2026/4100000000",
+  "analyzedAt": "2026-01-14T11:22:40.565Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "This is a construction tender for a health center, which is a physical infrastructure project unrelated to information technology",
+    "keywords": [
+      "construction",
+      "health center",
+      "Nyamata"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "3716616a6216e8385161a4e734fd5f94"
+}

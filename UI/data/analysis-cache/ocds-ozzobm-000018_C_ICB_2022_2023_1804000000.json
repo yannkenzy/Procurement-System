@@ -1,0 +1,27 @@
+{
+  "ocid": "ocds-ozzobm-000018/C/ICB/2022/2023/1804000000",
+  "analyzedAt": "2026-01-14T11:16:18.295Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 90,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for a physical infrastructure feasibility study and housing design, which is construction/urban planning related, not an IT service",
+    "keywords": [
+      "feasibility",
+      "housing",
+      "design",
+      "settlement",
+      "upgrade"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "153366c0bb146320cee94573256f9d3a"
+}

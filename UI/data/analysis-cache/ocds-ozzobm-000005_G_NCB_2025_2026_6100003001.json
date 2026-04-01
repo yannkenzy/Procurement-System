@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000005/G/NCB/2025/2026/6100003001",
+  "analyzedAt": "2026-01-14T11:15:04.920Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for medical waste management supplies (plastic bags, waste management materials, pest control) which are medical/hospital supplies, not IT equipment or services",
+    "keywords": [
+      "biohazard",
+      "plastic bags",
+      "waste management",
+      "pest control"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "39ab8d0afb7f4d21da1e9998361e16b4"
+}

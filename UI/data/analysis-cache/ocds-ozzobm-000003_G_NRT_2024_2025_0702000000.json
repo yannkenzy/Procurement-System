@@ -1,0 +1,24 @@
+{
+  "ocid": "ocds-ozzobm-000003/G/NRT/2024/2025/0702000000",
+  "analyzedAt": "2026-01-14T11:33:24.522Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 90,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "The term 'materials for Isolation' suggests physical materials, likely for correctional facilities, not IT equipment",
+    "keywords": [
+      "materials",
+      "isolation"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "2f187b94fb6415b0051949db1093ff1c"
+}

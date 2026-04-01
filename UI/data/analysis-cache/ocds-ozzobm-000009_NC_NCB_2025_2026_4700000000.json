@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000009/NC/NCB/2025/2026/4700000000",
+  "analyzedAt": "2026-01-14T11:26:13.601Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for hiring vehicles for district staff transport, which is a transportation/logistics service, not an IT-related procurement",
+    "keywords": [
+      "vehicles",
+      "transport",
+      "staff"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "64744a1073bfbc6d151211e13149320d"
+}

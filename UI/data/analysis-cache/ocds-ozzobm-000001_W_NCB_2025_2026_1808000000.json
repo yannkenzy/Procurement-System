@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000001/W/NCB/2025/2026/1808000000",
+  "analyzedAt": "2026-01-14T11:25:42.156Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "This is a water infrastructure rehabilitation project for rural water supply systems, which is a construction/infrastructure works tender, not an IT-related procurement",
+    "keywords": [
+      "rehabilitation",
+      "rural water supply",
+      "systems"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "b959d8bc895d387ca29c2d7278b4ee55"
+}

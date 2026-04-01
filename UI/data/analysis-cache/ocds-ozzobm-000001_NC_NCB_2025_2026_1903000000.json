@@ -1,0 +1,27 @@
+{
+  "ocid": "ocds-ozzobm-000001/NC/NCB/2025/2026/1903000000",
+  "analyzedAt": "2026-01-14T11:26:59.006Z",
+  "classification": {
+    "isITRelated": true,
+    "confidence": 95,
+    "category": "Internet & Connectivity",
+    "subcategory": "Telecommunications Services",
+    "reasoning": "Tender for USSD and SMS services involves digital communication infrastructure and technology services",
+    "keywords": [
+      "USSD",
+      "SMS",
+      "services",
+      "communication",
+      "technology"
+    ]
+  },
+  "compliance": {
+    "overallScore": 50,
+    "status": "partial",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "IT tender detected. 0 framework(s) may apply. Full compliance check pending."
+  },
+  "tenderHash": "ef8b618b0161a2f7c3044bc3a1a2e4ef"
+}

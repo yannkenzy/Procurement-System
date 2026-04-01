@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000052/G/NCB/2025/2026/0702000000",
+  "analyzedAt": "2026-01-14T11:13:40.779Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for vehicle batteries, which are a mechanical/electrical component, not IT equipment",
+    "keywords": [
+      "batteries",
+      "vehicles",
+      "motorcycles"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "07fe8d037086f4599d588fa47a8134c3"
+}

@@ -1,0 +1,28 @@
+{
+  "ocid": "ocds-ozzobm-000003/NC/SS/2025/2026/1001000000",
+  "analyzedAt": "2026-01-14T11:12:25.151Z",
+  "classification": {
+    "isITRelated": true,
+    "confidence": 90,
+    "category": "Software & Licenses",
+    "subcategory": "Enterprise Management System",
+    "reasoning": "Tender involves supply and installation of a Laboratory Management System, which is a specialized software solution for managing laboratory operations and data",
+    "keywords": [
+      "Laboratory Management System",
+      "software",
+      "installation",
+      "system upgrade"
+    ]
+  },
+  "compliance": {
+    "overallScore": 50,
+    "status": "partial",
+    "applicableFrameworks": [
+      "fw-009"
+    ],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "IT tender detected. 1 framework(s) may apply. Full compliance check pending."
+  },
+  "tenderHash": "5cee2adca217475d6c7c70599a2abd79"
+}

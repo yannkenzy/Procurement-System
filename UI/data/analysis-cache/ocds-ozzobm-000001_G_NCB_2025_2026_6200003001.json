@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000001/G/NCB/2025/2026/6200003001",
+  "analyzedAt": "2026-01-14T11:26:00.389Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for medical piping system and materials for an oxygen plant, which is medical infrastructure, not IT equipment or services",
+    "keywords": [
+      "piping",
+      "oxygen",
+      "hospital",
+      "materials"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "afadc7b073432b6c16670013b48947fd"
+}

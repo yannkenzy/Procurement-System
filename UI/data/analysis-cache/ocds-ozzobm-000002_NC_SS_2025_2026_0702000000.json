@@ -1,0 +1,27 @@
+{
+  "ocid": "ocds-ozzobm-000002/NC/SS/2025/2026/0702000000",
+  "analyzedAt": "2026-01-14T11:32:08.813Z",
+  "classification": {
+    "isITRelated": true,
+    "confidence": 90,
+    "category": "Internet & Connectivity",
+    "subcategory": "Mobile Communication Services",
+    "reasoning": "CUG (Closed User Group) is a telecommunications service typically involving mobile phone plans/connectivity for an organization's staff, which falls under IT communication infrastructure",
+    "keywords": [
+      "CUG",
+      "AIRTEL",
+      "connectivity",
+      "mobile",
+      "communication"
+    ]
+  },
+  "compliance": {
+    "overallScore": 50,
+    "status": "partial",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "IT tender detected. 0 framework(s) may apply. Full compliance check pending."
+  },
+  "tenderHash": "932733cb221b19764088f6e9c8099802"
+}

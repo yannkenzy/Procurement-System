@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000006/W/NCB/2024/2025/1808000000",
+  "analyzedAt": "2026-01-14T11:33:43.921Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "This is a construction tender for building latrines in schools, public places, and health facilities. It involves physical construction work, not IT equipment or services.",
+    "keywords": [
+      "construction",
+      "latrines",
+      "schools",
+      "facilities"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "7d5f899eebbb6696752af174cefcdea4"
+}

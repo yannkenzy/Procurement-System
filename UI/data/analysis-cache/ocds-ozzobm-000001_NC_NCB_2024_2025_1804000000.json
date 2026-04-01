@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000001/NC/NCB/2024/2025/1804000000",
+  "analyzedAt": "2026-01-14T11:21:18.060Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for insurance services for government buildings, which is an administrative/financial service and not related to IT equipment or services",
+    "keywords": [
+      "insurance",
+      "buildings",
+      "service"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "55bddcf5d04cc0b4feae35f98d437cf5"
+}

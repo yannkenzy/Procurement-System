@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000001/NC/NCB/2024/2025/8000000000",
+  "analyzedAt": "2026-01-14T11:21:36.405Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for cleaning, gardening, and manpower services, which are non-IT operational services",
+    "keywords": [
+      "cleaning",
+      "gardening",
+      "manpower"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "7111dd0899444da2a67905f2ffef6ee1"
+}

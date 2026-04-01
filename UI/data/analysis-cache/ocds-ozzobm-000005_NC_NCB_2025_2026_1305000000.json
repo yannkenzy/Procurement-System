@@ -1,0 +1,29 @@
+{
+  "ocid": "ocds-ozzobm-000005/NC/NCB/2025/2026/1305000000",
+  "analyzedAt": "2026-01-14T11:28:03.434Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for sports and recreational facilities for staff, which is a non-IT service involving physical amenities like gym, sauna, and swimming",
+    "keywords": [
+      "sports",
+      "recreational",
+      "facilities",
+      "gym",
+      "aerobics",
+      "sauna",
+      "swimming"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "44f4a04f60f0cd18559b38ebd5defa98"
+}

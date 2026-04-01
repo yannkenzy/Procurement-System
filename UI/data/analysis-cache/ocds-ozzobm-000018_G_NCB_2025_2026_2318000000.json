@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000018/G/NCB/2025/2026/2318000000",
+  "analyzedAt": "2026-01-14T11:12:05.845Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for welding training materials, which is clearly not an IT-related procurement",
+    "keywords": [
+      "welding",
+      "training",
+      "materials"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "56d7217340e95c1776541042086631b5"
+}

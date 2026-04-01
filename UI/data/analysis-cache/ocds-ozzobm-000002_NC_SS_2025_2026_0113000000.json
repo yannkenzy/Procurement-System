@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000002/NC/SS/2025/2026/0113000000",
+  "analyzedAt": "2026-01-14T11:21:01.085Z",
+  "classification": {
+    "isITRelated": true,
+    "confidence": 95,
+    "category": "Internet & Connectivity",
+    "subcategory": "Internet Services",
+    "reasoning": "Directly relates to provision of internet services for an organization's offices",
+    "keywords": [
+      "internet",
+      "services",
+      "connectivity"
+    ]
+  },
+  "compliance": {
+    "overallScore": 50,
+    "status": "partial",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "IT tender detected. 0 framework(s) may apply. Full compliance check pending."
+  },
+  "tenderHash": "cb39833df8a9969ef6aff72d3a68fdad"
+}

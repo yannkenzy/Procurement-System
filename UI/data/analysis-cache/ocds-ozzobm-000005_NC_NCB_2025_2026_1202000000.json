@@ -1,0 +1,29 @@
+{
+  "ocid": "ocds-ozzobm-000005/NC/NCB/2025/2026/1202000000",
+  "analyzedAt": "2026-01-14T11:16:37.270Z",
+  "classification": {
+    "isITRelated": true,
+    "confidence": 95,
+    "category": "Software & Licenses",
+    "subcategory": "Library Management Software",
+    "reasoning": "Tender explicitly describes installation and configuration of specific library software (Koha and DSpace), which are IT systems for library management",
+    "keywords": [
+      "Koha",
+      "DSpace",
+      "software",
+      "installation",
+      "configuration"
+    ]
+  },
+  "compliance": {
+    "overallScore": 50,
+    "status": "partial",
+    "applicableFrameworks": [
+      "fw-009"
+    ],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "IT tender detected. 1 framework(s) may apply. Full compliance check pending."
+  },
+  "tenderHash": "b23cc345ff3ee1a9d3ae9b907e1a3353"
+}

@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000007/G/NCB/2024/2025/1001000000",
+  "analyzedAt": "2026-01-14T11:11:53.044Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for office furniture supply and installation, which is not an IT-related procurement",
+    "keywords": [
+      "furniture",
+      "office",
+      "supply",
+      "installation"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "5ada57e6ac0b31956d7ecca349b528eb"
+}

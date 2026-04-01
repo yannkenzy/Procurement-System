@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000005/NC/NCB/2023/2024/2314000000",
+  "analyzedAt": "2026-01-14T11:16:53.157Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for transportation services for staff, not related to IT equipment or services",
+    "keywords": [
+      "transport",
+      "staff",
+      "vehicle"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "9ca9e4ff7e68ef901a0fb00eb76e81be"
+}

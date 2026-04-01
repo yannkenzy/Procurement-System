@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000007/NC/NCB/2025/2026/1200000000",
+  "analyzedAt": "2026-01-14T11:20:53.376Z",
+  "classification": {
+    "isITRelated": true,
+    "confidence": 80,
+    "category": "IT Services & Consulting",
+    "subcategory": "Asset Management",
+    "reasoning": "Fixed asset inventory update suggests digital asset tracking and potentially involves IT systems for inventory coding and management",
+    "keywords": [
+      "asset",
+      "inventory",
+      "coding",
+      "update"
+    ]
+  },
+  "compliance": {
+    "overallScore": 50,
+    "status": "partial",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "IT tender detected. 0 framework(s) may apply. Full compliance check pending."
+  },
+  "tenderHash": "414830fbb1ba50e19f0016b0f47713e2"
+}

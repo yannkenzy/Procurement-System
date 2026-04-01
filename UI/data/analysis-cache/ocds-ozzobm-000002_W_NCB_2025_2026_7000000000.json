@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000002/W/NCB/2025/2026/7000000000",
+  "analyzedAt": "2026-01-14T11:32:48.257Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "This is a healthcare facility renovation tender for a maternity building, which is clearly a construction/works project not related to IT equipment or services",
+    "keywords": [
+      "renovation",
+      "maternity",
+      "healthcare"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "5f1ef05553327552b3c147037eead646"
+}

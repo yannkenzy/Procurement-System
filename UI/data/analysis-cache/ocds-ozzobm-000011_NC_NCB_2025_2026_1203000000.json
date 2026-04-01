@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000011/NC/NCB/2025/2026/1203000000",
+  "analyzedAt": "2026-01-14T11:21:53.422Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "This is a tender for maintenance of water dispensers, which is a facilities/office equipment service, not an IT-related procurement",
+    "keywords": [
+      "water dispensers",
+      "repair",
+      "maintenance"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "1289abee9ef43d9fc0bd3830b7655cb1"
+}

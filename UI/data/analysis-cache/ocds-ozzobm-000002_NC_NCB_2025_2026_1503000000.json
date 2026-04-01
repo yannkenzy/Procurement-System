@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000002/NC/NCB/2025/2026/1503000000",
+  "analyzedAt": "2026-01-14T11:33:03.820Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 90,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for event management services including sound system, stage, decoration, and camera services - not primarily an IT-related procurement",
+    "keywords": [
+      "event management",
+      "sound system",
+      "camera services"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "ee73bb9181655063803450e8e6f9fefb"
+}

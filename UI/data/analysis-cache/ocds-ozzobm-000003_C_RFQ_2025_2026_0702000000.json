@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000003/C/RFQ/2025/2026/0702000000",
+  "analyzedAt": "2026-01-14T11:18:37.131Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 90,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "External audit consultancy service for a TVET project is a financial/professional services tender, not an IT-related procurement",
+    "keywords": [
+      "audit",
+      "consultancy",
+      "service"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "ecb0c143c6a784bc47c42ff48e1daca2"
+}

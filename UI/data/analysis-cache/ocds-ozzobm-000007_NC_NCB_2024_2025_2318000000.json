@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000007/NC/NCB/2024/2025/2318000000",
+  "analyzedAt": "2026-01-14T11:14:32.105Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for maritime transport services across Lake Kivu, which is a transportation/logistics service with no direct IT component",
+    "keywords": [
+      "maritime",
+      "transport",
+      "lake kivu",
+      "services"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "e08d640b35643643f5e875e209d4fa96"
+}

@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000015/G/NCB/2025/2026/1203000000",
+  "analyzedAt": "2026-01-14T11:33:46.364Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for office furniture (meeting, discussion, conference furniture), not IT equipment or services",
+    "keywords": [
+      "furniture",
+      "office",
+      "meeting",
+      "conference"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "35c64fdcbdebe1a6b4bfc7319023aa46"
+}

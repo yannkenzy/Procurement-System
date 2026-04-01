@@ -1,0 +1,24 @@
+{
+  "ocid": "ocds-ozzobm-000001/G/RFQ/2023/2024/2314000000",
+  "analyzedAt": "2026-01-14T11:16:50.612Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for supply of refreshments, which is not an IT-related procurement",
+    "keywords": [
+      "refreshments",
+      "supply"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "5a9994486696dd09014d667585875345"
+}

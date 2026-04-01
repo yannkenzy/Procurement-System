@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000003/W/NCB/2025/2026/7000000000",
+  "analyzedAt": "2026-01-14T11:11:22.651Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for construction of a youth centre playground, which is a physical infrastructure project unrelated to IT equipment or services",
+    "keywords": [
+      "construction",
+      "playground",
+      "youth centre"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "1d589f7b40018f22157ea25a8f89220a"
+}

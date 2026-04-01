@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000008/G/NCB/2024/2025/5700000000",
+  "analyzedAt": "2026-01-14T11:22:48.441Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for supply of pigs, which is an agricultural goods procurement unrelated to IT equipment or services",
+    "keywords": [
+      "supply",
+      "pigs",
+      "agricultural",
+      "goods"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "a1865015d3e40ca6757424688c0f6b23"
+}

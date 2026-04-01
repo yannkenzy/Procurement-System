@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000003/NC/NCB/2024/2025/2201000000",
+  "analyzedAt": "2026-01-14T11:21:28.908Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for physical security services for seismic stations and boats, not IT equipment or services",
+    "keywords": [
+      "security",
+      "services",
+      "physical security"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "b435d9ebe71d5005ddfedd6c6cb8ce78"
+}

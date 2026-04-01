@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000002/NC/RFQ/2025/2026/1400000000",
+  "analyzedAt": "2026-01-14T11:29:45.388Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Vehicle insurance is a service for vehicle management, not an IT-related procurement",
+    "keywords": [
+      "vehicle",
+      "insurance",
+      "GR 709D"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "4c218be6bfa62c1aec1dc6e0b4bfeeca"
+}

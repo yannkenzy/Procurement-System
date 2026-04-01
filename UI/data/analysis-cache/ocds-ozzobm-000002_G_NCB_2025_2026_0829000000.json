@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000002/G/NCB/2025/2026/0829000000",
+  "analyzedAt": "2026-01-14T11:33:30.123Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for kitchenware materials and refreshment items, which are non-IT goods",
+    "keywords": [
+      "kitchenware",
+      "refreshment",
+      "materials"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "3f598cf9c09862e75a9c871985ed9cd6"
+}

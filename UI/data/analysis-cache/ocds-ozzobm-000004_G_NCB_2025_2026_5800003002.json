@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000004/G/NCB/2025/2026/5800003002",
+  "analyzedAt": "2026-01-14T11:16:25.821Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for medical equipment for a hospital, not IT-related hardware or services",
+    "keywords": [
+      "medical",
+      "equipment",
+      "hospital"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "afa7b0349c1dae20b9e24fb5f3657035"
+}

@@ -1,0 +1,27 @@
+{
+  "ocid": "ocds-ozzobm-000006/G/NCB/2023/2024/1903000000",
+  "analyzedAt": "2026-01-14T11:27:02.071Z",
+  "classification": {
+    "isITRelated": true,
+    "confidence": 90,
+    "category": "Cybersecurity",
+    "subcategory": "Access Control Systems",
+    "reasoning": "Centralized access controls are a core IT security technology involving electronic systems for managing and restricting physical/digital entry points",
+    "keywords": [
+      "access controls",
+      "centralized",
+      "security"
+    ]
+  },
+  "compliance": {
+    "overallScore": 50,
+    "status": "partial",
+    "applicableFrameworks": [
+      "fw-008"
+    ],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "IT tender detected. 1 framework(s) may apply. Full compliance check pending."
+  },
+  "tenderHash": "c225bee0713870c6c850baccfe335c0a"
+}

@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000002/G/NCB/2025/2026/6600003002",
+  "analyzedAt": "2026-01-14T11:23:58.938Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender for spare parts for infrastructure maintenance, which appears to be related to physical infrastructure maintenance, not IT equipment or services",
+    "keywords": [
+      "spare parts",
+      "infrastructure",
+      "maintenance"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "0876e9bdbe2da444fd2aeaf5008ac762"
+}

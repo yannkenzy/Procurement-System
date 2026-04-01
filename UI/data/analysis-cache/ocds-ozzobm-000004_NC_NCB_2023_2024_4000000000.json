@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000004/NC/NCB/2023/2024/4000000000",
+  "analyzedAt": "2026-01-14T11:31:01.174Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for a professional bailiff service, which is a legal/administrative role unrelated to information technology",
+    "keywords": [
+      "bailiff",
+      "professional service",
+      "legal"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "e3e39529ac0c503e66441ea3e3aa59e3"
+}

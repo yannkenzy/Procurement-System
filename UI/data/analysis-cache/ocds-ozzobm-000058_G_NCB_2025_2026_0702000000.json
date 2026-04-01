@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000058/G/NCB/2025/2026/0702000000",
+  "analyzedAt": "2026-01-14T11:24:29.932Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for raw materials to fabricate sauce pans, which is a manufacturing/goods procurement activity unrelated to IT equipment or services",
+    "keywords": [
+      "raw materials",
+      "fabrication",
+      "sauce pan"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "03e659acf4a74d41c75ad862595fecef"
+}

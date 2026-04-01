@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000007/NC/NCB/2023/2024/1204000000",
+  "analyzedAt": "2026-01-14T11:29:18.350Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Asset codification and engraving appears to be an administrative service related to physical asset management, not an IT service or technology procurement",
+    "keywords": [
+      "codification",
+      "engraving",
+      "assets"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "c700efbad4a9747b5a46a1f2bbb25d5f"
+}

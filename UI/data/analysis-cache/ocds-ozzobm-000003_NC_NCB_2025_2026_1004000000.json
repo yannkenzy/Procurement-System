@@ -1,0 +1,27 @@
+{
+  "ocid": "ocds-ozzobm-000003/NC/NCB/2025/2026/1004000000",
+  "analyzedAt": "2026-01-14T11:33:51.643Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for hotel and restaurant services to support workshops and conferences, which is a general services procurement with no direct IT focus",
+    "keywords": [
+      "hotel",
+      "restaurant",
+      "services",
+      "workshops",
+      "conferences"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "4881f7063ad08cf3ea64048301171907"
+}

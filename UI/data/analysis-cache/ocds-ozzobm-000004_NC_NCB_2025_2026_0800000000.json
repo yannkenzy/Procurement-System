@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000004/NC/NCB/2025/2026/0800000000",
+  "analyzedAt": "2026-01-14T11:33:56.738Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for conference room design/beautification, which appears to be interior design or renovation work, not an IT-related service",
+    "keywords": [
+      "design",
+      "conference rooms",
+      "beautification"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "2cbeb4d2dae9c416c763944ed8bd1bfd"
+}

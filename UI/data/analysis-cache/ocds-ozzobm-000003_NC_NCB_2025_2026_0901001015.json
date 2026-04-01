@@ -1,0 +1,27 @@
+{
+  "ocid": "ocds-ozzobm-000003/NC/NCB/2025/2026/0901001015",
+  "analyzedAt": "2026-01-14T11:24:56.345Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 90,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for audio visual communication materials, which appears to be a media production service rather than an IT equipment or software procurement",
+    "keywords": [
+      "audio",
+      "visual",
+      "communication",
+      "materials",
+      "production"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "ce1d92aea1111d526dd94b9c27c6512c"
+}

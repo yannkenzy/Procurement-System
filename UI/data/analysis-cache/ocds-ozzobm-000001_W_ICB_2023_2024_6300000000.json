@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000001/W/ICB/2023/2024/6300000000",
+  "analyzedAt": "2026-01-14T11:22:04.264Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "This is a civil infrastructure project for road upgrading in Musanze District, involving asphalt road construction. Clearly a public works/construction tender with no IT component.",
+    "keywords": [
+      "road",
+      "asphalt",
+      "upgrading",
+      "settlement"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "65268c90c79cbb63913efeaf88291189"
+}

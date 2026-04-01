@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000018/NC/NCB/2025/2026/7000000000",
+  "analyzedAt": "2026-01-14T11:32:53.762Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for garden and palm tree fumigation, which is an agricultural/maintenance service unrelated to information technology",
+    "keywords": [
+      "fumigation",
+      "garden",
+      "trees"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "e9a9e9c5841064a7efff95ac780eafcd"
+}

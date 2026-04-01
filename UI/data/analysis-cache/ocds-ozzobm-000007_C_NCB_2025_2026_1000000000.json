@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000007/C/NCB/2025/2026/1000000000",
+  "analyzedAt": "2026-01-14T11:31:33.055Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "This is a feasibility study for fuel storage infrastructure, which is an engineering/infrastructure project, not an IT-related service or procurement",
+    "keywords": [
+      "feasibility",
+      "storage",
+      "infrastructure",
+      "fuel"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "9228bae093dc7ef39433959e49bce90f"
+}

@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000013/G/NCB/2025/2026/5700000000",
+  "analyzedAt": "2026-01-14T11:14:00.618Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for refreshments/catering for district staff, which is not an IT-related procurement",
+    "keywords": [
+      "refreshment",
+      "staff",
+      "catering"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "8a909e04abd7523a5c24e2fe9f7a1c70"
+}

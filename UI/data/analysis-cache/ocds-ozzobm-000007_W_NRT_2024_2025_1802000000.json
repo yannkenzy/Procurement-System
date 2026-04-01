@@ -1,0 +1,27 @@
+{
+  "ocid": "ocds-ozzobm-000007/W/NRT/2024/2025/1802000000",
+  "analyzedAt": "2026-01-14T11:30:03.793Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "This is a road rehabilitation and repair tender for physical infrastructure, involving physical road works and construction. No IT components are mentioned.",
+    "keywords": [
+      "road",
+      "rehabilitation",
+      "repair",
+      "unpaved",
+      "road sections"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "f27ad41f030249c8e1669a6a07c09dd5"
+}

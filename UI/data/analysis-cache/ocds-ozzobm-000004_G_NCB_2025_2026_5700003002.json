@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000004/G/NCB/2025/2026/5700003002",
+  "analyzedAt": "2026-01-14T11:28:14.076Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for non-medical physical equipment like uniforms, tables, curtains - no IT equipment or technology mentioned",
+    "keywords": [
+      "uniforms",
+      "tables",
+      "curtains",
+      "non-medical"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "60983d013a4146729cc74af8739f56eb"
+}

@@ -1,0 +1,27 @@
+{
+  "ocid": "ocds-ozzobm-000001/G/SS/2025/2026/1204000000",
+  "analyzedAt": "2026-01-14T11:29:21.122Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for refreshments and beverages (clean drinking water, milk, juice), which is a goods/catering procurement with no IT component",
+    "keywords": [
+      "refreshments",
+      "beverages",
+      "drinking water",
+      "milk",
+      "juice"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "d58c7c0a651b8354191dd4550d566c4f"
+}

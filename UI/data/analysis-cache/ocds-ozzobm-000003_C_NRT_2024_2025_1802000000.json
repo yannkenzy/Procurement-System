@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000003/C/NRT/2024/2025/1802000000",
+  "analyzedAt": "2026-01-14T11:12:16.630Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "This is a road infrastructure consulting service for physical road rehabilitation and repair in specific Rwandan districts, which is a civil engineering/construction service, not an IT-related tender",
+    "keywords": [
+      "road",
+      "rehabilitation",
+      "repair",
+      "infrastructure"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "c2018dd90eec3da7660ebb7b9e707e6b"
+}

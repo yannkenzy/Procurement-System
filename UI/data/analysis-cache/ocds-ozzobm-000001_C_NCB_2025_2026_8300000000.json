@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000001/C/NCB/2025/2026/8300000000",
+  "analyzedAt": "2026-01-14T11:23:18.134Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 90,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "This is a human resources services tender, not an IT-specific procurement. While the tender is from a regulatory authority, the primary purpose is hiring an HR firm, which does not qualify as an IT service or equipment purchase.",
+    "keywords": [
+      "human resource",
+      "HR firm",
+      "services"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "f0051750c1100c0c5e6a60975e8106f7"
+}

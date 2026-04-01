@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000012/C/NCB/2024/2025/2201000000",
+  "analyzedAt": "2026-01-14T11:19:49.404Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 90,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for consultancy services related to environmental research (plastic inventory), not an IT-focused service or equipment procurement",
+    "keywords": [
+      "consultancy",
+      "plastic",
+      "inventory",
+      "environmental"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "42931040304cb85ef1e84604f34804c5"
+}

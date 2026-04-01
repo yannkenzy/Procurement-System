@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000001/G/RFQ/2025/2026/8000000000",
+  "analyzedAt": "2026-01-14T11:26:31.363Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Hand held metal detectors are security equipment, not IT hardware or software",
+    "keywords": [
+      "metal detectors",
+      "security",
+      "handheld"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "93e2fa8537a306ee1fbb323a06a0a142"
+}

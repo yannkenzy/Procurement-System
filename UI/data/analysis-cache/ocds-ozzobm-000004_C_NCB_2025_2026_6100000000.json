@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000004/C/NCB/2025/2026/6100000000",
+  "analyzedAt": "2026-01-14T11:30:31.971Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for construction supervision of classrooms and equipment supply, which appears to be infrastructure and educational facilities project, not an IT-related procurement",
+    "keywords": [
+      "construction",
+      "classrooms",
+      "supervision",
+      "equipment"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "9d03064da4c13c2fd68caf115338bef1"
+}

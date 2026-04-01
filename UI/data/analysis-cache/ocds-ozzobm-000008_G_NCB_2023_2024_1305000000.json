@@ -1,0 +1,24 @@
+{
+  "ocid": "ocds-ozzobm-000008/G/NCB/2023/2024/1305000000",
+  "analyzedAt": "2026-01-14T11:15:31.192Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for fuel and lubricants, which are not IT-related goods or services",
+    "keywords": [
+      "fuel",
+      "lubricants"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "d752ecdc45603d66406d9e2786a2eb7c"
+}

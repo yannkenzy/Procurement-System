@@ -1,0 +1,27 @@
+{
+  "ocid": "ocds-ozzobm-000005/G/RFQ/2025/2026/0702000000",
+  "analyzedAt": "2026-01-14T11:18:07.387Z",
+  "classification": {
+    "isITRelated": true,
+    "confidence": 90,
+    "category": "Printers & Peripherals",
+    "subcategory": "Printers",
+    "reasoning": "Tender specifically for acquiring printers for TVET Centers, which falls directly under IT hardware peripherals",
+    "keywords": [
+      "printers",
+      "hardware",
+      "peripherals"
+    ]
+  },
+  "compliance": {
+    "overallScore": 50,
+    "status": "partial",
+    "applicableFrameworks": [
+      "fw-006"
+    ],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "IT tender detected. 1 framework(s) may apply. Full compliance check pending."
+  },
+  "tenderHash": "dc9f0a627d71067cfced9f1d2071c976"
+}

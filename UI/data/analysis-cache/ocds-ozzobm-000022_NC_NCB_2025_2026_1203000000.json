@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000022/NC/NCB/2025/2026/1203000000",
+  "analyzedAt": "2026-01-14T11:19:36.101Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Vehicle maintenance is a non-IT service related to physical vehicle repairs and maintenance",
+    "keywords": [
+      "vehicles",
+      "maintenance",
+      "repair"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "d8be5a8162e26393d3a6069ced0b6a96"
+}

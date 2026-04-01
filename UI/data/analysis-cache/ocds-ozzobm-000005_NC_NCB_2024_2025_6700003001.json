@@ -1,0 +1,28 @@
+{
+  "ocid": "ocds-ozzobm-000005/NC/NCB/2024/2025/6700003001",
+  "analyzedAt": "2026-01-14T11:22:14.787Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for physical infrastructure maintenance and repair of hospital buildings and water systems, not IT equipment or services",
+    "keywords": [
+      "maintain",
+      "repair",
+      "rehabilitate",
+      "infrastructure",
+      "water supply",
+      "hospital building"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "f0b4f45a4f952862abd7d0913087fc1c"
+}

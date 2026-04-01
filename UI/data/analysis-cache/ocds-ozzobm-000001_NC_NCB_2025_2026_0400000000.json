@@ -1,0 +1,27 @@
+{
+  "ocid": "ocds-ozzobm-000001/NC/NCB/2025/2026/0400000000",
+  "analyzedAt": "2026-01-14T11:29:40.351Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for repair and replacement of car shelter tents, which is a physical infrastructure/facilities service, not an IT-related procurement",
+    "keywords": [
+      "car",
+      "shelter",
+      "tents",
+      "repair",
+      "replacement"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "bcd0ad481c6a695eb0b2aa8135834a7f"
+}

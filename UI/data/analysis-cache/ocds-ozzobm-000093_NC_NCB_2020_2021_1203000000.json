@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000093/NC/NCB/2020/2021/1203000000",
+  "analyzedAt": "2026-01-14T11:32:05.586Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for rental accommodation services for staff, which is not an IT-related procurement",
+    "keywords": [
+      "rental",
+      "accommodation",
+      "staff housing"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "c5ee8f62ebb5138e9c1de2b4261a15c0"
+}

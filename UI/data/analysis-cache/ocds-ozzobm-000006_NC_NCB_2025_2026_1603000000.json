@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000006/NC/NCB/2025/2026/1603000000",
+  "analyzedAt": "2026-01-14T11:17:01.479Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for medical waste transportation and management services, which is a logistics/healthcare service, not an IT-related procurement",
+    "keywords": [
+      "transportation",
+      "medical waste",
+      "management"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "5969d0c22b6a7639fceffae46c0be5ac"
+}

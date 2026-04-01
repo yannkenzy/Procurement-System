@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000012/G/NCB/2025/2026/4100000000",
+  "analyzedAt": "2026-01-14T11:25:57.685Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for agricultural livestock (pregnant heifers) under a social program, not related to information technology",
+    "keywords": [
+      "heifers",
+      "cattle",
+      "agriculture"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "c9a7ae081646211b08be05f02546905a"
+}

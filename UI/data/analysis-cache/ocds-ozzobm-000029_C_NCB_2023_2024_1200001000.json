@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000029/C/NCB/2023/2024/1200001000",
+  "analyzedAt": "2026-01-14T11:19:19.842Z",
+  "classification": {
+    "isITRelated": true,
+    "confidence": 95,
+    "category": "IT Services & Consulting",
+    "subcategory": "Software Architecture",
+    "reasoning": "Tender specifically seeks a software architect to support IFMIS (Integrated Financial Management Information System) implementation, which is a core IT systems consulting role",
+    "keywords": [
+      "software",
+      "architect",
+      "IFMIS",
+      "implementation"
+    ]
+  },
+  "compliance": {
+    "overallScore": 50,
+    "status": "partial",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "IT tender detected. 0 framework(s) may apply. Full compliance check pending."
+  },
+  "tenderHash": "0cde88488fd05ca0e6afd58b919a1017"
+}

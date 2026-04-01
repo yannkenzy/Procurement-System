@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000001/W/NCB/2024/2025/1804000000",
+  "analyzedAt": "2026-01-14T11:31:03.617Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "This is a construction tender for building educational centers, not an IT-related project",
+    "keywords": [
+      "construction",
+      "works",
+      "centers",
+      "buildings"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "5920fa1feff11c47da2777fff0f094b3"
+}

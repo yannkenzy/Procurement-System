@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000010/W/NCB/2024/2025/4200000000",
+  "analyzedAt": "2026-01-14T11:29:06.163Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "This is a water treatment plant construction project, which is infrastructure/civil works, not an IT-related tender",
+    "keywords": [
+      "construction",
+      "water treatment",
+      "infrastructure"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "0c0b53604cbdceb60ccf62319c719462"
+}

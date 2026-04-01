@@ -1,0 +1,28 @@
+{
+  "ocid": "ocds-ozzobm-000001/G/SS/2024/2025/1417000000",
+  "analyzedAt": "2026-01-14T11:24:13.593Z",
+  "classification": {
+    "isITRelated": true,
+    "confidence": 95,
+    "category": "Network Equipment",
+    "subcategory": "Network Infrastructure",
+    "reasoning": "Tender explicitly describes supply and installation of network equipment and devices, which is a core IT infrastructure procurement",
+    "keywords": [
+      "network",
+      "equipment",
+      "devices",
+      "installation"
+    ]
+  },
+  "compliance": {
+    "overallScore": 50,
+    "status": "partial",
+    "applicableFrameworks": [
+      "fw-004"
+    ],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "IT tender detected. 1 framework(s) may apply. Full compliance check pending."
+  },
+  "tenderHash": "80d0f61177c51792608eba1dc484c41e"
+}

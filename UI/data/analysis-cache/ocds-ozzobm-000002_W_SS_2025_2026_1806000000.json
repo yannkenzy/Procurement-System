@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000002/W/SS/2025/2026/1806000000",
+  "analyzedAt": "2026-01-14T11:18:15.244Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "This is a power infrastructure tender for purchasing power distribution assets for village electrification, which is a power/utility project, not an IT-related procurement",
+    "keywords": [
+      "power",
+      "distribution",
+      "assets",
+      "electrification"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "94992eb65adcc1fde208df1804f42788"
+}

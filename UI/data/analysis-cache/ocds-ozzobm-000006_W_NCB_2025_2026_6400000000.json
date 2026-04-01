@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000006/W/NCB/2025/2026/6400000000",
+  "analyzedAt": "2026-01-14T11:13:00.994Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for routine maintenance of physical road and bridge infrastructure, which is a civil works/construction project with no IT components",
+    "keywords": [
+      "roads",
+      "bridges",
+      "maintenance",
+      "infrastructure"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "8b47a128dba81fb7540fe2d1014416e0"
+}

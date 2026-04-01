@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000002/NC/NCB/2025/2026/1402000000",
+  "analyzedAt": "2026-01-14T11:16:02.348Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender for sports and recreation services by Higher Education Council has no apparent IT focus",
+    "keywords": [
+      "sports",
+      "recreation",
+      "services"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "560fdb874714d46347e2bac5769ed0fd"
+}

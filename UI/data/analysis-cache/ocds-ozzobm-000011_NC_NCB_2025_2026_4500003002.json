@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000011/NC/NCB/2025/2026/4500003002",
+  "analyzedAt": "2026-01-14T11:19:25.929Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for health commodities, which appears to be medical supplies or equipment, not IT-related",
+    "keywords": [
+      "health",
+      "commodities",
+      "purchase"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "2db49f8bcdb8a1cf10d75ef6515955bc"
+}

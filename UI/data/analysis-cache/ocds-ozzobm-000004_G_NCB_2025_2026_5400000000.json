@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000004/G/NCB/2025/2026/5400000000",
+  "analyzedAt": "2026-01-14T11:29:03.493Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for food supplies and materials for a transit center, which is not an IT-related procurement",
+    "keywords": [
+      "food stuffs",
+      "materials",
+      "transit center"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "369dba66ebfcc3feaf2df592bce4806b"
+}

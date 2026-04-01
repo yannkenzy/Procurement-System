@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000003/NC/NCB/2025/2026/1500000000",
+  "analyzedAt": "2026-01-14T11:20:32.437Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Transport services for staff is a general service/logistics tender, not related to IT equipment or services",
+    "keywords": [
+      "transport",
+      "staff",
+      "services"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "8ae0278e83d4d0b3021c8ae55cb3e01e"
+}

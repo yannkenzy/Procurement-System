@@ -1,0 +1,28 @@
+{
+  "ocid": "ocds-ozzobm-000011/G/NCB/2025/2026/1417000000",
+  "analyzedAt": "2026-01-14T11:17:07.408Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 90,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Scientific laboratory equipment for biotechnology research, not primarily IT-focused. These are specialized scientific instruments for research purposes.",
+    "keywords": [
+      "laboratory",
+      "equipment",
+      "biotechnology",
+      "cycler",
+      "nanodrop",
+      "thermocycler"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "1726d9a9ec7fdba52d800dbb1bf3054b"
+}

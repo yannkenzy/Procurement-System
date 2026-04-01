@@ -1,0 +1,24 @@
+{
+  "ocid": "ocds-ozzobm-000001/NC/NCB/2023/2024/5900000000",
+  "analyzedAt": "2026-01-14T11:13:20.679Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for transport services, which is not an IT-related service or equipment",
+    "keywords": [
+      "transport",
+      "services"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "4d2ea7e70bfeb7e57e752d2c638f287b"
+}

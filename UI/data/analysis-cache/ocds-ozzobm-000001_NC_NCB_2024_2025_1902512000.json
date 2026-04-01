@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000001/NC/NCB/2024/2025/1902512000",
+  "analyzedAt": "2026-01-14T11:21:31.495Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for printing physical T-shirts for events, which is a service but not an IT-related service",
+    "keywords": [
+      "printing",
+      "t-shirts",
+      "events"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "844ede70148c7152d7547582370e6072"
+}

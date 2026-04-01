@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000006/NC/SS/2024/2025/0829000000",
+  "analyzedAt": "2026-01-14T11:26:53.562Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for media services and printed newspapers, which are not IT services or equipment",
+    "keywords": [
+      "media",
+      "newspapers",
+      "services"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "dccd0cd85fea6035ea2f17d61e1b31bb"
+}

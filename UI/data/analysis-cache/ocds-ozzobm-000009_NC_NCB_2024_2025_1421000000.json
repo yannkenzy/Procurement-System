@@ -1,0 +1,27 @@
+{
+  "ocid": "ocds-ozzobm-000009/NC/NCB/2024/2025/1421000000",
+  "analyzedAt": "2026-01-14T11:30:40.410Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 80,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "This is a media services tender for broadcasting, not an IT equipment or software procurement",
+    "keywords": [
+      "broadcasting",
+      "media",
+      "radio",
+      "television",
+      "online services"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "ad48be21ac9ce163aedddb6c012ab056"
+}

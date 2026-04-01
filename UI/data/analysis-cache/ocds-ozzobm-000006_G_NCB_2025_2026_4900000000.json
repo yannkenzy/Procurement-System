@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000006/G/NCB/2025/2026/4900000000",
+  "analyzedAt": "2026-01-14T11:25:04.487Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for supply of foodstuff (porridge), which is not an IT-related procurement",
+    "keywords": [
+      "foodstuff",
+      "porridge",
+      "goods"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "53929dfd3783f84cd1981c5d3762041f"
+}

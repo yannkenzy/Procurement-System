@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000017/NC/NCB/2025/2026/1602000000",
+  "analyzedAt": "2026-01-14T11:17:59.379Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for laundry machine maintenance services, which is an equipment maintenance service unrelated to information technology",
+    "keywords": [
+      "laundry",
+      "maintenance",
+      "services"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "74c54585e97328f43edb5d95d848b74f"
+}

@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000012/NC/NCB/2025/2026/0702000000",
+  "analyzedAt": "2026-01-14T11:13:52.966Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for animal insurance services for Rwanda Correctional Services, which is a non-IT insurance service",
+    "keywords": [
+      "insurance",
+      "animals",
+      "services"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "8203577f8fac3737763df01c023cb11c"
+}

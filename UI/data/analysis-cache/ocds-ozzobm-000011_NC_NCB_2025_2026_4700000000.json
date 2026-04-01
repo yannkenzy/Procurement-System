@@ -1,0 +1,27 @@
+{
+  "ocid": "ocds-ozzobm-000011/NC/NCB/2025/2026/4700000000",
+  "analyzedAt": "2026-01-14T11:26:48.165Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for maintenance and assembly of office furniture like chairs and tables, which is clearly a non-IT service focusing on physical office equipment",
+    "keywords": [
+      "office equipment",
+      "chairs",
+      "table",
+      "maintenance",
+      "assembly"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "5aa0284b7d57760056510464c92ce8fe"
+}

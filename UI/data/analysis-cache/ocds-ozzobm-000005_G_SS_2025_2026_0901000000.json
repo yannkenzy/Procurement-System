@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000005/G/SS/2025/2026/0901000000",
+  "analyzedAt": "2026-01-14T11:19:01.389Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for agricultural vaccine supply, which is a biological/medical goods procurement, not an IT-related procurement",
+    "keywords": [
+      "vaccines",
+      "agricultural",
+      "biological",
+      "supply"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "465032205de8a66402efede51ddd9058"
+}

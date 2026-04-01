@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000008/C/NCB/2024/2025/2201000000",
+  "analyzedAt": "2026-01-14T11:19:46.647Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for environmental consultancy services to study lead contamination, which is a scientific research service not related to information technology",
+    "keywords": [
+      "consultancy",
+      "study",
+      "lead contamination"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "71414df79d9616feb30db19fcbff520d"
+}

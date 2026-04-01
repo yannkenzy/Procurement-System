@@ -1,0 +1,24 @@
+{
+  "ocid": "ocds-ozzobm-000010/G/NCB/2025/2026/1417000000",
+  "analyzedAt": "2026-01-14T11:17:46.906Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Solar Home Systems are energy/power infrastructure equipment, not primarily IT equipment",
+    "keywords": [
+      "solar",
+      "home systems"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "b523ec6c349ec9bc326a4a40324db7d5"
+}

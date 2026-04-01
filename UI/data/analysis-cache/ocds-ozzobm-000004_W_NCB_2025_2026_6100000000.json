@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000004/W/NCB/2025/2026/6100000000",
+  "analyzedAt": "2026-01-14T11:30:12.191Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for physical construction of Early Childhood Development (ECD) classrooms, which is a construction/works project, not an IT-related procurement",
+    "keywords": [
+      "construction",
+      "classroom",
+      "rehabilitation"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "a8d979316ec3e392b47c930447477536"
+}

@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000001/G/NCB/2025/2026/1606000000",
+  "analyzedAt": "2026-01-14T11:31:46.605Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for refrigerators and cooler boxes, which are physical cooling equipment for medical/scientific storage, not IT-related technology",
+    "keywords": [
+      "refrigerators",
+      "cooler",
+      "boxes"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "89965c9a34559429219e75a4c243ba58"
+}

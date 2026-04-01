@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000014/C/NCB/2022/2023/0108000000",
+  "analyzedAt": "2026-01-14T11:21:39.064Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for construction supervision of an advance factory unit, which is a physical construction/infrastructure service, not an IT-related procurement",
+    "keywords": [
+      "construction",
+      "supervision",
+      "factory unit"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "03d1f441257e8422a451ac7539bac46b"
+}

@@ -1,0 +1,27 @@
+{
+  "ocid": "ocds-ozzobm-000003/NC/NCB/2025/2026/1503000000",
+  "analyzedAt": "2026-01-14T11:33:06.540Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for printing services, which is a traditional print/document production service, not an IT service or equipment",
+    "keywords": [
+      "printing",
+      "banners",
+      "books",
+      "booklets",
+      "binding"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "cace5d4c80e87de5154d3c34c4a4a26b"
+}

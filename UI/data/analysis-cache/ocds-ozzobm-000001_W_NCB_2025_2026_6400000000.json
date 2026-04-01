@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000001/W/NCB/2025/2026/6400000000",
+  "analyzedAt": "2026-01-14T11:16:15.387Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for construction of a health center building, which is a physical construction project unrelated to IT",
+    "keywords": [
+      "construction",
+      "health center",
+      "works"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "22eb9fdbcc0af14e34a33267fdd77803"
+}

@@ -1,0 +1,27 @@
+{
+  "ocid": "ocds-ozzobm-000006/C/ICB/2024/2025/1903001001",
+  "analyzedAt": "2026-01-14T11:15:49.478Z",
+  "classification": {
+    "isITRelated": true,
+    "confidence": 95,
+    "category": "IT Services & Consulting",
+    "subcategory": "Cybersecurity Certification",
+    "reasoning": "Tender specifically requests ISO 27001:2022 and ISO 27701:2019 certification services, which are directly related to information security and data privacy management standards for IT systems",
+    "keywords": [
+      "ISO 27001",
+      "ISO 27701",
+      "certification",
+      "information security",
+      "cybersecurity"
+    ]
+  },
+  "compliance": {
+    "overallScore": 50,
+    "status": "partial",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "IT tender detected. 0 framework(s) may apply. Full compliance check pending."
+  },
+  "tenderHash": "94c05a669f8fd31a6f1c27d2679064c4"
+}

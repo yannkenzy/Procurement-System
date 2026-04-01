@@ -1,0 +1,28 @@
+{
+  "ocid": "ocds-ozzobm-000001/NC/SS/2025/2026/2204000000",
+  "analyzedAt": "2026-01-14T11:27:21.363Z",
+  "classification": {
+    "isITRelated": true,
+    "confidence": 90,
+    "category": "Cybersecurity",
+    "subcategory": "SSL Certificates",
+    "reasoning": "SSL certificates are a core cybersecurity product used to encrypt web traffic and authenticate websites",
+    "keywords": [
+      "SSL",
+      "certificates",
+      "cybersecurity",
+      "security"
+    ]
+  },
+  "compliance": {
+    "overallScore": 50,
+    "status": "partial",
+    "applicableFrameworks": [
+      "fw-008"
+    ],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "IT tender detected. 1 framework(s) may apply. Full compliance check pending."
+  },
+  "tenderHash": "0f35d3b0f20cccfba5e9f713b38345f7"
+}

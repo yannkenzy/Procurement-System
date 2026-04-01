@@ -1,0 +1,27 @@
+{
+  "ocid": "ocds-ozzobm-000022/NC/NCB/2023/2024/1605000000",
+  "analyzedAt": "2026-01-14T11:29:58.672Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 90,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for media services (radio/TV programs and adverts), which is a broadcast/media service, not an IT-related procurement",
+    "keywords": [
+      "radio",
+      "TV",
+      "programs",
+      "adverts",
+      "announcement"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "3a9fee652febb8025e9bf71c194e92e8"
+}

@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000002/W/IRT/2020/2021/0901000000",
+  "analyzedAt": "2026-01-14T11:28:32.435Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for irrigation development, which is an agricultural infrastructure project involving physical construction and land development",
+    "keywords": [
+      "irrigation",
+      "development",
+      "agricultural"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "ee61d12d710649b31230758181c7c298"
+}

@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000001/G/ICB/2025/2026/0901000000",
+  "analyzedAt": "2026-01-14T11:15:36.393Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for agricultural lime supply, which is a physical goods procurement not related to information technology",
+    "keywords": [
+      "lime",
+      "supply",
+      "agricultural",
+      "goods"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "936fd50956ef34ce4f4bca4c1c637cdc"
+}

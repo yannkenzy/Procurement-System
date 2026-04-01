@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000004/NC/NCB/2025/2026/1420000000",
+  "analyzedAt": "2026-01-14T11:29:42.983Z",
+  "classification": {
+    "isITRelated": true,
+    "confidence": 85,
+    "category": "IT Services & Consulting",
+    "subcategory": "Media Services",
+    "reasoning": "Online media services typically involve digital technology, content management, web platforms, and digital communication infrastructure",
+    "keywords": [
+      "online",
+      "media",
+      "services"
+    ]
+  },
+  "compliance": {
+    "overallScore": 50,
+    "status": "partial",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "IT tender detected. 0 framework(s) may apply. Full compliance check pending."
+  },
+  "tenderHash": "c3c35464f21089c0afa49a915849a518"
+}

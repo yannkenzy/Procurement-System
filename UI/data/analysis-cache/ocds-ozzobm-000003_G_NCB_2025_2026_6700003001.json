@@ -1,0 +1,24 @@
+{
+  "ocid": "ocds-ozzobm-000003/G/NCB/2025/2026/6700003001",
+  "analyzedAt": "2026-01-14T11:22:17.507Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for office stationery/supplies, which are general office goods not related to IT equipment or services",
+    "keywords": [
+      "stationery",
+      "office supplies"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "08efaa0b405ff8cb391ab01f79914de4"
+}

@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000008/NC/NCB/2025/2026/1601000000",
+  "analyzedAt": "2026-01-14T11:24:07.367Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 90,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Clearing services tender does not appear to be IT-related, but rather a logistics or administrative service contract",
+    "keywords": [
+      "clearing",
+      "services",
+      "framework agreement"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "08a1c83298bee13370d0ebe458d73286"
+}

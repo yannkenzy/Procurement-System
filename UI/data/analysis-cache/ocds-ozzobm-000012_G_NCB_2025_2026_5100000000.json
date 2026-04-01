@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000012/G/NCB/2025/2026/5100000000",
+  "analyzedAt": "2026-01-14T11:18:55.626Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for purchasing milk for district employees, which is a goods procurement with no connection to information technology",
+    "keywords": [
+      "milk",
+      "purchase",
+      "goods"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "56e56d7f2ea7554b59ea973e6131fca9"
+}

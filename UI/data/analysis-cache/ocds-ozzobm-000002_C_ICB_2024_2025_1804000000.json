@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000002/C/ICB/2024/2025/1804000000",
+  "analyzedAt": "2026-01-14T11:22:32.986Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for construction project design and supervision services, which is not an IT-related service",
+    "keywords": [
+      "construction",
+      "design",
+      "supervision",
+      "government projects"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "35f1707ac916daee25883c2c896d5021"
+}

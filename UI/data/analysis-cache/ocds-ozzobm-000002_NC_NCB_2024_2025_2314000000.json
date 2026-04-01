@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000002/NC/NCB/2024/2025/2314000000",
+  "analyzedAt": "2026-01-14T11:16:48.179Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for hotel services procurement, which is a non-IT service related to accommodation",
+    "keywords": [
+      "hotel",
+      "services",
+      "accommodation"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "b5aabd13832810191059c2bb4382cc16"
+}

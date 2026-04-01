@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000002/NC/NCB/2023/2024/4500003001",
+  "analyzedAt": "2026-01-14T11:30:49.984Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender for cleaning services at Nyagatare Hospital, which is a non-IT service",
+    "keywords": [
+      "cleaning",
+      "services",
+      "hospital"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "0995b62ff4bb8004c3cef83b34afdd02"
+}

@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000002/NC/NCB/2024/2025/0829000000",
+  "analyzedAt": "2026-01-14T11:33:32.684Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 90,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for advertising and media services, which are communication/marketing services, not IT-related technology services or equipment",
+    "keywords": [
+      "advertising",
+      "media",
+      "communication",
+      "creative agency"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "3294252695a146d5539abef4fdb5137f"
+}

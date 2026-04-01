@@ -1,0 +1,24 @@
+{
+  "ocid": "ocds-ozzobm-000048/G/NCB/2025/2026/0702000000",
+  "analyzedAt": "2026-01-14T11:24:35.753Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "A water pump is a mechanical equipment for water supply, not an IT-related item. This is a basic infrastructure/facilities procurement for the correctional services headquarters.",
+    "keywords": [
+      "water pump",
+      "mechanical equipment"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "b44ea9e932032ec1a74991e6ced52a6c"
+}

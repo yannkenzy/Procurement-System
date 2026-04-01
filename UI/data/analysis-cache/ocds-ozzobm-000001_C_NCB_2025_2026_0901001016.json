@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000001/C/NCB/2025/2026/0901001016",
+  "analyzedAt": "2026-01-14T11:24:59.217Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for environmental and social safeguards services related to an agricultural project, which does not involve IT equipment or services",
+    "keywords": [
+      "environmental",
+      "safeguards",
+      "agricultural",
+      "services"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "7ded0a7a005777e5f88516ee67534db8"
+}

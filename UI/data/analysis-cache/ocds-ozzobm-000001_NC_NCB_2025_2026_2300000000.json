@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000001/NC/NCB/2025/2026/2300000000",
+  "analyzedAt": "2026-01-14T11:12:32.727Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 80,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender for airtime and media platform space is a communications/media service, not a direct IT procurement",
+    "keywords": [
+      "airtime",
+      "media",
+      "platforms"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "2a372bc1becc15a95a400df078aeebaa"
+}

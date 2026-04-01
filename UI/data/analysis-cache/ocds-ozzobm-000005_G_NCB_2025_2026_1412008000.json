@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000005/G/NCB/2025/2026/1412008000",
+  "analyzedAt": "2026-01-14T11:29:00.988Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for masonry tools and training consumables for a polytechnic college, which is clearly related to construction/vocational training equipment",
+    "keywords": [
+      "tools",
+      "masonry",
+      "consumables",
+      "training"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "2a671e07daf9c2e95907d1705750689d"
+}

@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000007/G/NCB/2025/2026/1412008000",
+  "analyzedAt": "2026-01-14T11:28:53.039Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for agricultural input tools and consumables, not IT equipment or services",
+    "keywords": [
+      "small tools",
+      "consumables",
+      "irrigation",
+      "agriculture"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "8427a06738919200fec08b71a0a452f5"
+}

@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000004/G/NCB/2025/2026/6100003001",
+  "analyzedAt": "2026-01-14T11:14:45.657Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for electrical materials and infrastructure maintenance for a hospital, which appears to be construction/infrastructure-related, not IT equipment or services",
+    "keywords": [
+      "materials",
+      "infrastructure",
+      "maintenance",
+      "electricity"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "6e3b90d5eb2dd7a853926626a61dc246"
+}

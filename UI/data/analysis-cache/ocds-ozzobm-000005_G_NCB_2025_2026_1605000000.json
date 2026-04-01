@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000005/G/NCB/2025/2026/1605000000",
+  "analyzedAt": "2026-01-14T11:32:37.986Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for kitchen materials, which is clearly a non-IT goods procurement",
+    "keywords": [
+      "kitchen",
+      "materials",
+      "supplies"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "d425e84fe2e010f20c6f342284c65643"
+}

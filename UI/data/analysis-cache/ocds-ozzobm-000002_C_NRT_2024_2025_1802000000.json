@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000002/C/NRT/2024/2025/1802000000",
+  "analyzedAt": "2026-01-14T11:12:19.523Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for road rehabilitation and repair supervision services, which is a civil engineering/infrastructure project, not an IT service or equipment procurement",
+    "keywords": [
+      "roads",
+      "rehabilitation",
+      "repair",
+      "supervision"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "17f43b90d9fbc6a4b6c5fad0f24c5577"
+}

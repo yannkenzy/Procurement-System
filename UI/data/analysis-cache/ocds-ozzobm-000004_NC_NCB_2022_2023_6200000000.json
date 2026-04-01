@@ -1,0 +1,24 @@
+{
+  "ocid": "ocds-ozzobm-000004/NC/NCB/2022/2023/6200000000",
+  "analyzedAt": "2026-01-14T11:13:38.233Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for cleaning services, which is not an IT-related service",
+    "keywords": [
+      "cleaning",
+      "service"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "733317bccf3e095c5cfc0f9ab35411dd"
+}

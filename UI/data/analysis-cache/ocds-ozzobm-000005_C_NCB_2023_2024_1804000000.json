@@ -1,0 +1,27 @@
+{
+  "ocid": "ocds-ozzobm-000005/C/NCB/2023/2024/1804000000",
+  "analyzedAt": "2026-01-14T11:26:51.075Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for physical construction supervision of TVET school external works, playgrounds, and fencing - clearly a construction/infrastructure project with no IT components",
+    "keywords": [
+      "supervision",
+      "external works",
+      "playgrounds",
+      "fencing",
+      "construction"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "a654bf7d62d78f9e6b4fa50e813a17ca"
+}

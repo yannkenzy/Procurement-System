@@ -1,0 +1,24 @@
+{
+  "ocid": "ocds-ozzobm-000004/G/NCB/2025/2026/6700003001",
+  "analyzedAt": "2026-01-14T11:16:28.444Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 90,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for general consumables and printing, not specifically IT equipment or services",
+    "keywords": [
+      "consumables",
+      "printing"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "05df3a60a4338103505ddb31155faab1"
+}

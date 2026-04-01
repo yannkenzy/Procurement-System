@@ -1,0 +1,29 @@
+{
+  "ocid": "ocds-ozzobm-000005/C/NCB/2025/2026/0902000001",
+  "analyzedAt": "2026-01-14T11:14:59.253Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "This is an agricultural export certification technical assistance service, not an IT-related procurement. The tender focuses on providing technical support for agricultural product certification, which is a non-IT service.",
+    "keywords": [
+      "technical assistance",
+      "certification",
+      "agricultural",
+      "export",
+      "coffee",
+      "tea",
+      "horticulture"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "77cfcc39de4fa693b314f4d89b278761"
+}

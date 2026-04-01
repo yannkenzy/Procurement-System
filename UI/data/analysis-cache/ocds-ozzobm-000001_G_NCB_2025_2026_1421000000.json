@@ -1,0 +1,24 @@
+{
+  "ocid": "ocds-ozzobm-000001/G/NCB/2025/2026/1421000000",
+  "analyzedAt": "2026-01-14T11:23:26.748Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for office stationery supplies, which are standard office materials like paper, pens, notebooks. Not related to IT equipment or services.",
+    "keywords": [
+      "stationaries",
+      "office supplies"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "7a3598402c0264ba732c7d317ba73e7a"
+}

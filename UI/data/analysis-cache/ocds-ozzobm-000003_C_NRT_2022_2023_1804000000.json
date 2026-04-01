@@ -1,0 +1,27 @@
+{
+  "ocid": "ocds-ozzobm-000003/C/NRT/2022/2023/1804000000",
+  "analyzedAt": "2026-01-14T11:33:19.422Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "This is a construction supervision tender for a physical building project, not an IT-related service or equipment procurement",
+    "keywords": [
+      "construction",
+      "supervision",
+      "works",
+      "parliament",
+      "block"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "931147491134e81a7c91ddbbd450d81e"
+}

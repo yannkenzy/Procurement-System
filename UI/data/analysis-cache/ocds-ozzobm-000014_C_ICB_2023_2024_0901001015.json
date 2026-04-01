@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000014/C/ICB/2023/2024/0901001015",
+  "analyzedAt": "2026-01-14T11:27:46.854Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for a physical infrastructure feasibility study of agricultural land rehabilitation, which is an engineering/agricultural project, not an IT service or technology procurement",
+    "keywords": [
+      "feasibility",
+      "design",
+      "marshland",
+      "rehabilitation"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "739484de765aac900c90e419bdc9575c"
+}

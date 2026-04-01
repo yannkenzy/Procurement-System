@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000042/G/NCB/2025/2026/0702000000",
+  "analyzedAt": "2026-01-14T11:24:10.504Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for office equipment and furniture, not primarily IT equipment. Includes physical furniture and fittings for RCS Headquarters, which falls under general office supplies.",
+    "keywords": [
+      "office equipment",
+      "furniture",
+      "fittings"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "71fd1e09b2a11f7144f19b61103cf855"
+}

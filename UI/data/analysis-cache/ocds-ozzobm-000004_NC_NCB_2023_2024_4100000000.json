@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000004/NC/NCB/2023/2024/4100000000",
+  "analyzedAt": "2026-01-14T11:23:37.837Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for assets valuation and property expropriation, which is a legal/administrative service unrelated to information technology",
+    "keywords": [
+      "valuation",
+      "assets",
+      "expropriation",
+      "properties"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "78d7467ad9e949e1948d4134fd5cdc15"
+}

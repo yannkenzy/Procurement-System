@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000001/C/NCB/2025/2026/4800000000",
+  "analyzedAt": "2026-01-14T11:31:14.218Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for a marshlands rehabilitation feasibility study, which is an infrastructure/environmental service project with no direct IT focus",
+    "keywords": [
+      "feasibility",
+      "study",
+      "marshlands",
+      "rehabilitation"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "b68fe315effd71786e751dc76b352e77"
+}

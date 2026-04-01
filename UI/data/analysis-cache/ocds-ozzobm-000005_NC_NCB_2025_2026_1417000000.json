@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000005/NC/NCB/2025/2026/1417000000",
+  "analyzedAt": "2026-01-14T11:30:22.074Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "This is a tender for swimming subscription services related to physical education and sports, which is not an IT-related service or equipment",
+    "keywords": [
+      "physical education",
+      "sports",
+      "subscription",
+      "services"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "0927c1378fb9d283b767eca00ff13965"
+}

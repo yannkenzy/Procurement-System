@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000014/G/NCB/2025/2026/4100000000",
+  "analyzedAt": "2026-01-14T11:33:41.417Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 90,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender description suggests general supplies for a transit center, with no specific indication of IT equipment or services",
+    "keywords": [
+      "transit center",
+      "needs",
+      "goods"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "a1697a0beb60cfb67249fa8dd3ae0651"
+}

@@ -1,0 +1,24 @@
+{
+  "ocid": "ocds-ozzobm-000011/G/NCB/2024/2025/1808000000",
+  "analyzedAt": "2026-01-14T11:29:47.732Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 90,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for water meters, which are physical hardware for utility measurement, not IT equipment",
+    "keywords": [
+      "water meters",
+      "supply"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "b04fd39c6a2d8c48dc7182608d30738e"
+}

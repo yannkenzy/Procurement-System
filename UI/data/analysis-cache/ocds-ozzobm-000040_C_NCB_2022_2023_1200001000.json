@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000040/C/NCB/2022/2023/1200001000",
+  "analyzedAt": "2026-01-14T11:18:47.863Z",
+  "classification": {
+    "isITRelated": true,
+    "confidence": 90,
+    "category": "IT Services & Consulting",
+    "subcategory": "Data Management",
+    "reasoning": "Recruitment of data managers for system automation suggests a technology-focused role involving data systems and digital infrastructure",
+    "keywords": [
+      "Data Managers",
+      "Automation",
+      "U-SACCO",
+      "SPIU"
+    ]
+  },
+  "compliance": {
+    "overallScore": 50,
+    "status": "partial",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "IT tender detected. 0 framework(s) may apply. Full compliance check pending."
+  },
+  "tenderHash": "bf767f98a35c0c2d20a4efccc31036df"
+}

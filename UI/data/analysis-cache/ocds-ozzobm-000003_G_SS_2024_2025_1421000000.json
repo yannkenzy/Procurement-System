@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000003/G/SS/2024/2025/1421000000",
+  "analyzedAt": "2026-01-14T11:32:32.887Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for printing examination papers and materials, which is a printing/supplies service, not an IT-related procurement",
+    "keywords": [
+      "printing",
+      "examination",
+      "papers",
+      "materials"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "0825c5222ee6ecc188434a3986a185c6"
+}

@@ -1,0 +1,24 @@
+{
+  "ocid": "ocds-ozzobm-000001/G/RFQ/2025/2026/1402000000",
+  "analyzedAt": "2026-01-14T11:15:59.939Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 90,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for promotional materials, which does not appear to be an IT-related procurement",
+    "keywords": [
+      "promotional",
+      "materials"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "fba8fa011b3d387f629eed7605a8bbc5"
+}

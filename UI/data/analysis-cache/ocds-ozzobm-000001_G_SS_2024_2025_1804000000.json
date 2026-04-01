@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000001/G/SS/2024/2025/1804000000",
+  "analyzedAt": "2026-01-14T11:13:03.896Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "This is a sports infrastructure tender for stadium field installation and lighting, which is a construction/facilities project, not an IT-related procurement",
+    "keywords": [
+      "artificial turf",
+      "stadium",
+      "floodlights"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "9c9c9add682b54df3061b3266da36a9a"
+}

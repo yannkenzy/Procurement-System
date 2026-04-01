@@ -1,0 +1,28 @@
+{
+  "ocid": "ocds-ozzobm-000001/W/NCB/2025/2026/1420000000",
+  "analyzedAt": "2026-01-14T11:33:38.755Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for physical drainage channel covers for school playground facilities, which is a construction/infrastructure project, not an IT-related procurement",
+    "keywords": [
+      "drainage",
+      "covers",
+      "playground",
+      "facilities",
+      "construction",
+      "works"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "8587f92841c4c5131786061d5d3a8f00"
+}

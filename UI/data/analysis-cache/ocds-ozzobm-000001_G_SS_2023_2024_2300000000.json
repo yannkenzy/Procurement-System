@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000001/G/SS/2023/2024/2300000000",
+  "analyzedAt": "2026-01-14T11:30:37.715Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender for supply of Inyange products (likely beverages/food), not IT equipment or services",
+    "keywords": [
+      "Inyange",
+      "products",
+      "supply"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "9250357fa11a7245f26a3ed9aeabf8f5"
+}

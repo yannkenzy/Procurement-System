@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000004/C/NCB/2024/2025/4200000000",
+  "analyzedAt": "2026-01-14T11:11:35.989Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "This is a tender for a market infrastructure feasibility study, which is related to urban planning and construction, not information technology",
+    "keywords": [
+      "feasibility",
+      "study",
+      "markets",
+      "rehabilitation"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "dbfa578c86bcd2556702a9dd9ca6c73c"
+}

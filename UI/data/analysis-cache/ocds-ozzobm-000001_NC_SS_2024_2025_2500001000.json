@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000001/NC/SS/2024/2025/2500001000",
+  "analyzedAt": "2026-01-14T11:32:43.032Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 90,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for broadcasting services through radio and TV, which is a media/communication service, not an IT equipment or software procurement",
+    "keywords": [
+      "broadcasting",
+      "radio",
+      "TV",
+      "services"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "8add768ac6083112d2d7aa3812f39813"
+}

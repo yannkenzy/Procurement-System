@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000005/NC/NCB/2025/2026/5900000000",
+  "analyzedAt": "2026-01-14T11:22:22.318Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Decoration services are non-IT services focused on event preparation and aesthetics",
+    "keywords": [
+      "decoration",
+      "events",
+      "services"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "593ededb2c62841d8da4fc38bb234961"
+}

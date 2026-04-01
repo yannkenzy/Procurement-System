@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000004/G/NCB/2025/2026/7000001001",
+  "analyzedAt": "2026-01-14T11:18:04.767Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 90,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Signage is a physical infrastructure/facility item, not an IT equipment or service",
+    "keywords": [
+      "signages",
+      "fabrication",
+      "installation",
+      "maintenance"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "59fde482d8564dedf45d7d84e2c7d363"
+}

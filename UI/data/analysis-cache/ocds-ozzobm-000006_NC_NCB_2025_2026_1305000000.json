@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000006/NC/NCB/2025/2026/1305000000",
+  "analyzedAt": "2026-01-14T11:27:43.774Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Clearing and forwarding services are logistical/transportation services, not related to IT equipment or technology",
+    "keywords": [
+      "clearing",
+      "forwarding",
+      "goods"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "13f00478808d350e193571cb097cdfcc"
+}

@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000002/NC/NCB/2024/2025/4200003002",
+  "analyzedAt": "2026-01-14T11:29:08.968Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for hospital equipment maintenance (incinerator repair), which is a mechanical/infrastructure service, not an IT-related procurement",
+    "keywords": [
+      "repair",
+      "maintain",
+      "incinerator",
+      "spare parts"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "46587e0bae0ebbb8cf764a8db3ccf8d1"
+}

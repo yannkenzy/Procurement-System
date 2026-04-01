@@ -1,0 +1,27 @@
+{
+  "ocid": "ocds-ozzobm-000004/G/ICB/2025/2026/1903000000",
+  "analyzedAt": "2026-01-14T11:15:26.393Z",
+  "classification": {
+    "isITRelated": true,
+    "confidence": 95,
+    "category": "IT Services & Consulting",
+    "subcategory": "IT Equipment Maintenance",
+    "reasoning": "Framework for ICT equipment maintenance and support, issued by Rwanda Information Society Authority (RISA) with clear focus on IT infrastructure and equipment",
+    "keywords": [
+      "ICT",
+      "equipment",
+      "maintenance",
+      "support",
+      "spare parts"
+    ]
+  },
+  "compliance": {
+    "overallScore": 50,
+    "status": "partial",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "IT tender detected. 0 framework(s) may apply. Full compliance check pending."
+  },
+  "tenderHash": "579de3079343e4ea986b64bca939cf5d"
+}

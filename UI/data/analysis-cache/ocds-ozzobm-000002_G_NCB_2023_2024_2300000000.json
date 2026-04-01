@@ -1,0 +1,24 @@
+{
+  "ocid": "ocds-ozzobm-000002/G/NCB/2023/2024/2300000000",
+  "analyzedAt": "2026-01-14T11:30:44.917Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender for office stationary (supplies) which is not an IT-related procurement",
+    "keywords": [
+      "stationary",
+      "office supplies"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "0582b15f5dc04f7ad5e0803e6ad97013"
+}

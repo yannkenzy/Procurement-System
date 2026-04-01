@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000001/C/ICB/2024/2025/1808000000",
+  "analyzedAt": "2026-01-14T11:29:29.765Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 90,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for water treatment plant (WTP) rehabilitation and design - infrastructure/construction project, not an IT services or equipment procurement",
+    "keywords": [
+      "rehabilitation",
+      "water treatment",
+      "feasibility",
+      "design"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "ed0c5cb685d3d333e4f609a21de0bf44"
+}

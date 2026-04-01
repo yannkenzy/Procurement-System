@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000001/NC/SS/2025/2026/2301000000",
+  "analyzedAt": "2026-01-14T11:11:38.579Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 75,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender for adverts and announcements appears to be a general service contract, not specifically focused on IT equipment or services",
+    "keywords": [
+      "adverts",
+      "announcements",
+      "services"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "384615bfae0345ab8cf64148a37eae78"
+}

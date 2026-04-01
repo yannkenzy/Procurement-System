@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000001/W/NCB/2025/2026/4500000000",
+  "analyzedAt": "2026-01-14T11:26:05.636Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "This is a construction tender for a physical cell (local government building) in a specific sector, not an IT-related procurement",
+    "keywords": [
+      "construction",
+      "cell",
+      "building"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "918e4f9758b86b9c17fce5b0ca65eccc"
+}

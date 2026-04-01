@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000002/C/ICB/2025/2026/0901001014",
+  "analyzedAt": "2026-01-14T11:24:32.517Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "This is a tender for consulting services related to agricultural irrigation design and project planning, not an IT-related procurement",
+    "keywords": [
+      "consulting",
+      "irrigation",
+      "design",
+      "hillside project"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "6a207be1c8728f1593881bdf330e5fbc"
+}

@@ -1,0 +1,24 @@
+{
+  "ocid": "ocds-ozzobm-000032/G/NCB/2025/2026/0901000000",
+  "analyzedAt": "2026-01-14T11:31:30.254Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 90,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "GPS devices are hardware for tracking vehicles, not primarily an IT equipment/service",
+    "keywords": [
+      "GPS",
+      "vehicles"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "575ca100157f94d6cb9c81871b7c58cb"
+}

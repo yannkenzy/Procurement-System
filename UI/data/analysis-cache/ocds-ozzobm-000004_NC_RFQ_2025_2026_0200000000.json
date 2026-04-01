@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000004/NC/RFQ/2025/2026/0200000000",
+  "analyzedAt": "2026-01-14T11:29:11.301Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 90,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for maintenance and repair of photocopying machines, which are office equipment, not primarily an IT service",
+    "keywords": [
+      "maintenance",
+      "repair",
+      "photocopying machines"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "fb53bcf0b03e208cbe1c7567e4855e22"
+}

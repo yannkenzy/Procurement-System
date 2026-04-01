@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000004/G/SS/2025/2026/0901000000",
+  "analyzedAt": "2026-01-14T11:19:14.612Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for agricultural vaccine supplies, which is a biological/medical procurement related to animal health, not an IT-related acquisition",
+    "keywords": [
+      "vaccines",
+      "agricultural",
+      "animal",
+      "foot and mouth disease"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "4ea1dd498bb6832bad7d9a3617844862"
+}

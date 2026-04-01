@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000002/W/NCB/2023/2024/4500003001",
+  "analyzedAt": "2026-01-14T11:30:47.568Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for building rehabilitation, which is a construction/works project, not an IT-related procurement",
+    "keywords": [
+      "rehabilitation",
+      "buildings",
+      "works"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "ecb113c45fc106140cd16395dc6582af"
+}

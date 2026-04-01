@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000004/NC/SS/2025/2026/1420000000",
+  "analyzedAt": "2026-01-14T11:16:34.371Z",
+  "classification": {
+    "isITRelated": true,
+    "confidence": 85,
+    "category": "IT Services & Consulting",
+    "subcategory": "Media Services",
+    "reasoning": "Tender involves digital media services including website, social media, and digital broadcast platforms which require IT infrastructure and digital communication technologies",
+    "keywords": [
+      "media",
+      "website",
+      "social media",
+      "digital services"
+    ]
+  },
+  "compliance": {
+    "overallScore": 50,
+    "status": "partial",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "IT tender detected. 0 framework(s) may apply. Full compliance check pending."
+  },
+  "tenderHash": "c73be5a2250133ba5d99c9babc52a385"
+}

@@ -1,0 +1,28 @@
+{
+  "ocid": "ocds-ozzobm-000003/C/NCB/2024/2025/1000000000",
+  "analyzedAt": "2026-01-14T11:17:39.561Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for a feasibility study and engineering design for industrial park infrastructure, which is a construction/engineering services project, not an IT-related procurement",
+    "keywords": [
+      "feasibility",
+      "study",
+      "infrastructure",
+      "construction",
+      "engineering",
+      "design"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "b0d97a9a74f180737101e6070584e965"
+}

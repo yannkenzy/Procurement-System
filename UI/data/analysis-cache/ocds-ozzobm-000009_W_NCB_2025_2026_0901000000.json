@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000009/W/NCB/2025/2026/0901000000",
+  "analyzedAt": "2026-01-14T11:12:44.526Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for irrigation infrastructure rehabilitation works, which is an agricultural/construction project, not an IT-related procurement",
+    "keywords": [
+      "rehabilitation",
+      "irrigation",
+      "infrastructure",
+      "works"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "0922cb6f5fc2251e9afb5943efda264c"
+}

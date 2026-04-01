@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000005/NC/NCB/2025/2026/1420000000",
+  "analyzedAt": "2026-01-14T11:25:12.961Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 70,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "The term 'Codification Services' suggests this is likely an asset management or inventory classification service, not a primary IT equipment or software procurement",
+    "keywords": [
+      "Codification",
+      "Assets",
+      "Equipment"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "3c864d493150e673bc655bed8d3d7875"
+}

@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000003/NC/NCB/2025/2026/1806000000",
+  "analyzedAt": "2026-01-14T11:30:14.660Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for cleaning and fumigation services, which are non-IT facility maintenance services",
+    "keywords": [
+      "cleaning",
+      "dry cleaning",
+      "fumigation"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "3c2c8d1ebc80614d709bcbf23c90b3e3"
+}

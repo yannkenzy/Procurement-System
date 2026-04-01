@@ -1,0 +1,24 @@
+{
+  "ocid": "ocds-ozzobm-000002/NC/NCB/2025/2026/6500003002",
+  "analyzedAt": "2026-01-14T11:31:11.052Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for cleaning services at a hospital, which is a non-IT service category",
+    "keywords": [
+      "cleaning",
+      "services"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "df4bfa9b85349fd8130042e509603325"
+}

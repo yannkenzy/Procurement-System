@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000002/G/NCB/2025/2026/1606000000",
+  "analyzedAt": "2026-01-14T11:16:10.271Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for supply of tyres, which is a physical goods procurement unrelated to information technology",
+    "keywords": [
+      "tyres",
+      "supply",
+      "framework contract"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "2191bfdda4887e09a36a8836069d7c90"
+}

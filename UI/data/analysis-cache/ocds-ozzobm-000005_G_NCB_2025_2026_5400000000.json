@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000005/G/NCB/2025/2026/5400000000",
+  "analyzedAt": "2026-01-14T11:17:23.193Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for agricultural supplies (small stock and animal feeds), which is clearly not an IT-related procurement",
+    "keywords": [
+      "small stock",
+      "feeds",
+      "agricultural"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "b2c612c580f87ed492dfac3622a7db4a"
+}

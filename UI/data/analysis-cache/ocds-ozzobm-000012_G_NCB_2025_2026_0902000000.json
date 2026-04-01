@@ -1,0 +1,28 @@
+{
+  "ocid": "ocds-ozzobm-000012/G/NCB/2025/2026/0902000000",
+  "analyzedAt": "2026-01-14T11:17:04.462Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender for agricultural pest monitoring and control devices, which are physical equipment for agricultural purposes, not IT equipment",
+    "keywords": [
+      "pest",
+      "monitoring",
+      "devices",
+      "equipment",
+      "pack house",
+      "warehouses"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "548e3515336ca20eaeb96ded210f517b"
+}

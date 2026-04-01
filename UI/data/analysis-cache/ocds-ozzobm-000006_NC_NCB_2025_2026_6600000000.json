@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000006/NC/NCB/2025/2026/6600000000",
+  "analyzedAt": "2026-01-14T11:23:47.975Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "This is a cleaning services tender for public places, which is a non-IT service category",
+    "keywords": [
+      "cleaning",
+      "services",
+      "public places"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "28f18046dc824a1eb909db1c1671628f"
+}

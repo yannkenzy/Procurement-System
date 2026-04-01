@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000006/NC/NCB/2024/2025/1421000000",
+  "analyzedAt": "2026-01-14T11:18:53.243Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for fuel/gasoline supply for vehicles, which is a general service/logistics procurement, not an IT-related procurement",
+    "keywords": [
+      "diesel",
+      "fuel",
+      "gasoline",
+      "vehicles"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "f0b520b9b2ec512f423af6abe75aefdc"
+}

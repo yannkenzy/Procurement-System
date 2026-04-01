@@ -1,0 +1,24 @@
+{
+  "ocid": "ocds-ozzobm-000001/C/NCB/2025/2026/0302000000",
+  "analyzedAt": "2026-01-14T11:32:51.192Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 80,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender description is extremely generic and lacks specific IT-related details. 'Advert and Announcement' suggests administrative/communication service, not IT equipment or services.",
+    "keywords": [
+      "announcement",
+      "services"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "1991c2eb23692366f5833cf3512217bf"
+}

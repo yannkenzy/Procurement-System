@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000004/W/SS/2025/2026/1804000000",
+  "analyzedAt": "2026-01-14T11:27:15.897Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Stadium beautification project is a construction/infrastructure work, not an IT-related tender",
+    "keywords": [
+      "stadium",
+      "beautifications",
+      "design",
+      "build"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "daa83a32fdd78d0091a1095c18fb17c2"
+}

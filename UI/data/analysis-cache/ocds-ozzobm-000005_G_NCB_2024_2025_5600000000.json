@@ -1,0 +1,27 @@
+{
+  "ocid": "ocds-ozzobm-000005/G/NCB/2024/2025/5600000000",
+  "analyzedAt": "2026-01-14T11:14:18.917Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for printed materials like banners, t-shirts, and curtains, which are not IT-related goods",
+    "keywords": [
+      "banners",
+      "t-shirt",
+      "print",
+      "signpost",
+      "depliat"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "cefc2e25e69433124ef6a0aaeba38854"
+}

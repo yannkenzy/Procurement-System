@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000014/G/NCB/2025/2026/7000000000",
+  "analyzedAt": "2026-01-14T11:32:22.911Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender appears to be for food/nutrition program (porridge) for early childhood development centers across different districts of Kigali City",
+    "keywords": [
+      "home based",
+      "ECD",
+      "porridge"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "e4332e8404a66509c2e4a343d4adb376"
+}

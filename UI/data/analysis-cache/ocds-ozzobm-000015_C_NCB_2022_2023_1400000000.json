@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000015/C/NCB/2022/2023/1400000000",
+  "analyzedAt": "2026-01-14T11:25:18.043Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for construction supervision services for school buildings, not related to IT equipment or services",
+    "keywords": [
+      "construction",
+      "supervision",
+      "school",
+      "buildings"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "716ef644b41daa6aa32bb9e1e5b85049"
+}

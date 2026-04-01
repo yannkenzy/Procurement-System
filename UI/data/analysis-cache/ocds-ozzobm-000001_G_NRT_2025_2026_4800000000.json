@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000001/G/NRT/2025/2026/4800000000",
+  "analyzedAt": "2026-01-14T11:19:52.615Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for veterinary sanitary mandate services, which is a healthcare/agricultural service and not related to information technology",
+    "keywords": [
+      "veterinary",
+      "sanitary",
+      "services"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "d3e16f35998e26f64941960ce9aff6f5"
+}

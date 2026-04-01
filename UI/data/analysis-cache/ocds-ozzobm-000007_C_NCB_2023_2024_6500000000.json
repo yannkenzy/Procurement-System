@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000007/C/NCB/2023/2024/6500000000",
+  "analyzedAt": "2026-01-14T11:30:35.127Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for agricultural tree seedling production and supervision, which is an agricultural/environmental service with no IT components",
+    "keywords": [
+      "tree seedlings",
+      "afforestation",
+      "reforestation",
+      "plantation"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "8cd7c294461a9bf1bab1374a1b4aa7e5"
+}

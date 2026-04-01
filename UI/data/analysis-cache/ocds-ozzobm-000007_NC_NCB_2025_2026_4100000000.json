@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000007/NC/NCB/2025/2026/4100000000",
+  "analyzedAt": "2026-01-14T11:22:35.499Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Hotel and motel services are service-based and not related to information technology equipment or services",
+    "keywords": [
+      "hotel",
+      "motel",
+      "services"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "88ef2cf5de1fd7de56e176441706cfef"
+}

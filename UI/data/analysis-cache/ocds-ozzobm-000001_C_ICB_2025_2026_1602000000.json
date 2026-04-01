@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000001/C/ICB/2025/2026/1602000000",
+  "analyzedAt": "2026-01-14T11:17:49.397Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 80,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Consultancy services for Proficiency Testing appears to be a professional/medical service, not an IT-specific procurement",
+    "keywords": [
+      "consultancy",
+      "services",
+      "proficiency testing"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "4ada07bd6c3f861c92f60e35da2bf521"
+}

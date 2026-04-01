@@ -1,0 +1,27 @@
+{
+  "ocid": "ocds-ozzobm-000037/G/NCB/2025/2026/0901000000",
+  "analyzedAt": "2026-01-14T11:13:06.787Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for agricultural equipment (poultry, pig, and rabbit specialized equipment), not IT-related",
+    "keywords": [
+      "agricultural",
+      "equipment",
+      "poultry",
+      "pig",
+      "rabbit"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "e7f7be8dabad9d1bbf5d203a76f60cd7"
+}

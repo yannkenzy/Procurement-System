@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000001/C/ICB/2023/2024/1420000000",
+  "analyzedAt": "2026-01-14T11:28:06.314Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 90,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for construction supervision of a coding academy campus, which is a construction/infrastructure project, not an IT procurement",
+    "keywords": [
+      "construction",
+      "supervision",
+      "campus"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "735058e5faff193ecc22c3c53f20290a"
+}

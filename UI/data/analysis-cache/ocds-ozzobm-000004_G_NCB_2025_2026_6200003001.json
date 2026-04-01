@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000004/G/NCB/2025/2026/6200003001",
+  "analyzedAt": "2026-01-14T11:26:16.144Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender for vehicle tires, which is not an IT-related procurement",
+    "keywords": [
+      "tires",
+      "vehicles",
+      "motorcycles"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "ce058850ba5d23b78578177767757780"
+}

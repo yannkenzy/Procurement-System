@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000004/G/NCB/2024/2025/5100003001",
+  "analyzedAt": "2026-01-14T11:12:29.996Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for restaurant and hotel services for a hospital, which is clearly not an IT-related procurement",
+    "keywords": [
+      "restaurant",
+      "services",
+      "hospital"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "dcd5b5c0ca7c6b0a4b21d7b37641a505"
+}

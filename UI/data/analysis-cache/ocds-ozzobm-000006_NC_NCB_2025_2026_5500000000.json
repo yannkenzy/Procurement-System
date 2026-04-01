@@ -1,0 +1,27 @@
+{
+  "ocid": "ocds-ozzobm-000006/NC/NCB/2025/2026/5500000000",
+  "analyzedAt": "2026-01-14T11:29:50.344Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for insurance of physical assets like motorcycles, motor vehicles, and buildings, which is not an IT-related service",
+    "keywords": [
+      "insurance",
+      "assets",
+      "motorcycles",
+      "vehicles",
+      "buildings"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "cb37605e2f802859e40120d39eacb811"
+}

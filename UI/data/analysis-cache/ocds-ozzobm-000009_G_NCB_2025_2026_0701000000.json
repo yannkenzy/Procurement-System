@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000009/G/NCB/2025/2026/0701000000",
+  "analyzedAt": "2026-01-14T11:12:55.734Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender describes supply of requirements for reinforcement in FPU Phase III, which appears to be a non-IT goods procurement related to physical equipment or supplies",
+    "keywords": [
+      "supply",
+      "requirements",
+      "reinforcement"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "b1f2d15980fb166b16aa8a9e851989d3"
+}

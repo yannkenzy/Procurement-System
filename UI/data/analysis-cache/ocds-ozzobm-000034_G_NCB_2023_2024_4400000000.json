@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000034/G/NCB/2023/2024/4400000000",
+  "analyzedAt": "2026-01-14T11:28:21.941Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 90,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "The tender refers to ECD (Early Childhood Development) equipment, which likely means physical educational materials or classroom supplies, not IT equipment",
+    "keywords": [
+      "equipments",
+      "ECD",
+      "model"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "62c9109f7f3ecbd34571fffe49180bb8"
+}

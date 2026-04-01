@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000023/NC/NCB/2025/2026/7000000000",
+  "analyzedAt": "2026-01-14T11:11:25.521Z",
+  "classification": {
+    "isITRelated": true,
+    "confidence": 85,
+    "category": "IT Services & Consulting",
+    "subcategory": "Broadcasting Services",
+    "reasoning": "Online, radio, and TV broadcasting services involve digital infrastructure, media technology, and communication platforms that require significant IT components",
+    "keywords": [
+      "online",
+      "broadcasting",
+      "services",
+      "digital"
+    ]
+  },
+  "compliance": {
+    "overallScore": 50,
+    "status": "partial",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "IT tender detected. 0 framework(s) may apply. Full compliance check pending."
+  },
+  "tenderHash": "7a1043adb02fc3edb43a815de23ac216"
+}

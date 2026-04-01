@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000001/W/SS/2025/2026/6300000000",
+  "analyzedAt": "2026-01-14T11:14:53.633Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "This is a road construction tender for an asphalt road, which is clearly a civil works project unrelated to information technology",
+    "keywords": [
+      "construction",
+      "road",
+      "asphalt"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "2cac7a86ddf5d5e42c6778787bc413a0"
+}

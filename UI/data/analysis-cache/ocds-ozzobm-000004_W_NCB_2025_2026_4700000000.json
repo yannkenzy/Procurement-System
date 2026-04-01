@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000004/W/NCB/2025/2026/4700000000",
+  "analyzedAt": "2026-01-14T11:14:40.418Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for physical building and infrastructure maintenance works, not related to IT equipment or services",
+    "keywords": [
+      "maintenance",
+      "rehabilitation",
+      "buildings",
+      "infrastructure"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "ad14a6db783f3ee5d4b766cbca0a823c"
+}

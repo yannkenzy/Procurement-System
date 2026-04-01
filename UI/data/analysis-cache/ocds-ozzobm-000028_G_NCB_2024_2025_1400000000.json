@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000028/G/NCB/2024/2025/1400000000",
+  "analyzedAt": "2026-01-14T11:30:26.906Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for educational materials for students with disabilities, which appears to be physical learning materials, not IT equipment or services",
+    "keywords": [
+      "educational materials",
+      "students",
+      "disabilities"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "ef2812f470bfa8c45213bc4d31009b4f"
+}

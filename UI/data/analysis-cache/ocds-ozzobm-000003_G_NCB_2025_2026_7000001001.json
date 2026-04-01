@@ -1,0 +1,24 @@
+{
+  "ocid": "ocds-ozzobm-000003/G/NCB/2025/2026/7000001001",
+  "analyzedAt": "2026-01-14T11:31:40.572Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 90,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for non-medical supplies, which appears to be general procurement and not specifically IT-related equipment or services",
+    "keywords": [
+      "supplies",
+      "non medical"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "a09850495e00bd05f178984055a1fb60"
+}

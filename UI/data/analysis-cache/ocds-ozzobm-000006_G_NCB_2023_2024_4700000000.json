@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000006/G/NCB/2023/2024/4700000000",
+  "analyzedAt": "2026-01-14T11:26:02.896Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for construction materials, which is not an IT-related procurement",
+    "keywords": [
+      "construction",
+      "materials",
+      "supply"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "9abb75ff921ff2f816c501536cd1e8aa"
+}

@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000003/G/NCB/2025/2026/5800003001",
+  "analyzedAt": "2026-01-14T11:22:45.885Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for hospital vehicle and motorcycle tires, which are automotive/vehicle supplies, not IT equipment",
+    "keywords": [
+      "vehicles",
+      "tyres",
+      "hospital"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "6c300353f5c93404966037632d1597ce"
+}

@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000003/W/SS/2023/2024/2500001000",
+  "analyzedAt": "2026-01-14T11:22:09.348Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for physical construction works of ravine rehabilitation around refugee camps, which is clearly a civil engineering/infrastructure project",
+    "keywords": [
+      "execution",
+      "works",
+      "ravines",
+      "rehabilitation"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "25b64004eccb3aca9220b17266a5f0e9"
+}

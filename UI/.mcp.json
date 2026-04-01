@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "memory": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["./memory-mcp/dist/index.js"],
+      "env": {
+        "MEMORY_DB_PATH": "./memory-mcp/data/memory.db",
+        "LOG_LEVEL": "info"
+      }
+    }
+  }
+}

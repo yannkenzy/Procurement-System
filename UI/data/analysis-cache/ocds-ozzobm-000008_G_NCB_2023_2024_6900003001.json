@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000008/G/NCB/2023/2024/6900003001",
+  "analyzedAt": "2026-01-14T11:24:53.771Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for construction materials for hospital infrastructure maintenance, which is a physical/construction procurement, not an IT-related purchase",
+    "keywords": [
+      "construction",
+      "materials",
+      "hospital",
+      "infrastructure"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "d3d48db5be6ee8fbce80885f9c40b60e"
+}

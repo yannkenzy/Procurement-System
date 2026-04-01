@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000009/G/NCB/2025/2026/5100000000",
+  "analyzedAt": "2026-01-14T11:34:04.905Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 90,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "The tender describes 'asset transfer (ToolKits)' which appears to be general equipment/supplies, not specifically IT-related. No clear indicators of technology or computer equipment in the description.",
+    "keywords": [
+      "asset transfer",
+      "ToolKits",
+      "goods"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "7f1e32f366ed0713e73d1e4acc794af9"
+}

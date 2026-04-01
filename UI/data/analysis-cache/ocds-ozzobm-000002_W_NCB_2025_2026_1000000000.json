@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000002/W/NCB/2025/2026/1000000000",
+  "analyzedAt": "2026-01-14T11:27:41.337Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for construction of physical infrastructure in an industrial park, which is a construction/works project unrelated to IT",
+    "keywords": [
+      "construction",
+      "infrastructure",
+      "industrial park"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "123419af084c57a45b7efd0d3588a2a5"
+}

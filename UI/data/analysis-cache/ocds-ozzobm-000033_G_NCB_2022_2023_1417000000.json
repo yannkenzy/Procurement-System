@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000033/G/NCB/2022/2023/1417000000",
+  "analyzedAt": "2026-01-14T11:21:12.904Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for laboratory reagents and consumables, which are scientific/medical supplies, not information technology equipment or services",
+    "keywords": [
+      "laboratory",
+      "reagents",
+      "consumables",
+      "accessories"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "2baebbe36c0eeabee4b9df29a48329fa"
+}

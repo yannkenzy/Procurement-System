@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000002/NC/NCB/2024/2025/2301000000",
+  "analyzedAt": "2026-01-14T11:11:44.597Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 80,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "TV and radio production services are media/broadcasting related, not primarily an IT service or equipment procurement",
+    "keywords": [
+      "TV",
+      "radio",
+      "production"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "0ccb7fd927c50038a6ab13021f3f7e5f"
+}

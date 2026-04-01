@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000002/NC/NCB/2023/2024/8400000000",
+  "analyzedAt": "2026-01-14T11:27:10.434Z",
+  "classification": {
+    "isITRelated": true,
+    "confidence": 85,
+    "category": "IT Services & Consulting",
+    "subcategory": "SMS Services",
+    "reasoning": "SMS system for user notifications indicates technology/communication service",
+    "keywords": [
+      "system",
+      "users",
+      "notification",
+      "SMS"
+    ]
+  },
+  "compliance": {
+    "overallScore": 50,
+    "status": "partial",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "IT tender detected. 0 framework(s) may apply. Full compliance check pending."
+  },
+  "tenderHash": "46c7dcd910cf215d8acd0963c661cd79"
+}

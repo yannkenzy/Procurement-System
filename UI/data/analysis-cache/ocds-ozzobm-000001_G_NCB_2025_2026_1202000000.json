@@ -1,0 +1,24 @@
+{
+  "ocid": "ocds-ozzobm-000001/G/NCB/2025/2026/1202000000",
+  "analyzedAt": "2026-01-14T11:17:25.699Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for sports equipment for NISR sport teams, which has no connection to information technology",
+    "keywords": [
+      "sports",
+      "equipment"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "ef8c9edaa7b17d90520cd3d417906ee4"
+}

@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000002/NC/NCB/2023/2024/4500000000",
+  "analyzedAt": "2026-01-14T11:28:40.630Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for hiring a private lawyer, which is a legal services procurement and not related to information technology",
+    "keywords": [
+      "lawyer",
+      "legal",
+      "services"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "d4dc62eda859ccc7b6fe72a0ca807a9b"
+}

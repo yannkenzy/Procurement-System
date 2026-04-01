@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000005/G/NCB/2025/2026/1412001000",
+  "analyzedAt": "2026-01-14T11:24:19.395Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 90,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for fire extinguishers, which are safety equipment, not IT-related",
+    "keywords": [
+      "fire extinguisher",
+      "repair",
+      "supply"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "f8f1b1b4f7b649c6015ef646df1ab06b"
+}

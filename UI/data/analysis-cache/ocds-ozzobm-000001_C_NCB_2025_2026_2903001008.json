@@ -1,0 +1,27 @@
+{
+  "ocid": "ocds-ozzobm-000001/C/NCB/2025/2026/2903001008",
+  "analyzedAt": "2026-01-14T11:12:22.427Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for a consultancy service related to updating a national park management plan, which is an environmental/conservation services project, not an IT-related procurement",
+    "keywords": [
+      "consultancy",
+      "management plan",
+      "national park",
+      "forest",
+      "landscape restoration"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "261e58c61252ed926bb0765b05e497e5"
+}

@@ -1,0 +1,27 @@
+{
+  "ocid": "ocds-ozzobm-000003/C/NCB/2025/2026/0902000000",
+  "analyzedAt": "2026-01-14T11:31:25.094Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender for accreditation services for export quality infrastructure, which appears to be a non-IT service related to agricultural export quality standards",
+    "keywords": [
+      "accreditation",
+      "services",
+      "export",
+      "quality",
+      "infrastructure"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "017560108e7534a8882eaa7f08add278"
+}

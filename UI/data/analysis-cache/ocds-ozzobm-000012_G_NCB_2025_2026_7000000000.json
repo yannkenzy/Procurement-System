@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000012/G/NCB/2025/2026/7000000000",
+  "analyzedAt": "2026-01-14T11:32:29.945Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for physical construction material (sand) for school retaining walls, which is a construction/infrastructure project",
+    "keywords": [
+      "sand",
+      "construction",
+      "retaining walls",
+      "schools"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "d92199bcd2cdfb968f9c07ee67b0b877"
+}

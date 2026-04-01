@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000001/C/NCB/2025/2026/1200000000",
+  "analyzedAt": "2026-01-14T11:12:47.505Z",
+  "classification": {
+    "isITRelated": true,
+    "confidence": 80,
+    "category": "IT Services & Consulting",
+    "subcategory": "Process Documentation",
+    "reasoning": "Tender is for an IT consulting service to develop Standard Operating Procedures (SOPs), which involves process documentation and likely involves systematic technology-driven process design",
+    "keywords": [
+      "consultant",
+      "develop",
+      "standard operating procedures",
+      "processes"
+    ]
+  },
+  "compliance": {
+    "overallScore": 50,
+    "status": "partial",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "IT tender detected. 0 framework(s) may apply. Full compliance check pending."
+  },
+  "tenderHash": "9e982c7597b3732dfb92cb8078ee7da7"
+}

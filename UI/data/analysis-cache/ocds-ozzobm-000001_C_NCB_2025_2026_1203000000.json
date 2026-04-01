@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000001/C/NCB/2025/2026/1203000000",
+  "analyzedAt": "2026-01-14T11:19:09.010Z",
+  "classification": {
+    "isITRelated": true,
+    "confidence": 85,
+    "category": "IT Services & Consulting",
+    "subcategory": "Training & Professional Certification",
+    "reasoning": "Consultancy service for professional business analyst certification is an IT-related professional service focused on technology skills development",
+    "keywords": [
+      "training",
+      "certification",
+      "business analyst",
+      "professional services"
+    ]
+  },
+  "compliance": {
+    "overallScore": 50,
+    "status": "partial",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "IT tender detected. 0 framework(s) may apply. Full compliance check pending."
+  },
+  "tenderHash": "94714ba4373852e5d70f8b7f0c87ffcd"
+}

@@ -1,0 +1,24 @@
+{
+  "ocid": "ocds-ozzobm-000035/G/NCB/2023/2024/1203000000",
+  "analyzedAt": "2026-01-14T11:17:51.888Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for sport materials, which is unrelated to information technology equipment or services",
+    "keywords": [
+      "sport",
+      "material"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "f6b3b50921460ebda1e50815e94bb01a"
+}

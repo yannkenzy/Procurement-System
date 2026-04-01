@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000002/C/NCB/2025/2026/1200000000",
+  "analyzedAt": "2026-01-14T11:29:32.581Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for hiring a gym coach, which is a personal services contract and not related to information technology equipment, software, or services",
+    "keywords": [
+      "gym",
+      "coach",
+      "staff",
+      "services"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "8fcedec6cbf88c7fe00b5a0eeae11754"
+}

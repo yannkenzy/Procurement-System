@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000002/NC/NCB/2023/2024/1806000000",
+  "analyzedAt": "2026-01-14T11:18:17.841Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for insurance services for linesmen, which is a non-IT service related to energy personnel protection",
+    "keywords": [
+      "insurance",
+      "linesmen",
+      "energy"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "3bd71bf580cd142e554a329639125b26"
+}

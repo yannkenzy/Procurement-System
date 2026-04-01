@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000006/G/NCB/2025/2026/6500003002",
+  "analyzedAt": "2026-01-14T11:31:06.145Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 90,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Water tank supply and installation is a physical infrastructure project, not an IT-related procurement",
+    "keywords": [
+      "water tank",
+      "supply",
+      "installation",
+      "infrastructure"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "482210c2abb560dd646c7ee99e72f2f7"
+}

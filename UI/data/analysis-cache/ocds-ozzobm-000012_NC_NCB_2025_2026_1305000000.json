@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000012/NC/NCB/2025/2026/1305000000",
+  "analyzedAt": "2026-01-14T11:22:28.107Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for maintenance and repair of electric minibus vehicles, which is a transportation/vehicle service, not an IT service or equipment",
+    "keywords": [
+      "maintenance",
+      "repair",
+      "vehicles",
+      "minibus"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "2cb51eb498071e063bcd54109b7aa579"
+}

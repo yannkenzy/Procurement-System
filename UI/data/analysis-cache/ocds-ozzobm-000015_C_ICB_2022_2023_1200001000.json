@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000015/C/ICB/2022/2023/1200001000",
+  "analyzedAt": "2026-01-14T11:19:17.182Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 90,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for professional training services (CFA certification) not related to IT equipment or technology services",
+    "keywords": [
+      "training",
+      "financial analyst",
+      "certification"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "3a854bc5593b33ecc4cbd7d021d41504"
+}

@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000003/NC/RFQ/2025/2026/1402000000",
+  "analyzedAt": "2026-01-14T11:25:36.607Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 90,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender for maintenance and repair of assets appears to be general maintenance, not specifically IT-focused",
+    "keywords": [
+      "maintenance",
+      "repair",
+      "assets"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "85ae9c55deed832d0f999c7899cecf41"
+}

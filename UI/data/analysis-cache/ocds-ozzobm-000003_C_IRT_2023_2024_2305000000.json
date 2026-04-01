@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000003/C/IRT/2023/2024/2305000000",
+  "analyzedAt": "2026-01-14T11:20:13.752Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "This is a construction supervision consultancy service for infrastructure in secondary cities, which is clearly not an IT-related tender",
+    "keywords": [
+      "construction",
+      "supervision",
+      "infrastructure"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "8376400472067e4cf44cd0a011aa92cb"
+}

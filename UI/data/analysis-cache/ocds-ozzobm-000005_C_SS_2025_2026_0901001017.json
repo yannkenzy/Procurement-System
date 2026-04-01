@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000005/C/SS/2025/2026/0901001017",
+  "analyzedAt": "2026-01-14T11:27:52.349Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 90,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender appears to be for civil works/infrastructure supervision related to dairy project infrastructure (MCCs likely means Milk Collection Centers), not an IT procurement",
+    "keywords": [
+      "supervision",
+      "rehabilitation",
+      "dairy",
+      "infrastructure"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "00aa595cb19bff111612c64819f22819"
+}

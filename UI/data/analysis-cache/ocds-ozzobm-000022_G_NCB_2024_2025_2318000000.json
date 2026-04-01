@@ -1,0 +1,24 @@
+{
+  "ocid": "ocds-ozzobm-000022/G/NCB/2024/2025/2318000000",
+  "analyzedAt": "2026-01-14T11:13:31.039Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender for training materials, not related to IT equipment or services",
+    "keywords": [
+      "training materials",
+      "supply and delivery"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "c5154470d50f1256470a4049a3414604"
+}

@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000002/G/NCB/2024/2025/0800000000",
+  "analyzedAt": "2026-01-14T11:31:51.637Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Diplomatic bags, seals, and stickers are physical supplies related to administrative document transportation, not IT equipment or services",
+    "keywords": [
+      "bags",
+      "seals",
+      "stickers",
+      "diplomatic"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "a07d71c5d3915a05d1617906b74c683b"
+}

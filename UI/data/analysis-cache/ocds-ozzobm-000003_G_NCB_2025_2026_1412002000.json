@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000003/G/NCB/2025/2026/1412002000",
+  "analyzedAt": "2026-01-14T11:32:17.271Z",
+  "classification": {
+    "isITRelated": true,
+    "confidence": 90,
+    "category": "IT Services & Consulting",
+    "subcategory": "Training Consumables",
+    "reasoning": "Tender explicitly mentions IT training consumables, which suggests IT-related supplies for technology training",
+    "keywords": [
+      "IT",
+      "training",
+      "consumables"
+    ]
+  },
+  "compliance": {
+    "overallScore": 50,
+    "status": "partial",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "IT tender detected. 0 framework(s) may apply. Full compliance check pending."
+  },
+  "tenderHash": "3eb4f7911da1f518323c57b3a8b0d21f"
+}

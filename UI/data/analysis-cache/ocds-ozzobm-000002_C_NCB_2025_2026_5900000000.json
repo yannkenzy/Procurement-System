@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000002/C/NCB/2025/2026/5900000000",
+  "analyzedAt": "2026-01-14T11:13:28.833Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for health center rehabilitation supervision - a construction/infrastructure services project, not an IT-related procurement",
+    "keywords": [
+      "supervision",
+      "rehabilitation",
+      "health center",
+      "works"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "c7a0f0f22fc6615f4632988e1d2b61d0"
+}

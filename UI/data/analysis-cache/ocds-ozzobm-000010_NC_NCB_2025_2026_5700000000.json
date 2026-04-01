@@ -1,0 +1,24 @@
+{
+  "ocid": "ocds-ozzobm-000010/NC/NCB/2025/2026/5700000000",
+  "analyzedAt": "2026-01-14T11:23:42.855Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 90,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Sound system maintenance appears to be audio/equipment service, not primarily IT-related",
+    "keywords": [
+      "sound system",
+      "maintenance"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "25e12348a38848a1e434a3b46baf4223"
+}

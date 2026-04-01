@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000003/NC/SS/2024/2025/1203000000",
+  "analyzedAt": "2026-01-14T11:18:23.403Z",
+  "classification": {
+    "isITRelated": true,
+    "confidence": 90,
+    "category": "IT Services & Consulting",
+    "subcategory": "Database Services",
+    "reasoning": "Subscribing to a professional database service with risk profiling and analysis capabilities, which requires digital/technology infrastructure",
+    "keywords": [
+      "database",
+      "benchmark",
+      "analysis",
+      "risk profiling"
+    ]
+  },
+  "compliance": {
+    "overallScore": 50,
+    "status": "partial",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "IT tender detected. 0 framework(s) may apply. Full compliance check pending."
+  },
+  "tenderHash": "98ccc84e557219b7cd336ae58fad540e"
+}

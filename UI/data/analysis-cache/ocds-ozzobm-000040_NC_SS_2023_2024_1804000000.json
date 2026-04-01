@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000040/NC/SS/2023/2024/1804000000",
+  "analyzedAt": "2026-01-14T11:14:03.345Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for rental of office space, which is a physical real estate service, not an IT-related procurement",
+    "keywords": [
+      "rental",
+      "office space",
+      "accommodation"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "e95f59199307fda0734a3818bce611a8"
+}

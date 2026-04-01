@@ -1,0 +1,30 @@
+{
+  "ocid": "ocds-ozzobm-000003/G/ICB/2025/2026/1903000000",
+  "analyzedAt": "2026-01-14T11:29:53.296Z",
+  "classification": {
+    "isITRelated": true,
+    "confidence": 90,
+    "category": "UPS & Power Systems",
+    "subcategory": "Power Infrastructure",
+    "reasoning": "Uninterruptible Power Supplies (UPS) are critical infrastructure for IT equipment, providing power protection for servers, data centers, and network systems",
+    "keywords": [
+      "UPS",
+      "Uninterruptible Power Supply",
+      "Power Systems",
+      "1KVA",
+      "6KVA",
+      "60KVA"
+    ]
+  },
+  "compliance": {
+    "overallScore": 50,
+    "status": "partial",
+    "applicableFrameworks": [
+      "fw-003"
+    ],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "IT tender detected. 1 framework(s) may apply. Full compliance check pending."
+  },
+  "tenderHash": "9f3e78dc829ee7f296522ceafedcb0a1"
+}

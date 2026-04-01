@@ -1,0 +1,27 @@
+{
+  "ocid": "ocds-ozzobm-000002/NC/NCB/2024/2025/1605000000",
+  "analyzedAt": "2026-01-14T11:12:35.576Z",
+  "classification": {
+    "isITRelated": true,
+    "confidence": 90,
+    "category": "IT Services & Consulting",
+    "subcategory": "Healthcare IT Systems",
+    "reasoning": "Laboratory Information System (LIS) maintenance is a specialized IT service involving software and technical support for healthcare technology infrastructure",
+    "keywords": [
+      "Laboratory",
+      "Information",
+      "System",
+      "Maintenance",
+      "Software"
+    ]
+  },
+  "compliance": {
+    "overallScore": 50,
+    "status": "partial",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "IT tender detected. 0 framework(s) may apply. Full compliance check pending."
+  },
+  "tenderHash": "05aa5c10e3997f99e02b1b72b5b67ae1"
+}

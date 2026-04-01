@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000001/NC/NCB/2025/2026/2601000000",
+  "analyzedAt": "2026-01-14T11:23:45.605Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 85,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Audio visual production services are typically related to media production, event services, and content creation, not core IT infrastructure or technology",
+    "keywords": [
+      "audio",
+      "visual",
+      "production",
+      "services"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "1c037e123c5f4e76d02e26ed39c3baa5"
+}

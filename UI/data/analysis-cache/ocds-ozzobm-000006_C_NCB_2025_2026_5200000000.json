@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000006/C/NCB/2025/2026/5200000000",
+  "analyzedAt": "2026-01-14T11:15:52.117Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for veterinary services involving artificial insemination and vaccination, which is an agricultural/health service, not an IT service or equipment",
+    "keywords": [
+      "veterinary",
+      "sanitary",
+      "vaccination",
+      "services"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "127330a64cbae813d8bd2a8c86c5f77e"
+}

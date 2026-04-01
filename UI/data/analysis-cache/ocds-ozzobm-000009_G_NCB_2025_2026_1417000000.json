@@ -1,0 +1,28 @@
+{
+  "ocid": "ocds-ozzobm-000009/G/NCB/2025/2026/1417000000",
+  "analyzedAt": "2026-01-14T11:19:28.441Z",
+  "classification": {
+    "isITRelated": true,
+    "confidence": 90,
+    "category": "Software & Licenses",
+    "subcategory": "Educational Software",
+    "reasoning": "Tender specifically mentions software and tools for establishing an English language lab, which is a clear IT-related technology procurement",
+    "keywords": [
+      "software",
+      "tools",
+      "installation",
+      "lab"
+    ]
+  },
+  "compliance": {
+    "overallScore": 50,
+    "status": "partial",
+    "applicableFrameworks": [
+      "fw-009"
+    ],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "IT tender detected. 1 framework(s) may apply. Full compliance check pending."
+  },
+  "tenderHash": "792c25a5c681f0774ab5df7e2a0c6121"
+}

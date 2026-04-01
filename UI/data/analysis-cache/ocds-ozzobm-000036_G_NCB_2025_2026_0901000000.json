@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000036/G/NCB/2025/2026/0901000000",
+  "analyzedAt": "2026-01-14T11:13:09.547Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "This is an agricultural equipment tender for rabbit cages, which is clearly a physical goods procurement for animal husbandry, not an IT-related purchase",
+    "keywords": [
+      "rabbit",
+      "cages",
+      "agricultural",
+      "goods"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "3b2941e8aa37022e36242df0a5b1a97a"
+}

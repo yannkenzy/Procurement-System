@@ -1,0 +1,24 @@
+{
+  "ocid": "ocds-ozzobm-000007/NC/NCB/2024/2025/1200000000",
+  "analyzedAt": "2026-01-14T11:28:34.610Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Cleaning services for buildings are not an IT-related procurement",
+    "keywords": [
+      "cleaning",
+      "services"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "a6491fa28ce6cfe89b19eaa67bf80609"
+}

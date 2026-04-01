@@ -1,0 +1,24 @@
+{
+  "ocid": "ocds-ozzobm-000004/G/NCB/2023/2024/1605000000",
+  "analyzedAt": "2026-01-14T11:21:20.334Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for hygienic materials (medical supplies), not IT equipment or services",
+    "keywords": [
+      "hygienic",
+      "materials"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "60e0cebc345a4c5794d40341d9a45baa"
+}

@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000005/G/NCB/2025/2026/6100000000",
+  "analyzedAt": "2026-01-14T11:28:16.603Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for personal protective equipment for schools, which is not an IT-related procurement",
+    "keywords": [
+      "personal protective equipment",
+      "school",
+      "SGT Project"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "9a49174013722b7b2e699a8d264e6998"
+}

@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000003/G/NCB/2024/2025/2300000000",
+  "analyzedAt": "2026-01-14T11:26:08.232Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for iron sheets, which is a construction/manufacturing material, not an IT product or service",
+    "keywords": [
+      "iron sheets",
+      "manufacturing",
+      "goods"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "4ca363920d566cf210ef5b8c409dbb25"
+}

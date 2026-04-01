@@ -1,0 +1,24 @@
+{
+  "ocid": "ocds-ozzobm-000004/W/NCB/2025/2026/4200000000",
+  "analyzedAt": "2026-01-14T11:33:14.303Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "This is a public lighting maintenance tender, which relates to infrastructure and electrical works, not IT services or equipment",
+    "keywords": [
+      "maintenance",
+      "public lighting"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "7b47b447bfcac1f4a7e88caad1b0dbf1"
+}

@@ -1,0 +1,24 @@
+{
+  "ocid": "ocds-ozzobm-000003/NC/SS/2024/2025/2300000000",
+  "analyzedAt": "2026-01-14T11:27:36.431Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender for VIP security services, which appears to be physical security personnel services rather than IT equipment or cybersecurity services",
+    "keywords": [
+      "security",
+      "VIP"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "2d174f2ef898db30e3f7512a67af396b"
+}

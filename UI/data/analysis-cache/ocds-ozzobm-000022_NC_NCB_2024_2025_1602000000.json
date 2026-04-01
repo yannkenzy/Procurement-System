@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000022/NC/NCB/2024/2025/1602000000",
+  "analyzedAt": "2026-01-14T11:16:55.895Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for maintenance of cold chain equipment, which appears to be medical/refrigeration equipment, not IT infrastructure or technology",
+    "keywords": [
+      "maintenance",
+      "cold chain",
+      "equipment"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "c99571f2ee25e3ad7825f42627392f45"
+}

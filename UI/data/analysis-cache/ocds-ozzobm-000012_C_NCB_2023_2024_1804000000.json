@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000012/C/NCB/2023/2024/1804000000",
+  "analyzedAt": "2026-01-14T11:13:55.806Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for construction/rehabilitation supervision of a research center, which is a physical infrastructure project, not an IT service or equipment procurement",
+    "keywords": [
+      "rehabilitation",
+      "research center",
+      "supervision",
+      "construction"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "7464c8d46923a225d45317cf6251d2ff"
+}

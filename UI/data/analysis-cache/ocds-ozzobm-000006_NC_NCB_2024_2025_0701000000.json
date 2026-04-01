@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000006/NC/NCB/2024/2025/0701000000",
+  "analyzedAt": "2026-01-14T11:22:56.562Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 90,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender for media awareness services is not an IT procurement. It appears to be a communication or media services contract, not related to IT infrastructure, equipment, or technology services.",
+    "keywords": [
+      "awareness",
+      "media",
+      "services"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "abd5bf61ccfaa36ee19102c7f7154f85"
+}

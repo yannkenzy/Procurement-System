@@ -1,0 +1,27 @@
+{
+  "ocid": "ocds-ozzobm-000003/C/NCB/2025/2026/1800000000",
+  "analyzedAt": "2026-01-14T11:23:56.351Z",
+  "classification": {
+    "isITRelated": true,
+    "confidence": 90,
+    "category": "IT Services & Consulting",
+    "subcategory": "Software Development",
+    "reasoning": "Development of a Virtual Property and Building Addressing System indicates a software/technology project that requires IT consulting and software development expertise",
+    "keywords": [
+      "Virtual",
+      "Addressing",
+      "System",
+      "Consultant",
+      "Development"
+    ]
+  },
+  "compliance": {
+    "overallScore": 50,
+    "status": "partial",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "IT tender detected. 0 framework(s) may apply. Full compliance check pending."
+  },
+  "tenderHash": "7a19cdcca5f200715dde7821a30d6ada"
+}

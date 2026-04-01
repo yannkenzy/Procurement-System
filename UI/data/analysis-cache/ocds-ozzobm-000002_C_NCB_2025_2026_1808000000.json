@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000002/C/NCB/2025/2026/1808000000",
+  "analyzedAt": "2026-01-14T11:20:27.414Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for construction of physical latrines in schools and health facilities, which is infrastructure/construction service, not an IT-related procurement",
+    "keywords": [
+      "construction",
+      "latrines",
+      "schools",
+      "health facilities"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "19b235aa6adf23cebf339844f5755735"
+}

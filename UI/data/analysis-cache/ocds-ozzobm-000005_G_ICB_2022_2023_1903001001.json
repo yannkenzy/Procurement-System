@@ -1,0 +1,32 @@
+{
+  "ocid": "ocds-ozzobm-000005/G/ICB/2022/2023/1903001001",
+  "analyzedAt": "2026-01-14T11:13:45.490Z",
+  "classification": {
+    "isITRelated": true,
+    "confidence": 95,
+    "category": "Software & Licenses",
+    "subcategory": "Healthcare Information Systems",
+    "reasoning": "Electronic medical record and hospital management information system upgrade directly involves IT software and technology infrastructure for healthcare",
+    "keywords": [
+      "electronic",
+      "medical",
+      "record",
+      "hospital",
+      "management",
+      "information",
+      "system",
+      "upgrade"
+    ]
+  },
+  "compliance": {
+    "overallScore": 50,
+    "status": "partial",
+    "applicableFrameworks": [
+      "fw-009"
+    ],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "IT tender detected. 1 framework(s) may apply. Full compliance check pending."
+  },
+  "tenderHash": "130cb9eb8441c139658e2b8f4c96b98c"
+}

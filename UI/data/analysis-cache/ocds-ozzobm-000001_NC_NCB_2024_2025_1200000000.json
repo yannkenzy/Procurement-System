@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000001/NC/NCB/2024/2025/1200000000",
+  "analyzedAt": "2026-01-14T11:13:18.210Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender for venue and accommodation services, which are not related to IT infrastructure or technology",
+    "keywords": [
+      "venue",
+      "meetings",
+      "conferences",
+      "accommodation"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "3ddf6dfd4fcb1b54a895bc724d3dada8"
+}

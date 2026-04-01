@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000006/C/NCB/2024/2025/1605000000",
+  "analyzedAt": "2026-01-14T11:21:23.310Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for construction supervision of Early Childhood Development (ECD) centers, which is a construction/infrastructure services project, not an IT-related procurement",
+    "keywords": [
+      "construction",
+      "supervision",
+      "works",
+      "centres"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "b4c528d6de53df5f14687c7de321b406"
+}

@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000001/G/NCB/2025/2026/1806000000",
+  "analyzedAt": "2026-01-14T11:16:39.979Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for solar water heating systems, which are energy infrastructure equipment, not IT equipment or services",
+    "keywords": [
+      "solar",
+      "heating",
+      "systems",
+      "installation"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "5f65ebb47b82d291907b98e4d29ed075"
+}

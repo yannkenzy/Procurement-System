@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000004/G/NCB/2025/2026/5000003003",
+  "analyzedAt": "2026-01-14T11:16:31.399Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for laundry and infection prevention control (IPC) materials for a hospital, which are medical/cleaning supplies, not IT equipment or services",
+    "keywords": [
+      "laundry",
+      "materials",
+      "hospital",
+      "supplies"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "530bfe4a97b5ac62c49ec89ecf35c13c"
+}

@@ -1,0 +1,26 @@
+{
+  "ocid": "ocds-ozzobm-000006/NC/NCB/2025/2026/5100003001",
+  "analyzedAt": "2026-01-14T11:11:41.975Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 80,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender involves decoration, location services, and cameras, but not primarily focused on IT infrastructure or services. Cameras are mentioned, but this appears to be event/facility setup rather than an IT systems procurement.",
+    "keywords": [
+      "cameras",
+      "tents",
+      "chairs",
+      "decoration"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "3dc0b1d85915fd8f65e4bb5f5d4c6fc1"
+}

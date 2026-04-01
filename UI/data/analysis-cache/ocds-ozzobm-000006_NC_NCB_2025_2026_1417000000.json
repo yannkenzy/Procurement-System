@@ -1,0 +1,24 @@
+{
+  "ocid": "ocds-ozzobm-000006/NC/NCB/2025/2026/1417000000",
+  "analyzedAt": "2026-01-14T11:30:19.379Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Insurance tender for long-term assets, not an IT equipment or service procurement",
+    "keywords": [
+      "insurance",
+      "assets"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "7340ee67d583f3cb25ff2c2578f9a920"
+}

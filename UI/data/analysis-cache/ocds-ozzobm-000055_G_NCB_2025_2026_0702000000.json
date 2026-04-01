@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000055/G/NCB/2025/2026/0702000000",
+  "analyzedAt": "2026-01-14T11:24:46.132Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 95,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for laboratory equipment for correctional facilities health centers, which appears to be medical/healthcare equipment, not IT equipment",
+    "keywords": [
+      "laboratory",
+      "equipment",
+      "health centers"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "c2eb46e1267f9dfc64e55481e2eeebf6"
+}

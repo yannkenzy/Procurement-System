@@ -1,0 +1,25 @@
+{
+  "ocid": "ocds-ozzobm-000006/G/NCB/2025/2026/1602000000",
+  "analyzedAt": "2026-01-14T11:11:28.006Z",
+  "classification": {
+    "isITRelated": false,
+    "confidence": 100,
+    "category": null,
+    "subcategory": null,
+    "reasoning": "Tender is for cleaning and hygiene materials, which is not an IT-related procurement",
+    "keywords": [
+      "cleaning",
+      "hygiene",
+      "materials"
+    ]
+  },
+  "compliance": {
+    "overallScore": 0,
+    "status": "not-applicable",
+    "applicableFrameworks": [],
+    "violations": [],
+    "compliantItems": [],
+    "summary": "Not an IT tender - RISA frameworks do not apply."
+  },
+  "tenderHash": "7742101c5c64c5b2262f0024fa81f879"
+}
